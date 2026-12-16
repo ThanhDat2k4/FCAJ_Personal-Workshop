@@ -1,8 +1,9 @@
 name: Deploy Hugo to GitHub Pages
 
-on:
+"on":
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -41,6 +42,8 @@ jobs:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           "$RUNNER_TEMP/hugo" --minify --baseURL "${BASE_URL%/}/" --destination "$RUNNER_TEMP/site"
+          test -s "$RUNNER_TEMP/site/images/student-profile.png"
+          test -s "$RUNNER_TEMP/site/css/theme-workshop.css"
           for lang in "" vi; do
             root="$RUNNER_TEMP/site/$lang"
             test -s "$root/index.html"
