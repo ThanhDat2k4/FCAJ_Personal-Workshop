@@ -1,0 +1,31 @@
+{{ if eq (lower .Section) "4-eventparticipated" }}
+<style>
+  #body-inner img[src*="/images/4-EventParticipated/"] {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(80%, 800px);
+    max-height: 700px;
+    margin: 2rem auto 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    #body-inner img[src*="/images/4-EventParticipated/"] {
+      max-width: 100%;
+    }
+  }
+</style>
+<script>
+  // Fall back to the theme's lightbox when it skips a plain image URL.
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('#body-inner img[src*="/images/4-EventParticipated/"]').forEach(photo => {
+      if (photo.closest('a')) return;
+      const link = document.createElement('a');
+      link.href = photo.src;
+      link.dataset.featherlight = 'image';
+      photo.replaceWith(link);
+      link.appendChild(photo);
+    });
+  });
+</script>
+{{ end }}
