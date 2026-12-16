@@ -41,8 +41,16 @@ jobs:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           "$RUNNER_TEMP/hugo" --minify --baseURL "${BASE_URL%/}/" --destination "$RUNNER_TEMP/site"
-          test -s "$RUNNER_TEMP/site/index.html"
-          test -s "$RUNNER_TEMP/site/vi/index.html"
+          for lang in "" vi; do
+            root="$RUNNER_TEMP/site/$lang"
+            test -s "$root/index.html"
+            for week in {1..24}; do
+              test -s "$root/1-worklog/1.$week-week$week/index.html"
+            done
+            for event in {1..6}; do
+              test -s "$root/4-eventparticipated/4.$event-event$event/index.html"
+            done
+          done
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/site
