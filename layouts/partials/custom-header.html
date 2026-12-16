@@ -9,6 +9,10 @@
     margin: 2rem auto 0.75rem;
   }
 
+  #body-inner p:has(img[src*="/images/4-EventParticipated/"]) + p:has(> em:only-child) {
+    text-align: center;
+  }
+
   @media (max-width: 768px) {
     #body-inner img[src*="/images/4-EventParticipated/"] {
       max-width: 100%;
