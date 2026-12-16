@@ -5,54 +5,23 @@ weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** API serverless với Lambda và API Gateway. Mình muốn lần theo một yêu cầu qua backend serverless nhỏ và biết nên kiểm tra ở đâu khi phản hồi khác dự kiến.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Theo bài Serverless Bookstore để xác định vai trò của Lambda, S3 và DynamoDB. Phác thảo nơi xử lý đầu vào và nơi dữ liệu được lưu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Dùng sự kiện mẫu để gọi hàm Lambda của lab. Kiểm tra phản hồi và tìm lượt gọi tương ứng trong CloudWatch Logs. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Xem cách API Gateway chuyển yêu cầu đến Lambda. Dùng yêu cầu mẫu để đối chiếu nội dung phản hồi và mã trạng thái HTTP. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Lambda, API Gateway và SAM](https://000066.awsfcaj.com/) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** Đọc bài lab Cognito và lần theo bước đăng nhập trước khi gọi API được bảo vệ. Xác định token được đính kèm ở đâu trong yêu cầu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Cognito](https://000081.awsfcaj.com/) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** Xem cấu trúc template AWS SAM và mục dọn tài nguyên của bài lab. Liệt kê tài nguyên cần kiểm tra sau khi dọn và lưu ví dụ API để tham khảo khi làm workshop. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Lambda, API Gateway và SAM](https://000066.awsfcaj.com/) · [Kiểm tra template SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình có thể lần theo một yêu cầu từ route trên API Gateway đến hàm Lambda và giải thích cách đầu ra của hàm trở thành mã trạng thái HTTP và nội dung phản hồi khi dùng tích hợp Lambda proxy.
+* **[Đề xuất — cần xác nhận]** Mình giải thích được cách người gọi đăng nhập qua Cognito và gửi token trong header `Authorization`. Cognito authorizer trên API Gateway kiểm tra token trước khi yêu cầu đến hàm Lambda của route được bảo vệ.
+* **[Đề xuất — cần xác nhận]** Khi API trả kết quả khác dự kiến, mình biết cách tìm lượt gọi Lambda tương ứng trong CloudWatch Logs bằng log group của hàm, thời điểm gọi và Lambda request ID nếu có.

@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** Mình muốn lần theo sự kiện từ dịch vụ phát sự kiện đến thành phần xử lý.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Đọc ví dụ Cloud Journey, xác định nơi phát sự kiện, rule và đích xử lý. Phác thảo đường đi của dữ liệu giữa các thành phần. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey — kiến trúc hướng sự kiện](https://000054.awsfcaj.com/) · [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Tách sự kiện mẫu thành nguồn, loại chi tiết và các trường dữ liệu chi tiết. Chọn các trường cần để khớp một trạng thái. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Mẫu sự kiện EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** So sánh hai sự kiện cùng nguồn nhưng khác trạng thái. Dự đoán sự kiện nào được rule mẫu chuyển tiếp. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Mẫu sự kiện EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** Xác định đích nhận sự kiện khớp rule. Ghi dòng log cần tìm để biết hàm Lambda đích đã nhận sự kiện. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) · [Log Lambda trên CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** So sánh rule kích hoạt theo sự kiện với lịch kích hoạt theo thời gian. Gắn mỗi loại với một ví dụ và điều kiện kích hoạt dự kiến. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) · [Các loại lịch của EventBridge Scheduler](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình đọc được mẫu sự kiện và có thể dự đoán các ví dụ khác nhau về nguồn, loại hoặc trạng thái có khớp hay không.
+* **[Đề xuất — cần xác nhận]** Mình giải thích được khi nào dùng quy tắc phản ứng với sự kiện và khi nào dùng lịch để gọi đích vào thời điểm đã chọn.

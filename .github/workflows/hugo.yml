@@ -1,34 +1,63 @@
-name: Deploy Hugo site to GitHub Pages
+name: Deploy Hugo to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout source code
-        uses: actions/checkout@v4
-
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+      - uses: actions/checkout@v7
         with:
-          hugo-version: "0.134.3"
-          extended: true
+          persist-credentials: false
+      - name: Read Pages URL
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Install Hugo Extended
+        env:
+          VERSION: "0.134.3"
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          archive="hugo_extended_${VERSION}_linux-amd64.tar.gz"
+          release="https://github.com/gohugoio/hugo/releases/download/v${VERSION}"
+          curl -fsSL --retry 3 "$release/$archive" -o "$archive"
+          curl -fsSL --retry 3 "$release/hugo_${VERSION}_checksums.txt" -o checksums.txt
+          grep -F " $archive" checksums.txt | sha256sum -c -
+          tar -xzf "$archive" hugo
+      - name: Build and check both languages
+        env:
+          HUGO_CANONIFYURLS: "true"
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          "$RUNNER_TEMP/hugo" --minify --baseURL "${BASE_URL%/}/" --destination "$RUNNER_TEMP/site"
+          test -s "$RUNNER_TEMP/site/index.html"
+          test -s "$RUNNER_TEMP/site/vi/index.html"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
 
-      - name: Build website
-        run: hugo --minify
-
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./public
-          publish_branch: gh-pages # <- đảm bảo đúng tên nhánh bạn dùng để deploy
-          force_orphan: true # <- đảm bảo xóa lịch sử cũ ở nhánh gh-pages (giảm lỗi)
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** Mình muốn đọc được một template hạ tầng và tìm đúng tài nguyên, thông số mà bài lab cần.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Đọc một template CloudFormation nhỏ, đánh dấu tham số, tài nguyên và đầu ra. Lần theo một tham số đến tài nguyên sử dụng nó. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey — CloudFormation](https://000037.awsfcaj.com/) · [Cấu trúc template CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Lần theo tham chiếu giữa hai tài nguyên và tìm đầu ra cung cấp giá trị cho bước lab tiếp theo. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey — CloudFormation](https://000037.awsfcaj.com/) · [Cấu trúc template CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Đọc ví dụ SAM, xác định hàm xử lý và sự kiện API kích hoạt hàm. Đối chiếu phần khai báo này với các mục còn lại trong template. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Lambda, API Gateway và SAM](https://000066.awsfcaj.com/) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** So sánh phạm vi kiểm tra template với các bước khi triển khai. Xác định nơi xem sự kiện stack nếu có lỗi tạo tài nguyên. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Kiểm tra template SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) · [Triển khai bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** Rà danh sách tài nguyên của ví dụ và ghi các mục cần kiểm tra sau khi dọn stack. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Xóa stack bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) · [Cloud Journey — CloudFormation](https://000037.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình phân biệt được template với stack và có thể lần theo một giá trị từ tham số đến tài nguyên rồi tới đầu ra.
+* **[Đề xuất — cần xác nhận]** Mình biết bước nào dùng để kiểm tra template và cần xem ở đâu khi CloudFormation báo lỗi triển khai.

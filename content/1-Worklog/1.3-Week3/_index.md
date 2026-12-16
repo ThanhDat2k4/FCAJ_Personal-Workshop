@@ -5,53 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 3 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* **[Proposed — to confirm]** VPC networking and Amazon EC2. I wanted to follow the network path to an EC2 instance and understand how subnet routing and security groups affect connectivity.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Session 1 | **[Proposed — to confirm]** Sketch a practice VPC with public and private subnets and record their CIDR ranges. Check for overlapping ranges. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
+| Session 2 | **[Proposed — to confirm]** Look at the public subnet’s route table and trace its route through the internet gateway. Check which route table is associated with each subnet. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
+| Session 3 | **[Proposed — to confirm]** Review AMI, instance type, and storage choices before launching a practice EC2 instance. Use the EC2 status checks to see whether it is ready. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) |
+| Session 4 | **[Proposed — to confirm]** Check how a security group affects access to the instance. Record the source allowed by the inbound rule and the result of connecting from that source. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) · [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
+| Session 5 | **[Proposed — to confirm]** Review the order for removing the instance and network resources. Look for any lab volume or public IP allocation still listed afterward. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) · [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
 
 ### Week 3 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* **[Proposed — to confirm]** I can explain how a route through an internet gateway makes a subnet public and why an EC2 instance in it still needs an inbound security group rule that allows the right port and source.
+* **[Proposed — to confirm]** If a direct connection to EC2 from the internet fails, I know how to narrow it down. I’d review the EC2 status checks, then verify the instance’s public address, the subnet’s route to the internet gateway, and the inbound rule.

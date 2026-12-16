@@ -5,53 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 2 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* **[Proposed — to confirm]** Amazon S3 and object access. I wanted to understand how S3 stores files and what changes when I serve a static website from a bucket.
+* My initial draft mentions the S3 static website exercise. I included it here so I can match it to the session where I worked on it.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Session 1 | **[Proposed — to confirm]** Create a practice bucket and upload files under two prefixes. Check the object keys and Region in the console. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Session 2 | **[Proposed — to confirm]** Try listing and downloading one object through the AWS CLI. Compare its path and content with the file shown in the console. | To confirm | To confirm | Suggested sources — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) · [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Session 3 | **[Proposed — to confirm]** Review Block Public Access on a private bucket. Compare a request from the authorized identity with an anonymous request for the same sample file. | To confirm | To confirm | Suggested sources — [Cloud Journey: S3 security](https://000069.awsfcaj.com/) |
+| Session 4 | **[Proposed — to confirm]** Use a separate demo bucket to explore static website hosting with an `index.html` file. Check which URL serves the page and which settings the lab requires. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Session 5 | **[Proposed — to confirm]** Review the objects and settings left by the website lab. Look for a final resource check after removing the demo files and bucket. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) · [Emptying an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) |
 
 ### Week 2 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* **[Proposed — to confirm]** I can read an S3 object key such as `images/logo.png`, identify the `images/` prefix, and use that prefix to find related files in a listing.
+* **[Proposed — to confirm]** I can explain which permissions I’d check for a private object and which settings I’d check when an S3 static website endpoint serves an `index.html` page to anonymous visitors.
+* **[Proposed — to confirm]** I know what to check when wrapping up the lab. I’d verify that the demo objects are gone, then check whether the lab bucket still appears in the bucket list.

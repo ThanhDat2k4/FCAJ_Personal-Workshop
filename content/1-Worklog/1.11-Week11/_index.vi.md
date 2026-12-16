@@ -5,55 +5,22 @@ weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** Mình muốn đọc được đầu ra của Textract và Transcribe để biết mỗi dịch vụ phù hợp với bước nào trong luồng nhập liệu.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Xem đầu vào và đầu ra dự kiến của Textract với hóa đơn. Đánh dấu trường tên cửa hàng và tổng tiền. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Đối chiếu trường tóm tắt với các dòng mặt hàng. Chọn một ca cần so văn bản hoặc số tiền với ảnh gốc. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Rà thiết lập ngôn ngữ và định dạng âm thanh cho job phiên âm tiếng Việt. Xác định dữ liệu job cần đọc từ S3. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) · [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** Lần theo job từ lúc gửi đến khi hoàn tất hoặc thất bại. Xác định nơi lấy đường dẫn đầu ra khi job thành công. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Sự kiện Amazon Transcribe](https://docs.aws.amazon.com/transcribe/latest/dg/monitoring-events.html) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** So sánh ảnh hóa đơn và âm thanh mẫu dưới góc độ nguồn dữ liệu. Liệt kê giá trị cần rà trước khi ứng dụng sử dụng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) · [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình phân biệt được trường tóm tắt và dòng mặt hàng của Textract, đồng thời biết giá trị nào cần so lại với hóa đơn.
+* **[Đề xuất — cần xác nhận]** Mình giải thích được cách kiểm tra trạng thái job phiên âm theo lô và tìm bản phiên âm trước khi chuyển sang bước xử lý tiếp theo.

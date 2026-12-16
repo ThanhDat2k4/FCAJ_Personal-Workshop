@@ -5,55 +5,24 @@ weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** Amazon S3 và quyền truy cập đối tượng. Mình muốn hiểu S3 lưu tệp như thế nào và cần cấu hình gì khi dùng bucket để phục vụ website tĩnh.
+* Bản ghi nháp ban đầu có nhắc đến bài lưu trữ website tĩnh bằng S3. Mình đưa bài này vào để đối chiếu với buổi thực hành thực tế.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Tạo bucket lab và tải tệp lên dưới hai tiền tố. Kiểm tra object key và Region trên console. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Thử liệt kê và tải một đối tượng bằng AWS CLI. Đối chiếu đường dẫn và nội dung với tệp hiển thị trên console. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) · [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Xem Block Public Access trên bucket riêng tư. So sánh yêu cầu dùng danh tính được cấp quyền với yêu cầu ẩn danh cho cùng một tệp mẫu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Bảo mật S3](https://000069.awsfcaj.com/) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** Dùng bucket demo riêng để tìm hiểu static website hosting với tệp `index.html`. Kiểm tra đường dẫn mở trang và các thiết lập bài lab yêu cầu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** Rà lại các đối tượng và cấu hình còn lại sau lab website. Đối chiếu danh sách tài nguyên sau khi dọn tệp và bucket demo. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) · [Làm rỗng bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) |
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Nhìn vào object key như `images/logo.png`, mình nhận ra `images/` là prefix và có thể dùng prefix đó để tìm các tệp cùng nhóm.
+* **[Đề xuất — cần xác nhận]** Mình biết cần xem quyền nào khi đọc đối tượng riêng tư và cần kiểm tra thiết lập nào khi dùng endpoint website tĩnh của S3 để phục vụ trang `index.html` cho khách truy cập ẩn danh.
+* **[Đề xuất — cần xác nhận]** Khi kết thúc lab, mình biết cần kiểm tra các đối tượng demo đã được dọn hết chưa, rồi xem bucket thực hành còn xuất hiện trong danh sách hay không.

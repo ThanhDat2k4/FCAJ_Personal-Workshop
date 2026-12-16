@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* **[Đề xuất — cần xác nhận]** Amazon DynamoDB và cách truy vấn dữ liệu. Mình muốn chọn khóa dựa trên câu hỏi ứng dụng cần trả lời, chẳng hạn làm sao lấy các bản ghi của một người dùng theo thứ tự.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Xem partition key và sort key qua bảng lab nhỏ. Kiểm tra tổ hợp khóa nào định danh một mục dữ liệu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Tạo bản ghi mẫu cho hai người dùng. Kiểm tra các khóa mẫu có tách được dữ liệu của từng người và giữ thứ tự trong mỗi phân vùng không. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Truy vấn theo một partition key và thêm điều kiện cho sort key. So sánh các mục trả về với bộ dữ liệu nhỏ đã chuẩn bị. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) · [Điều kiện khóa DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** Đối chiếu bài DynamoDB với bài nhập môn RDS. Dùng một câu hỏi tra cứu cụ thể để giải thích hai cách thiết kế trả lời ra sao. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon RDS](https://000005.awsfcaj.com/) · [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** Xem cách lưu khoản chi và hạn mức của một người dùng trong cùng bảng. Phác thảo khóa rồi đối chiếu với các truy vấn ứng dụng cần. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình giải thích được cách partition key gom các mục dữ liệu liên quan trong DynamoDB và cách sort key sắp xếp chúng trong cùng nhóm. Với bảng dùng khóa chính ghép, hai khóa này kết hợp để xác định một mục dữ liệu.
+* **[Đề xuất — cần xác nhận]** Với FinMate AI, mình có thể phác thảo truy vấn chi tiêu theo tháng bằng partition key `USER#<id>` và tiền tố sort key `EXPENSE#YYYY-MM`. Tiền tố này giúp lấy đúng các khoản chi của người dùng trong tháng cần xem và loại các bản ghi hạn mức.

@@ -1,82 +1,30 @@
 ---
 title: "Worklog Tuần 1"
   
-date: 2024-07-01
+date: 2026-07-03
  
-date: 2024-01-01
-   
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-  
- 
-
-   
-
 
 ### Mục tiêu tuần 1:
 
-  
-* Làm quen với hệ sinh thái điện toán đám mây AWS và thao tác linh hoạt trên AWS Management Console.
-* Nắm vững các nguyên tắc bảo mật tài khoản cơ bản và biết cách kiểm soát, giám sát chi phí hiệu quả.
-* Khám phá và thực hành trực tiếp các dịch vụ nền tảng cốt lõi: IAM, S3, EC2 và thiết lập AWS CLI.
-
- 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
-   
+* **[Đề xuất — cần xác nhận]** Tài khoản AWS, theo dõi chi phí và IAM. Mình muốn có môi trường thực hành mà mình biết đang dùng tài khoản nào, theo dõi được chi phí và giải thích được ai có quyền làm gì.
+* Bản ghi nháp ban đầu của mình có nhắc đến AWS Free Tier, AWS Budgets và IAM. Mình giữ các chủ đề này để đối chiếu thời điểm thực hành và cấu hình đã làm.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-  
-| 2   | - Tìm hiểu tổng quan Điện toán đám mây của AWS <br> - **Thực hành:** <br>&emsp; + Tạo tài khoản AWS Free Tier <br>&emsp; + Thực hành bài lab "Quản lý chi phí với AWS Budgets" để giới hạn ngân sách. <br>                                               | 01/07/2026   | 01/07/2026      |  <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Tìm hiểu nguyên tắc bảo mật trên môi trường Cloud của AWS. <br> - **Thực hành:** <br> &emsp; + Bài lab "Quản lý truy cập với AWS Identity and Access Management (IAM)". <br>&emsp; + Tạo IAM User, User Group và gán IAM Policies và IAM Role. <br><br>                                            | 02/07/2026   | 02/07/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tìm hiểu về dịch vụ lưu trữ Object Storage (Amazon S3) và giao diện dòng lệnh. <br> - **Thực hành:** <br>&emsp; + Bài lab "Hosting Website tĩnh với Amazon S3"  <br>&emsp; +  <br> &emsp; +  | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
- 
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-   
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Buổi 1 | **[Đề xuất — cần xác nhận]** Xem lại cách chuẩn bị tài khoản và phân biệt người dùng root với danh tính dùng hằng ngày. Đối chiếu với danh sách bước thiết lập. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Tài khoản AWS](https://000001.awsfcaj.com/) |
+| Buổi 2 | **[Đề xuất — cần xác nhận]** Đặt ngân sách nhỏ cho tài khoản lab và xem cách đặt ngưỡng cảnh báo qua email. Đối chiếu ngưỡng và người nhận trong AWS Budgets. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: AWS Budgets](https://000007.awsfcaj.com/) |
+| Buổi 3 | **[Đề xuất — cần xác nhận]** Lần theo cách một policy cấp quyền cho IAM user thông qua nhóm. Dùng một thao tác được phép và một thao tác bị từ chối để đối chiếu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: IAM](https://000002.awsfcaj.com/) |
+| Buổi 4 | **[Đề xuất — cần xác nhận]** So sánh role mà ứng dụng đảm nhận với quyền gắn cho người dùng. Đối chiếu đối tượng được tin cậy và các thao tác role cho phép. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: IAM role](https://000048.awsfcaj.com/) |
+| Buổi 5 | **[Đề xuất — cần xác nhận]** Xem lại profile và Region mặc định của AWS CLI. Tìm đầu ra `aws sts get-caller-identity` đã che thông tin nhạy cảm để xác định danh tính đang dùng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 1:
 
-  
-* Đã thiết lập thành công tài khoản AWS Free Tier và kích hoạt AWS Budgets. Hệ thống sẽ tự động gửi thông báo về email nếu chi phí thực hành vượt quá ngưỡng cho phép.
-
- 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-   
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* **[Đề xuất — cần xác nhận]** Mình phân biệt được người dùng root của tài khoản AWS với danh tính dùng hằng ngày. Khi dùng CLI, mình biết cách kiểm tra danh tính hiện tại bằng lệnh `aws sts get-caller-identity`.
+* **[Đề xuất — cần xác nhận]** Mình có thể lần theo quyền từ IAM policy gắn cho nhóm đến người dùng trong nhóm, rồi xem policy có áp dụng cho đúng thao tác và tài nguyên cần truy cập hay không.
+* **[Đề xuất — cần xác nhận]** Mình giải thích được cách AWS Budgets dùng ngưỡng để báo chi phí. Khi có cảnh báo, mình biết cần kiểm tra mức chi, vì chi phí vẫn có thể tiếp tục phát sinh.

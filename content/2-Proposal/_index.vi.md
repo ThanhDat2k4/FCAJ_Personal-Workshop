@@ -11,11 +11,7 @@ pre: " <b> 2. </b> "
 
 Tại phần này, bạn cần tóm tắt các nội dung trong workshop mà bạn **dự tính** sẽ làm.
 
-<<<<<<< HEAD
-# Meeting Note Summarizer 
-=======
-# IoT Weather Platform for Lab Research  
->>>>>>> c49d6013b9339beee033cfb09bf97e6690180511
+# IoT Weather Platform for Lab Research
 ## Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực  
 
 ### 1. Tóm tắt điều hành  
@@ -34,9 +30,9 @@ Giải pháp tạo nền tảng cơ bản để các thành viên phòng lab ph�
 ### 3. Kiến trúc giải pháp  
 Nền tảng áp dụng kiến trúc AWS Serverless để quản lý dữ liệu từ 5 trạm dựa trên Raspberry Pi, có thể mở rộng lên 15 trạm. Dữ liệu được tiếp nhận qua AWS IoT Core, lưu trữ trong S3 data lake và xử lý bởi AWS Glue Crawlers và ETL jobs để chuyển đổi và tải vào một S3 bucket khác cho mục đích phân tích. Lambda và API Gateway xử lý bổ sung, trong khi Amplify với Next.js cung cấp bảng điều khiển được bảo mật bởi Cognito.  
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+![IoT Weather Station Architecture](../../images/2-Proposal/edge_architecture.jpeg)
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+![IoT Weather Platform Architecture](../../images/2-Proposal/platform_architecture.jpeg)
 
 *Dịch vụ AWS sử dụng*  
 - *AWS IoT Core*: Tiếp nhận dữ liệu MQTT từ 5 trạm, mở rộng lên 15.  
@@ -77,7 +73,6 @@ Dự án gồm 2 phần — thiết lập trạm thời tiết biên và xây d�
 
 ### 6. Ước tính ngân sách  
 Có thể xem chi phí trên [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01)  
-Hoặc tải [tệp ước tính ngân sách](../attachments/budget_estimation.pdf).  
 
 *Chi phí hạ tầng*  
 - AWS Lambda: 0,00 USD/tháng (1.000 request, 512 MB lưu trữ).  

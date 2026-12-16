@@ -1,126 +1,159 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Fireside Chat with Dr. Werner Vogels"
+date: 2026-10-02
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+## Event Information
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+- **Event Name:** Fireside Chat with Dr. Werner Vogels
+- **Date & Time:** 09:00, October 2, 2026
+- **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+- **Role:** Attendee
+- **Main Speaker:** Dr. Werner Vogels – Vice President & Chief Technology Officer, Amazon
 
-### Event Objectives
+## Event Overview
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+Fireside Chat with Dr. Werner Vogels was a special community session with **Dr. Werner Vogels**, Amazon CTO and one of the influential figures in the development of modern cloud computing. The audience included students, developers, software engineers, solution architects, DevOps engineers, and people interested in Cloud, AI, and the future of technology.
 
-### Speakers
+Unlike a product-focused technical workshop, the Fireside Chat was built around conversation, experience sharing, and Q&A. The discussion covered lessons from more than two decades of building systems at global scale, the development of cloud computing, the impact of AI on software engineering, and how engineers need to evolve.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+What impressed me most was that AI was not presented as a replacement for developers. Instead, as AI makes code generation faster, skills such as **systems thinking, communication, problem framing, trade-off analysis, and ownership** become even more important.
 
-### Key Highlights
+## Lessons from Scale and the DynamoDB Story
 
-#### Identifying the drawbacks of legacy application architecture
+One memorable theme from attendee recaps was the story of Amazon's experience with the limits of traditional database approaches as traffic grew dramatically. At very large scale, assumptions that work for smaller systems can become serious bottlenecks.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+Those lessons contributed to Amazon's thinking around distributed systems and scalable data platforms, eventually leading to technologies such as Dynamo and Amazon DynamoDB.
 
-#### Transitioning to modern application architecture – Microservices
+The main lesson for me was not simply about DynamoDB. It was that **architecture is often born from real operational pain**. Technologies and patterns are valuable because they solve specific constraints.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+When designing a system, I should ask questions such as:
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- What happens when traffic increases suddenly?
+- Which component can become the bottleneck?
+- What happens when a dependency fails?
+- What consistency model is actually required?
+- Where can eventual consistency be acceptable?
+- What is the cost of additional reliability and scalability?
 
-#### Domain-Driven Design (DDD)
+This is more useful than selecting services only by feature lists.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+## The “Renaissance Developer”
 
-#### Event-Driven Architecture
+One of the strongest ideas from the session was the **Renaissance Developer**. In the AI era, developers can use code-generation tools to create prototypes much faster, but generating code quickly is not the same as building a good system.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+A future-ready engineer should not rely only on one framework or programming language. Tools will continue to change, so more durable skills include understanding problems, learning quickly, connecting knowledge across domains, and seeing the whole system.
 
-#### Compute Evolution
+### Curiosity
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+Technology changes continuously. An engineer's value cannot depend entirely on knowing one current tool.
 
-#### Amazon Q Developer
+I learned to shift from “memorizing a tool” toward “understanding the principle.” Strong foundations in networking, distributed systems, databases, security, and system design make it easier to adapt when frameworks change.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+### Systems Thinking
 
-### Key Takeaways
+AI can generate a function or module quickly, but people still need to understand how modules interact.
 
-#### Design Mindset
+Systems thinking includes understanding:
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- Data flow across components.
+- Dependencies between services.
+- Failure propagation.
+- Relationships among latency, reliability, consistency, and cost.
+- The effect of a small change on the broader architecture.
 
-#### Technical Architecture
+This matters especially in cloud environments where an application is usually composed of many services rather than one program.
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+### Communication
 
-#### Modernization Strategy
+Another key lesson was that engineers must communicate precisely. A user or stakeholder might say they “need AI,” but the engineer's job is to understand the real problem behind that request.
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+Using a more advanced technology does not help if the team has misunderstood the problem. Communication is therefore not a secondary soft skill; it is part of engineering.
 
-### Applying to Work
+### Ownership – “You build it, you own it”
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+The ownership message had strong value for me. AI can generate code, but responsibility remains with the person or team that ships it.
 
-### Event Experience
+If AI-generated code contains a bug, security issue, or costly design mistake, the engineer cannot transfer responsibility to the model.
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+My practical workflow from this lesson is:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+1. Understand the requirement first.
+2. Review generated code.
+3. Run tests and validate real behavior.
+4. Consider security and edge cases.
+5. Monitor the system after deployment.
+6. Own the final result.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+## AI and the Future of Software Engineering
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+The event changed how I think about AI in software engineering. AI reduces the time from idea to prototype and makes it possible to explore more alternatives quickly. However, this shifts rather than removes the engineer's responsibility.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+As basic coding becomes faster, more value moves toward:
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Framing the right problem.
+- Designing architecture.
+- Defining verification criteria.
+- Evaluating quality and risk.
+- Understanding the entire system.
+- Communicating with users and stakeholders.
+- Taking responsibility for the product.
 
-#### Some event photos
-*Add your event photos here*  
+This showed me that learning Software Engineering in the AI era should not focus only on coding speed. I need to invest more in system design, testing, security, databases, networking, and analysis.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+## Q&A and Community Interaction
+
+The Q&A provided a chance to connect broad technology themes with practical questions relevant to students and early-career engineers: what to learn, how AI changes the profession, how to build strong engineering judgment, and how to create products that are actually useful.
+
+I also learned that a strong technical question needs context and focus. This is a skill I can apply when working with mentors, teammates, and technical communities.
+
+## Personal Reflection
+
+This was one of the most inspiring events I attended because the discussion was not mainly about individual AWS services. It was about **becoming a better engineer**.
+
+The strongest message for me was that tools will keep changing. Programming languages, frameworks, and AI products that are popular today may not remain dominant forever. Curiosity, systems thinking, communication, and ownership are much more durable.
+
+The session also reinforced that a project should begin with the question “what problem are we solving?” rather than “which technology do we want to use?”
+
+## Applying the Learning
+
+After the event, I want to apply several practices:
+
+- Study engineering fundamentals instead of chasing only frameworks.
+- Draw system flows and dependencies in my projects to practise systems thinking.
+- Review and test all AI-generated code before accepting it.
+- Practise explaining architecture and trade-offs in simple language.
+- Build products that real users can try so I can learn from feedback.
+- Continue learning about distributed systems and cloud architecture.
+
+## Outcomes and Value Gained
+
+The event shifted my view of a developer from “a person who writes code” to “a person who solves problems and owns systems.” This was the most important outcome for me.
+
+It also made clear why strong technical foundations remain important in the AI era. AI can help execute tasks, but engineers need enough knowledge to judge whether the result is correct.
+
+## Key Takeaways
+
+- Technology changes quickly, while curiosity, systems thinking, communication, and ownership remain valuable.
+- AI can accelerate code generation but does not remove engineering responsibility.
+- Strong architectures often come from solving real operational problems.
+- Developers need to understand the full system, not only the component they write.
+- Products should begin with real user needs rather than a desire to use a new technology.
+- “You build it, you own it” remains true even when AI generates much of the code.
+
+## Event Photos
+
+![Two speakers holding microphones in front of the audience at the AWS office](../../images/4-EventParticipated/4.2-Event2/fireside-chat-session.jpg)
+
+*A moment from the Fireside Chat with Dr. Werner Vogels at the AWS office in Ho Chi Minh City.*
+
+![Community members posing together in front of the AWS logo](../../images/4-EventParticipated/4.2-Event2/fireside-chat-group.jpg)
+
+*A group photo with First Cloud AI Journey members and the AWS community at the event.*
+
+![Two attendees taking a selfie with the Fireside Chat title screen behind them](../../images/4-EventParticipated/4.2-Event2/fireside-chat-checkin.jpg)
+
+*A photo with a fellow attendee at the Fireside Chat with Dr. Werner Vogels on October 2, 2026.*

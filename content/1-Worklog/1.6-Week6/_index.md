@@ -5,53 +5,23 @@ weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* **[Proposed — to confirm]** Serverless APIs with Lambda and API Gateway. I wanted to trace a request through a small serverless backend and learn where to look when the response is different from what I expected.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Session 1 | **[Proposed — to confirm]** Follow the Serverless Bookstore exercise to identify what Lambda, S3, and DynamoDB each do. Sketch where an input is handled and where data is stored. | To confirm | To confirm | Suggested sources — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
+| Session 2 | **[Proposed — to confirm]** Use a sample event to invoke a lab function. Check its response and look for the matching invocation in CloudWatch Logs. | To confirm | To confirm | Suggested sources — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
+| Session 3 | **[Proposed — to confirm]** Review how API Gateway routes a request to Lambda. Use a sample request to check the response body and HTTP status. | To confirm | To confirm | Suggested sources — [Cloud Journey: Lambda, API Gateway, and SAM](https://000066.awsfcaj.com/) |
+| Session 4 | **[Proposed — to confirm]** Read the Cognito lab and trace how a user signs in before calling a protected API. Identify where the token enters the request. | To confirm | To confirm | Suggested sources — [Cloud Journey: Cognito](https://000081.awsfcaj.com/) |
+| Session 5 | **[Proposed — to confirm]** Review the AWS SAM template structure and the lab cleanup section. Identify resources to verify after cleanup and collect the API example for the workshop draft. | To confirm | To confirm | Suggested sources — [Cloud Journey: Lambda, API Gateway, and SAM](https://000066.awsfcaj.com/) · [SAM template validation](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) |
 
 ### Week 6 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* **[Proposed — to confirm]** I can trace a request from an API Gateway route to its Lambda handler and explain how the handler’s output becomes an HTTP status and response body in a Lambda proxy integration.
+* **[Proposed — to confirm]** I can explain how a caller signs in through Cognito and sends a token in the `Authorization` header. API Gateway’s Cognito authorizer checks it before the request reaches a protected Lambda integration.
+* **[Proposed — to confirm]** If an API response looks wrong, I know how to narrow down the relevant Lambda invocation in CloudWatch Logs using the function’s log group, the invocation time, and the Lambda request ID if I have it.
