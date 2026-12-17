@@ -24,7 +24,7 @@ pre: " <b> 1.22. </b> "
 | Thursday | Review the GSI2 design for the daily 21:00 reminder. Consider a user with income, a user who just opted out and two triggers on the same day. | 26/11/2026 | 26/11/2026 | [Scheduler – Cron](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) · [DynamoDB – Sparse indexes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-indexes-general-sparse-indexes.html) · [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) |
 | Friday | Review pytest cases using moto and mocks for stale versions, repeated confirmation and SNS failure after a write. List checks that still require AWS. | 27/11/2026 | 27/11/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [Moto – Mock AWS](https://docs.getmoto.org/en/latest/docs/getting_started.html) · [pytest – monkeypatch](https://docs.pytest.org/en/stable/how-to/monkeypatch.html) |
 
-### Week 22 Achievements:
+### Achievements in Week 22:
 
 * I can identify processed periods using weekly REPORT and daily REMINDER records. Even a single income entry suppresses that day’s reminder.
 * I can explain how a notification may appear in the app even if SNS fails afterwards. I’d check the channels separately.

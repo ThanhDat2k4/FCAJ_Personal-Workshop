@@ -24,7 +24,7 @@ pre: " <b> 1.24. </b> "
 | Thursday | Prepare a bilingual demo covering two expenses, draft review, budget thresholds and weekly trends. Specify the starting ledger state so readers can predict the result. | 10/12/2026 | 10/12/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
 | Friday | Review troubleshooting and cleanup instructions. Identify the account, test bucket and lab stack before any deletion step. List resources outside the stack, including Amplify Hosting, separately. | 11/12/2026 | 11/12/2026 | [S3 – Empty bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) · [CloudFormation – Delete stack](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html) · [SAM delete](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) |
 
-### Week 24 Achievements:
+### Achievements in Week 24:
 
 * I can explain the diagram through three starting points, an API call, an uploaded file and a schedule. That helps me locate the right handler for a feature.
 * I distinguish a Lambda invocation from delivery to a user. For email, I’d also check eligibility, the SNS subscription and the inbox.

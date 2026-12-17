@@ -24,7 +24,7 @@ pre: " <b> 1.13. </b> "
 | Thursday | Write acceptance criteria for the breakfast and parking example. Expect two draft rows and a 20,000 VND increase only after a single confirmation. | 24/09/2026 | 24/09/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [DynamoDB – Transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) |
 | Friday | Organize the proposal around the need, input choices and expected ledger entries. Keep the scope to user-provided data and exclude bank synchronization. | 25/09/2026 | 25/09/2026 | [AWS Serverless Lens](https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html) · [AWS – Web application](https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/web-application.html) |
 
-### Week 13 Achievements:
+### Achievements in Week 13:
 
 * I can use one example to check both row count and total. A single combined entry would give the right total but hide the parking expense.
 * I chose a form for income and four ways to record expenses. This gave me a clear purpose for each screen.

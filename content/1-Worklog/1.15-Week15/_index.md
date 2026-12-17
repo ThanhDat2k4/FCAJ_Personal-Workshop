@@ -24,7 +24,7 @@ pre: " <b> 1.15. </b> "
 | Thursday | I attended AWS for Software & Financial Services Companies Day at Sheraton Saigon Grand Opera and joined Workshop B on building and deploying AI agents on Amazon Bedrock AgentCore with Kiro. | 08/10/2026 | 08/10/2026 | [Event 3](../../4-eventparticipated/4.3-event3/) |
 | Friday | Review table TTL and write conditions. Compare the reporting function’s query permissions with the transaction handler’s update permissions. | 09/10/2026 | 09/10/2026 | [DynamoDB – TTL](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) · [Lambda – Execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html) |
 
-### Week 15 Achievements:
+### Achievements in Week 15:
 
 * In the single-table design, I use `USER#<sub>` to group records by owner. The EXPENSE prefix and ISO date narrow the query to the period I need.
 * I can distinguish asynchronous TTL cleanup from a write condition evaluated during an update.

@@ -8,24 +8,21 @@ pre: " <b> 1.9. </b> "
 
 ### Mục tiêu tuần 9:
 
-* **[Đề xuất — cần xác nhận]** Nhận diện sự kiện đầu vào và phần xử lý của Lambda.
-* Đọc cấu hình nối một phương thức HTTP với hàm xử lý.
-* Theo dõi một lượt gọi từ phản hồi HTTP tới log.
+* Tìm nguyên nhân khi ứng dụng phản hồi chậm bằng cách đối chiếu chỉ số với nhật ký.
+* Lần theo đường đi của một cảnh báo và phân biệt hai chiều truy vấn DNS giữa VPC và mạng nội bộ.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Đọc hàm xử lý ảnh mẫu và tìm runtime, handler cùng dữ liệu đầu vào. Phác lại luồng khi một object được tải lên S3. | 24/08/2026 | 24/08/2026 | [Lambda](https://000078.awsfcaj.com/vi/2-resize-image-function/2-1-create-lambda-function/) · [S3 event](https://000078.awsfcaj.com/vi/2-resize-image-function/2-4-test-lambda-function/) |
-| Thứ Ba | Tách quyền gọi hàm khỏi quyền hàm dùng để đọc và ghi ảnh. Đối chiếu các thao tác S3 với tài nguyên trong execution role. | 25/08/2026 | 25/08/2026 | [IAM policy](https://000078.awsfcaj.com/vi/2-resize-image-function/2-3-create-policy-access-s3/) · [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) |
-| Thứ Tư | Đọc phần khai báo API trong ví dụ SAM. Ghép đường dẫn và phương thức HTTP với hàm tương ứng rồi tìm vị trí các tham số trong proxy event. | 26/08/2026 | 26/08/2026 | [AWS SAM](https://000066.awsfcaj.com/vi/3-deployapp/3.2-backend/3.2.1-infrastructure/) · [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Thứ Năm | Soạn hai yêu cầu mẫu, một hợp lệ và một thiếu trường bắt buộc. Viết phản hồi dự kiến cho từng trường hợp với statusCode và body. | 27/08/2026 | 27/08/2026 | [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Thứ Sáu | Đọc các dòng START, END và REPORT của Lambda. Dùng RequestId trong ví dụ để ghép các dòng thuộc cùng lượt gọi và tìm thời gian xử lý. | 28/08/2026 | 28/08/2026 | [CloudWatch Logs](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-view.html) |
+| 2 | Em tìm CPUUtilization của một EC2 theo InstanceId. So sánh giá trị trung bình và cực đại trong cùng khoảng thời gian để nhận diện đợt tăng tải ngắn. | 24/08/2026 | 24/08/2026 | [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| 3 | Em đọc truy vấn mẫu trong Logs Insights. Chọn khoảng thời gian quanh một lỗi và sắp xếp các dòng log để xem diễn biến trước khi lỗi xuất hiện. | 25/08/2026 | 25/08/2026 | [Logs Insights](https://000008.awsfcaj.com/vi/4-cloud-watch-logs/4.2-logs-insights/) |
+| 4 | Em xem cách bài CloudWatch đặt alarm theo số lỗi ứng dụng. Thử thay bằng ví dụ CPU trung bình vượt 80% trong hai kỳ liên tiếp và xác định khi nào alarm đổi trạng thái. | 26/08/2026 | 26/08/2026 | [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) · [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| 5 | Em theo dõi quy trình đăng ký email với SNS và bước xác nhận trong hộp thư. Phân biệt thư xác nhận với thông báo được gửi khi alarm chuyển trạng thái. | 27/08/2026 | 27/08/2026 | [SNS subscriptions](https://000077.awsfcaj.com/vi/3-simplesubpub/3.1-subscribe/) · [SNS email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) |
+| 6 | Em vẽ hai mũi tên trên sơ đồ mạng, một từ văn phòng đến VPC và một theo chiều ngược lại. Với mỗi truy vấn DNS, em xác định endpoint nào của Route 53 Resolver cần dùng. | 28/08/2026 | 28/08/2026 | [Inbound endpoint](https://000010.awsfcaj.com/vi/5-setuphyriddns/5.3-createie/) · [Outbound endpoint](https://000010.awsfcaj.com/vi/5-setuphyriddns/5.1-createoe/) |
 
-### Kết quả đạt được tuần 9:
+### Kết quả đạt được ở tuần 9:
 
-* **[Đề xuất — cần xác nhận]** Em có thể lần theo một yêu cầu từ phương thức và đường dẫn tại API Gateway tới event mà handler nhận được. Với proxy integration, hàm cũng quyết định mã HTTP trả về.
-* Nếu Lambda chạy được nhưng không đọc được ảnh, em sẽ xem quyền trên object của execution role trước khi sửa cấu hình API.
-* Khi nhiều lượt gọi xuất hiện sát nhau, em biết dùng RequestId để đọc đúng nhóm log và tìm thời gian xử lý trong dòng REPORT.
+* Khi thấy CPU tăng đột ngột, em biết chọn đúng máy và khoảng thời gian để đối chiếu với log. Một điểm tăng cao chưa chắc khiến alarm đổi trạng thái vì còn tùy số kỳ vượt ngưỡng.
+* Em phân biệt được email xác nhận đăng ký SNS với email cảnh báo. Để kiểm tra việc gửi, em cần xem cả lịch sử alarm và hộp thư.
+* Em chọn inbound endpoint khi mạng văn phòng cần hỏi DNS trong VPC và outbound endpoint khi chuyển tiếp truy vấn từ VPC về văn phòng.

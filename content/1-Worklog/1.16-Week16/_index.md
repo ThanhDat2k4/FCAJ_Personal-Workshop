@@ -24,7 +24,7 @@ pre: " <b> 1.16. </b> "
 | Thursday | Trace how Lambda uses the Cognito sub claim to build a user key. Review how to paginate queries for ledger entries. | 15/10/2026 | 15/10/2026 | [Cognito – ID token](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-id-token.html) · [DynamoDB – Pagination](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.Pagination.html) |
 | Friday | Draft a two-account history check. Separate successful sign-in from verifying that each account sees only its own entries. | 16/10/2026 | 16/10/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
 
-### Week 16 Achievements:
+### Achievements in Week 16:
 
 * I know API Gateway can reject a missing token with 401. I’d check the header before looking for a Lambda log.
 * I use the authenticated sub to determine the ledger owner on the server. Hiding entries in the UI alone would leave the data exposed.

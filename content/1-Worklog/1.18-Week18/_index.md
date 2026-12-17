@@ -25,7 +25,7 @@ pre: " <b> 1.18. </b> "
 | Friday | Follow draft editing and confirmation. Inspect the PREVIEW condition in the write transaction and the mock replay test. | 30/10/2026 | 30/10/2026 | [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) · [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) |
 | Saturday | I attended FCAJ Community Day at Bitexco. The session AWS Lambda Web Functions – Rethinking Serverless Web Architecture prompted me to revisit how web requests reach Lambda. | 31/10/2026 | 31/10/2026 | [Event 4](../../4-eventparticipated/4.4-event4/) |
 
-### Week 18 Achievements:
+### Achievements in Week 18:
 
 * I check each row after parsing the JSON. A correct total can still hide amounts assigned to the wrong purchases.
 * I distinguish resubmitting text from confirming a draft twice. The first relies on a request key, the second on job state and an atomic write.

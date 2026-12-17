@@ -25,7 +25,7 @@ pre: " <b> 1.23. </b> "
 | Friday | Review the Chrome checks from sign-in to discarding a receipt draft and the cleanup of two QA accounts. Compare the November estimate with its assumption of 1,000 receipt pages. | 04/12/2026 | 04/12/2026 | [Cognito – AdminDeleteUser](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AdminDeleteUser.html) · [Textract – Pricing](https://aws.amazon.com/textract/pricing/) |
 | Saturday | I attended AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City. I initially struggled with Kiro Crew. During the 90-minute Build Time challenge, I used Kiro and the Agent Works workflow to complete all required features of the Take Ownership full-stack store and submit my entry. | 05/12/2026 | 05/12/2026 | [Event 6](../../4-eventparticipated/4.6-event6/) · [Take Ownership](https://github.com/ThanhDat2k4/take-ownership-Thanhdat) |
 
-### Week 23 Achievements:
+### Achievements in Week 23:
 
 * I reconciled the API case to 90,000 VND net income. Reusing the key returned the original job, while confirming twice returned 409. Both the 80% and 100% notices appeared in the app.
 * The manual test on 30 November confirmed the system alert path to the inbox. I would still check HTTP 500 responses handled inside the function separately.

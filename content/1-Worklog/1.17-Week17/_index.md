@@ -24,7 +24,7 @@ pre: " <b> 1.17. </b> "
 | Thursday | Review deletion of a custom category that still has expenses. Trace the moveTo destination and how default categories are protected. | 22/10/2026 | 22/10/2026 | [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) · [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) |
 | Friday | Work through a sample 25,000 VND limit. Calculate usage after expenses of 12,000 and 8,000 VND, then add 5,000 VND and consider a new income entry. | 23/10/2026 | 23/10/2026 | [Python – Decimal](https://docs.python.org/3.12/library/decimal.html) · [DynamoDB – Update expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.UpdateExpressions.html) |
 
-### Week 17 Achievements:
+### Achievements in Week 17:
 
 * I use spentDate to assign a transaction to a period and createdAt to tell when it was entered. This explains where a backdated purchase appears.
 * I use the version to detect stale edits across sessions. A 409 tells me to reload the current record before continuing.

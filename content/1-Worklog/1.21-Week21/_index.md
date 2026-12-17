@@ -25,7 +25,7 @@ pre: " <b> 1.21. </b> "
 | Friday | Review CSV output with a UTF-8 BOM and protection for formula-like cells. Distinguish the service worker from the IndexedDB outbox during a connection loss. | 20/11/2026 | 20/11/2026 | [Python – CSV](https://docs.python.org/3.12/library/csv.html) · [MDN – IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB) · [MDN – Service workers](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) |
 | Saturday | I attended AWS Student Community Day Vietnam 2026 at Bitexco. The Student Builders’ talks gave me an idea for presenting a student project through a small example before discussing the technology. | 21/11/2026 | 21/11/2026 | [Event 5](../../4-eventparticipated/4.5-event5/) |
 
-### Week 21 Achievements:
+### Achievements in Week 21:
 
 * I get a net inflow of 100,000 VND in the example. It describes the selected period and cannot establish a bank balance.
 * I keep empty weeks on the chart for continuity and exclude unfinished weeks from the average.

@@ -8,24 +8,21 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives:
 
-* **[Proposed — to confirm]** Read a file path as an S3 object key.
-* Distinguish private object access from public website access.
-* Account for older versions during cleanup.
+* Trace how to launch and connect to a Linux instance in a VPC.
+* Explore EBS data protection and the permissions an application needs to read S3.
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday | Inspect the sample site files. Compare the root key index.html with images/logo.png and identify the prefix shared by image files. | 27/07/2026 | 27/07/2026 | [S3 upload](https://000057.awsfcaj.com/vi/2-prerequiste/2.2-uploaddata/) |
-| Tuesday | Review Block Public Access. Compare requests for the same image from an authorized identity and an anonymous visitor. | 28/07/2026 | 28/07/2026 | [Block Public Access](https://000057.awsfcaj.com/vi/4-blockpublicaccess/) |
-| Wednesday | Follow the index document setup for the website endpoint. Check file names and case if the root URL fails to return the expected page. | 29/07/2026 | 29/07/2026 | [Website hosting](https://000057.awsfcaj.com/vi/3-staticwebsite/) · [Website endpoint](https://000057.awsfcaj.com/vi/6-testwebsite/) |
-| Thursday | Consider two uploads to the same logo key with versioning enabled. Compare restoring a previous version with managing older versions through Lifecycle rules. | 30/07/2026 | 30/07/2026 | [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) · [S3 Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) |
-| Friday | Review the sample bucket cleanup sequence. Account for older versions, delete markers and any optional resources used in the exercise. | 31/07/2026 | 31/07/2026 | [S3 cleanup](https://000057.awsfcaj.com/vi/11-cleanup/) · [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) |
+| Monday | I reviewed the Amazon Linux example. I separated what comes from the AMI from the vCPU count and memory set by the instance type. | 27/07/2026 | 27/07/2026 | [EC2](https://000004.awsfcaj.com/vi/1-introduce/) · [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) |
+| Tuesday | I followed the subnet, key pair and security group choices. I listed the connection details needed to start an SSH session from a laptop. | 28/07/2026 | 28/07/2026 | [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
+| Wednesday | I compared the running state with EC2 status checks and reviewed which EBS volumes persist when an instance stops for a configuration change. | 29/07/2026 | 29/07/2026 | [EC2 status checks](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) · [Stop and start](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html) · [EC2 configuration](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.1-changeconfigureec2/) |
+| Thursday | I traced how a snapshot of a volume can become a new volume. I listed the disks and backups worth checking at the end of a lab. | 30/07/2026 | 30/07/2026 | [EBS snapshots](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.2-createec2snapshot/) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html) |
+| Friday | I traced how an EC2 application reads an S3 file, from attaching a role to identifying the permission required for that object. | 31/07/2026 | 31/07/2026 | [IAM role for EC2](https://000048.awsfcaj.com/vi/3-iamroleec2/3.2-useiamrole/) |
 
-### Week 5 Achievements:
+### Achievements in Week 5:
 
-* **[Proposed — to confirm]** I can list images by the images/ prefix and use the full images/logo.png key to retrieve one object.
-* If the page loads without its logo, I’d check the HTML path against the S3 key and the image’s read permissions. I’d keep private files separate from the public demo.
-* I know a normal delete can leave a delete marker while earlier versions continue to use storage.
+* I can distinguish an SSH timeout from a rejected key. For a timeout, I first check the route and allowed sources on port 22.
+* I can use a new volume to inspect data restored from a snapshot. EBS storage can still incur charges while the instance is stopped.
+* I can explain how an application obtains temporary credentials from its instance role without storing long-lived keys.

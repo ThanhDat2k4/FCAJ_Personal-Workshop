@@ -8,25 +8,20 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11:
 
-* **[Đề xuất — cần xác nhận]** Chọn chỉ số phù hợp với vấn đề cần quan sát.
-* Theo dõi cảnh báo từ CloudWatch tới người nhận qua SNS.
-* Phân biệt lọc sự kiện, phát thông báo và xếp hàng xử lý.
+* Phân biệt xác thực người dùng với kiểm tra quyền xem từng bản ghi.
+* Đọc cách khai báo hàm và nguồn kích hoạt trong ứng dụng serverless.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Tìm CPUUtilization của một EC2 theo InstanceId. So sánh giá trị trung bình và cực đại trong cùng khoảng thời gian để nhận diện đợt tăng tải ngắn. | 07/09/2026 | 07/09/2026 | [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
-| Thứ Ba | Đọc truy vấn mẫu trong Logs Insights. Chọn khoảng thời gian quanh một lỗi và sắp xếp các dòng log để xem diễn biến trước khi lỗi xuất hiện. | 08/09/2026 | 08/09/2026 | [Logs Insights](https://000008.awsfcaj.com/vi/4-cloud-watch-logs/4.2-logs-insights/) |
-| Thứ Tư | Xem cách bài CloudWatch đặt alarm theo số lỗi ứng dụng. Thử thay bằng ví dụ CPU trung bình vượt 80% trong hai kỳ liên tiếp và xác định khi nào alarm đổi trạng thái. | 09/09/2026 | 09/09/2026 | [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) · [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
-| Thứ Năm | Theo dõi quy trình đăng ký email với SNS và bước xác nhận trong hộp thư. Phân biệt thư xác nhận với thông báo được gửi khi alarm chuyển trạng thái. | 10/09/2026 | 10/09/2026 | [SNS subscriptions](https://000077.awsfcaj.com/vi/3-simplesubpub/3.1-subscribe/) · [SNS email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) |
-| Thứ Sáu | Đọc mẫu lọc sự kiện theo source và detail-type của EventBridge. So sánh cách chọn sự kiện với ví dụ SNS chuyển một đơn hàng tới nhiều hàng đợi SQS. | 11/09/2026 | 11/09/2026 | [EventBridge patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [SNS fan-out](https://000077.awsfcaj.com/vi/3-simplesubpub/3.2-order-fanout/) |
+| 2 | Em đọc cấu hình user pool và app client. Đối chiếu các trường đăng ký với thông tin người dùng cần xác minh trước lần đăng nhập đầu tiên. | 07/09/2026 | 07/09/2026 | [User pool](https://000081.awsfcaj.com/vi/2-create-user-pool/) · [Cognito API](https://000081.awsfcaj.com/vi/3-create-api-and-lambda-function/) |
+| 3 | Em lần theo các màn hình đăng ký, xác nhận và đăng nhập. Với token mẫu, em tìm thông tin định danh và thời điểm hết hạn để hiểu ứng dụng gửi gì khi gọi API. | 08/09/2026 | 08/09/2026 | [Frontend](https://000081.awsfcaj.com/vi/4-test-front-end/) · [Cognito tokens](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) |
+| 4 | Em xem cách gắn Cognito authorizer vào một phương thức REST API. Lập các tình huống cần kiểm tra khi thiếu token, token hết hạn và người dùng yêu cầu dữ liệu của tài khoản khác. | 09/09/2026 | 09/09/2026 | [REST API authorizer](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [Cognito JWT](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) |
+| 5 | Em đọc mẫu lọc sự kiện theo source và detail-type của EventBridge. So sánh cách chọn sự kiện với ví dụ SNS chuyển một đơn hàng tới nhiều hàng đợi SQS. | 10/09/2026 | 10/09/2026 | [EventBridge patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [SNS fan-out](https://000077.awsfcaj.com/vi/3-simplesubpub/3.2-order-fanout/) |
+| 6 | Em đọc mẫu AWS SAM và ghép từng đường dẫn API với hàm xử lý. Em đánh dấu phần cấu hình cần đổi nếu thêm một phương thức mới trên cùng đường dẫn. | 11/09/2026 | 11/09/2026 | [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html) · [Backend](https://000066.awsfcaj.com/vi/3-deployapp/3.2-backend/3.2.1-infrastructure/) |
 
-### Kết quả đạt được tuần 11:
+### Kết quả đạt được ở tuần 11:
 
-* **[Đề xuất — cần xác nhận]** Em sẽ dùng biểu đồ để chọn khoảng thời gian bất thường rồi mới mở log. Cách này giúp em thu hẹp số dòng cần đọc khi tìm lỗi.
-* Với điều kiện hai kỳ liên tiếp trong ví dụ, em biết một lần CPU tăng vọt chưa đủ kích hoạt cảnh báo nếu mức trung bình kỳ sau đã giảm dưới ngưỡng.
-* Em có thể kiểm tra riêng trạng thái alarm, trạng thái đăng ký SNS và thư thực tế trong hộp thư. Xác nhận đăng ký chỉ hoàn tất bước đăng ký nhận tin.
-* Em có thể dùng EventBridge để chọn sự kiện theo nội dung, SNS để gửi cho nhiều bên và SQS để từng bên xử lý theo tốc độ riêng.
+* Em biết vì sao một người đăng nhập hợp lệ vẫn có thể bị từ chối khi xem giao dịch của người khác. Sau khi kiểm tra token, ứng dụng còn phải kiểm tra chủ sở hữu giao dịch.
+* Khi đọc sơ đồ serverless, em có thể lần từ một yêu cầu HTTP đến hàm xử lý trong mẫu SAM. Với EventBridge, em sẽ xem sự kiện có khớp quy tắc trước khi kiểm tra đích nhận.

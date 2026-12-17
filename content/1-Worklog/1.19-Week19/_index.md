@@ -24,7 +24,7 @@ pre: " <b> 1.19. </b> "
 | Thursday | Compare summary fields with line items from AnalyzeExpense. Trace what goes to Bedrock when a receipt contains both unit prices and a total. | 05/11/2026 | 05/11/2026 | [Textract – AnalyzeExpense](https://docs.aws.amazon.com/textract/latest/APIReference/API_AnalyzeExpense.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
 | Friday | Compare editing and discarding a draft. Inspect the 180-day S3 image lifecycle and decide what to check after a lost upload response. | 06/11/2026 | 06/11/2026 | [S3 – Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |
 
-### Week 19 Achievements:
+### Achievements in Week 19:
 
 * I can explain why the image travels directly to a private bucket. The API issues a POST form scoped to the intended upload.
 * A 204 from S3 tells me the upload was accepted. I still need the job status to know whether receipt processing succeeded.

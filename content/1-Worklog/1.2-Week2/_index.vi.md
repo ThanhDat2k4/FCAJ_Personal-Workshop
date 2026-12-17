@@ -8,24 +8,20 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2:
 
-* **[Đề xuất — cần xác nhận]** Chọn cách đăng nhập phù hợp cho công việc hằng ngày.
-* Đọc một policy để biết ai có thể làm gì trên tài nguyên nào.
-* Kiểm tra danh tính dùng cho AWS CLI và cách theo dõi chi phí thực hành.
+* Tìm hiểu cách tạo tài khoản và kiểm tra credit trước khi bắt đầu lab.
+* Biết tìm khoản phát sinh ở đâu và khi nào cần liên hệ AWS Support.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | So sánh quyền của người dùng root với danh tính dùng thường ngày. Xem MFA bổ sung bước xác minh nào khi đăng nhập. | 06/07/2026 | 06/07/2026 | [Root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) · [MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
-| Thứ Ba | Vẽ lại quan hệ giữa user, group và policy trong ví dụ IAM. Xét trường hợp một thành viên rời nhóm và xác định quyền nào cần kiểm tra lại. | 07/07/2026 | 07/07/2026 | [IAM users & groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
-| Thứ Tư | Đọc các trường Effect, Action và Resource. Dùng ví dụ đọc một tệp S3 để phân biệt quyền liệt kê bucket với quyền lấy nội dung tệp. | 08/07/2026 | 08/07/2026 | [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
-| Thứ Năm | Theo dõi các bước chuyển role trong bài lab. So sánh chính sách tin cậy của role với chính sách quy định những thao tác role được phép thực hiện. | 09/07/2026 | 09/07/2026 | [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) · [Switch role](https://000002.awsfcaj.com/vi/4-switch-roles/4.3-switchrole/) |
-| Thứ Sáu | Xem cách chọn profile và Region trên CLI, rồi đọc kết quả mẫu của `aws sts get-caller-identity`. Tìm vị trí đặt ngưỡng cảnh báo chi phí cho tài khoản thực hành. | 10/07/2026 | 10/07/2026 | [AWS CLI](https://000011.awsfcaj.com/vi/3-installcli/) · [GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [Cost Budget](https://000007.awsfcaj.com/vi/2-cost-budgets/) |
+| 2 | Theo hướng dẫn tạo tài khoản AWS, em xem các bước xác minh email, chọn gói và đăng nhập Console lần đầu. Em tìm vị trí kiểm tra khoản credit khởi đầu của tài khoản đủ điều kiện. | 06/07/2026 | 06/07/2026 | [Create an AWS account](https://docs.aws.amazon.com/accounts/latest/reference/getting-started.html) · [Free Tier credits](https://000001.awsfcaj.com/3-chi%E1%BA%BFn-l%C6%B0%E1%BB%A3c-nh%E1%BA%ADn-%C4%91%E1%BB%A7-200-credit/) · [AWS Free Tier](https://aws.amazon.com/about-aws/whats-new/2025/07/aws-free-tier-credits-month-free-plan/) |
+| 3 | Em đối chiếu năm nhiệm vụ trong bài học với mục Explore AWS. Với EC2, Bedrock, Budgets, Lambda và RDS, em ghi riêng điều kiện hoàn thành và cách kiểm tra credit đã được cộng. | 07/07/2026 | 07/07/2026 | [Explore AWS](https://000001.awsfcaj.com/4-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-chi-ti%E1%BA%BFt-5-nhi%E1%BB%87m-v%E1%BB%A5-ki%E1%BA%BFm-ti%E1%BB%81n/) · [AWS Free Tier](https://aws.amazon.com/about-aws/whats-new/2025/07/aws-free-tier-credits-month-free-plan/) |
+| 4 | Trong ví dụ Billing, em lần từ tổng chi phí tháng đến từng dịch vụ và Region. Sau đó em so sánh phí sử dụng, phần được credit bù và số tiền còn phải trả. | 08/07/2026 | 08/07/2026 | [AWS Bills](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) · [AWS Credits](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html) |
+| 5 | Em xem cách tạo Cost Budget theo tháng, đặt ngưỡng theo chi phí thực tế và chọn email nhận cảnh báo. Em so sánh với trường hợp báo trước theo chi phí dự báo. | 09/07/2026 | 09/07/2026 | [AWS Budgets](https://000007.awsfcaj.com/vi/2-cost-budgets/) |
+| 6 | Giả sử còn phí sau khi kết thúc lab, em kiểm tra tài nguyên có thể còn chạy và soạn thử nội dung yêu cầu hỗ trợ thanh toán, gồm dịch vụ, Region và kỳ hóa đơn. | 10/07/2026 | 10/07/2026 | [Unexpected charges](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/checklistforunwantedcharges.html) · [AWS Support](https://000009.awsfcaj.com/vi/3-manage-cases/3.1-create-request/) |
 
-### Kết quả đạt được tuần 2:
+### Kết quả đạt được ở tuần 2:
 
-* **[Đề xuất — cần xác nhận]** Em sẽ dành tài khoản root cho các thao tác bắt buộc phải dùng đến nó. Với công việc thường ngày, em chọn danh tính chỉ có các quyền cần thiết.
-* Khi gặp lỗi AccessDenied, em có thể đối chiếu ARN của danh tính đang dùng với thao tác và tài nguyên trong policy. Việc này giúp em tránh cấp thêm quyền quá rộng chỉ để xử lý một lỗi.
-* Em phân biệt được cảnh báo ngân sách với giới hạn chi tiêu. Sau khi chi phí chạm ngưỡng, tài nguyên vẫn có thể tiếp tục phát sinh phí.
+* Em phân biệt được 100 USD ban đầu dành cho khách hàng mới đủ điều kiện với tối đa 100 USD có thể nhận thêm. Em cần xem lịch sử credit của tài khoản để biết số thực nhận.
+* Khi thấy chi phí tăng, em biết tìm dịch vụ và Region trên hóa đơn trước khi liên hệ hỗ trợ. Cảnh báo ngân sách giúp em phát hiện sớm, nhưng tài nguyên vẫn có thể tiếp tục tính phí.

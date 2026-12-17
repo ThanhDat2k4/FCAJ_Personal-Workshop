@@ -8,24 +8,20 @@ pre: " <b> 1.3. </b> "
 
 ### Mục tiêu tuần 3:
 
-* **[Đề xuất — cần xác nhận]** Đọc các lựa chọn khi khởi tạo một máy chủ Linux.
-* Xác định điều kiện để kết nối SSH và cách kiểm tra trạng thái máy.
-* Phân biệt vòng đời của máy chủ với dữ liệu trên ổ đĩa.
+* Chọn danh tính phù hợp cho công việc hằng ngày và đọc policy theo từng yêu cầu cụ thể.
+* Phân biệt quyền của nhóm với quyền tạm thời khi chuyển role.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Xem cấu hình Amazon Linux trong bài EC2. Tách thông tin thuộc AMI khỏi số vCPU và dung lượng RAM do loại instance quyết định. | 13/07/2026 | 13/07/2026 | [EC2](https://000004.awsfcaj.com/vi/1-introduce/) · [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) |
-| Thứ Ba | Lần theo các bước chọn subnet, key pair và security group. Ghi ra những thông tin cần có để kết nối từ máy cá nhân qua SSH. | 14/07/2026 | 14/07/2026 | [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
-| Thứ Tư | Đọc trạng thái running cùng các mục status check. Phân loại hai tình huống SSH chờ quá lâu và máy chủ từ chối khóa đăng nhập. | 15/07/2026 | 15/07/2026 | [Status checks](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
-| Thứ Năm | So sánh việc đổi loại instance với tăng dung lượng EBS. Xem dữ liệu và chi phí lưu trữ thay đổi thế nào khi dừng máy dùng EBS. | 16/07/2026 | 16/07/2026 | [Instance type](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.1-changeconfigureec2/) · [EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html) · [Stop & start](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html) |
-| Thứ Sáu | Xem cách tạo snapshot từ một volume và khôi phục thành volume mới. Rà lại các ổ đĩa và bản sao lưu cần kiểm tra khi kết thúc lab. | 17/07/2026 | 17/07/2026 | [EBS snapshots](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.2-createec2snapshot/) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html) |
+| 2 | Em so sánh quyền của người dùng root với danh tính dùng thường ngày. Xem MFA bổ sung bước xác minh nào khi đăng nhập. | 13/07/2026 | 13/07/2026 | [Root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) · [MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
+| 3 | Em vẽ lại quan hệ giữa user, group và policy trong ví dụ IAM. Xét trường hợp một thành viên rời nhóm và xác định quyền nào cần kiểm tra lại. | 14/07/2026 | 14/07/2026 | [IAM users & groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| 4 | Em đọc các trường Effect, Action và Resource. Dùng ví dụ đọc một tệp S3 để phân biệt quyền liệt kê bucket với quyền lấy nội dung tệp. | 15/07/2026 | 15/07/2026 | [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| 5 | Em theo dõi các bước chuyển role trong bài lab. So sánh chính sách tin cậy của role với chính sách quy định những thao tác role được phép thực hiện. | 16/07/2026 | 16/07/2026 | [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) · [Switch role](https://000002.awsfcaj.com/vi/4-switch-roles/4.3-switchrole/) |
+| 6 | Em thử giải thích vì sao một thành viên có thể đọc tệp nhưng không thể sửa tệp. Em lần theo nhóm, policy và role đang dùng để xác định quyền nào áp dụng cho yêu cầu. | 17/07/2026 | 17/07/2026 | [IAM users and groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policies](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) · [IAM roles](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) |
 
-### Kết quả đạt được tuần 3:
+### Kết quả đạt được ở tuần 3:
 
-* **[Đề xuất — cần xác nhận]** Em có thể chọn AMI theo hệ điều hành cần dùng, sau đó cân nhắc CPU và RAM riêng khi chọn loại máy.
-* Với lỗi SSH timeout, em sẽ kiểm tra đường mạng và nguồn được phép vào cổng 22. Nếu máy đã phản hồi nhưng từ chối khóa, em ưu tiên xem lại tên đăng nhập và private key.
-* Em biết dừng máy vẫn giữ lại ổ EBS và chi phí lưu trữ. Khi cần phục hồi dữ liệu từ snapshot, em có thể tạo volume mới để kiểm tra trước khi thay ổ cũ.
+* Em biết khi nào cần dùng root và vì sao nên bật MFA. Với việc thường ngày, em chọn danh tính chỉ có các quyền cần thiết.
+* Khi gặp AccessDenied, em sẽ kiểm tra danh tính hiện tại, hành động và tài nguyên bị từ chối trước khi đề nghị bổ sung quyền.

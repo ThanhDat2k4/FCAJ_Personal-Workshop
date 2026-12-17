@@ -8,20 +8,18 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Objectives:
 
-* **[Proposed — to confirm]** Get oriented at the AWS office in Ho Chi Minh City.
-* Find a starting point for learning AWS on Cloud Journey.
-* Understand where AWS resources run and how far a service extends.
+* Get to know the AWS office in Ho Chi Minh City and the workplace rules I need to follow.
+* Understand my responsibilities as an intern and what First Cloud AI Journey (FCAJ) expects of me.
+* Choose what to study on Cloud Journey the following week.
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** I was at the office on 3 July. The study activities and suggested reading still need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Friday | I spent my first day at the office getting to know the internship environment. My proposed study notes cover the Cloud Journey roadmap, finding EC2 and S3 in the console, and exploring how AWS groups Availability Zones into Regions. | 03/07/2026 | 03/07/2026 | [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) · [Regions & AZs](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html) |
+| Friday | On my first day at the office, I read the workplace rules, paying particular attention to professional conduct and my responsibilities as an intern. I looked into how to keep a daily worklog, reviewed the FCAJ requirements for the report and individual workshop, and picked a starting point on Cloud Journey. | 03/07/2026 | 03/07/2026 | [FCAJ guidelines](https://hcm-rules.awsfcaj.com/) · [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) |
 
-### Week 1 Achievements:
+### Achievements in Week 1:
 
-* **[Proposed — to confirm]** I can now find the virtual server lesson when I want to run an application and the S3 lesson when I need file storage.
-* I can explain how two servers in the same Region can run in different Availability Zones.
-* If a server seems to be missing from the console, I’d check the selected Region first.
+* Reading the workplace rules helped me understand the standards of conduct expected of me throughout the internship.
+* I know what to record each day so I can summarize my progress at the end of the week. Along with tasks and references, I plan to save lab steps and screenshots for my report and workshop guide.
+* I chose three topics for the following week — AWS account setup, Free Tier benefits and cost alerts in AWS Budgets.

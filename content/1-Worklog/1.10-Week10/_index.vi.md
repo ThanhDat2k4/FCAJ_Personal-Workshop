@@ -8,24 +8,20 @@ pre: " <b> 1.10. </b> "
 
 ### Mục tiêu tuần 10:
 
-* **[Đề xuất — cần xác nhận]** Theo dõi quá trình tạo và xác nhận tài khoản ứng dụng.
-* Nhận biết mục đích của từng loại token.
-* Xác định bước kiểm tra quyền trước khi trả dữ liệu.
+* Chọn khóa theo cách người dùng muốn tìm dữ liệu.
+* Theo dõi một yêu cầu từ API Gateway đến hàm Lambda.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Ngoài ngày 02/09, em cần đối chiếu lịch nghỉ của công ty để giữ lại đúng buổi học ngày 01/09 hoặc 03/09.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Đọc cấu hình user pool và app client. Đối chiếu các trường đăng ký với thông tin cần xác nhận trước lần đăng nhập đầu tiên. | 31/08/2026 | 31/08/2026 | [User pool](https://000081.awsfcaj.com/vi/2-create-user-pool/) · [Cognito API](https://000081.awsfcaj.com/vi/3-create-api-and-lambda-function/) |
-| Thứ Ba | Lịch nghỉ liền kề 02/09 cần xác nhận. Nếu có buổi học, lần theo ba bước đăng ký, xác nhận và đăng nhập trong ví dụ, rồi đối chiếu với các màn hình tương ứng. | 01/09/2026 | 01/09/2026 | [Cognito API](https://000081.awsfcaj.com/vi/3-create-api-and-lambda-function/) · [Frontend](https://000081.awsfcaj.com/vi/4-test-front-end/) · [Quốc khánh 2026](https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm) |
-| Thứ Tư | Nghỉ lễ Quốc khánh. Không ghi hoạt động thực tập. | 02/09/2026 | 02/09/2026 | [Quốc khánh 2026](https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm) |
-| Thứ Năm | Lịch nghỉ liền kề 02/09 cần xác nhận. Nếu có buổi học, so sánh ID token với access token và tìm trường thể hiện thời điểm hết hạn trong JWT mẫu. | 03/09/2026 | 03/09/2026 | [Cognito JWT](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) · [Quốc khánh 2026](https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm) |
-| Thứ Sáu | Xem cách gắn Cognito authorizer vào một phương thức REST API. Lập các tình huống cần kiểm tra khi thiếu token, token hết hạn và người dùng yêu cầu dữ liệu của tài khoản khác. | 04/09/2026 | 04/09/2026 | [REST API authorizer](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [Cognito JWT](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) |
+| 2 | Em đọc ví dụ bảng Music. Xác định thông tin nào mô tả một bài hát và tổ hợp nào phân biệt hai bài của cùng nghệ sĩ. | 31/08/2026 | 31/08/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/1-introduce/1.1-corecomponentsofamazondynamodb/) · [Primary key](https://000060.awsfcaj.com/vi/1-introduce/1.2-primarykey/) |
+| 3 | Em xem cách tìm bài hát theo nghệ sĩ bằng Query. Em thử thay nghệ sĩ bằng mã người dùng và tên bài hát bằng ngày kèm mã giao dịch để tìm các khoản chi trong tháng. | 01/09/2026 | 01/09/2026 | [Query](https://000060.awsfcaj.com/vi/2-prerequiste/2.1-useawsmanagementconsole/2.1.6-querydata/) · [Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [Query and Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-query-scan.html) |
+| 4 | Nghỉ lễ Quốc khánh. Không ghi hoạt động thực tập. | 02/09/2026 | 02/09/2026 | — |
+| 5 | Em đọc hàm Lambda xử lý ảnh và đối chiếu dữ liệu trong sự kiện mẫu với các trường mà hàm đọc. Em ghi lại cách kiểm tra kết quả khi gọi thử. | 03/09/2026 | 03/09/2026 | [Lambda](https://000078.awsfcaj.com/vi/2-resize-image-function/2-1-create-lambda-function/) · [Test event](https://000078.awsfcaj.com/vi/2-resize-image-function/2-4-test-lambda-function/) |
+| 6 | Em đọc phần khai báo API trong ví dụ SAM. Ghép đường dẫn và phương thức HTTP với hàm tương ứng rồi tìm vị trí các tham số trong proxy event. | 04/09/2026 | 04/09/2026 | [AWS SAM](https://000066.awsfcaj.com/vi/3-deployapp/3.2-backend/3.2.1-infrastructure/) · [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
 
-### Kết quả đạt được tuần 10:
+### Kết quả đạt được ở tuần 10:
 
-* **[Đề xuất — cần xác nhận]** Em phân biệt được nơi quản lý tài khoản người dùng là user pool và cấu hình ứng dụng kết nối với pool là app client.
-* Khi đọc JWT, em biết tìm thông tin danh tính trong ID token, còn phạm vi truy cập API có thể được thể hiện bằng scope trong access token.
-* Em sẽ tách hai câu hỏi khi bảo vệ API. Token có hợp lệ không, và người dùng này có được phép xem bản ghi đang yêu cầu không? Câu hỏi thứ hai cần được kiểm tra ở phía ứng dụng.
+* Với bảng giao dịch, em có thể dùng mã người dùng làm partition key và đặt ngày theo dạng YYYY-MM-DD ở đầu sort key. Nhờ đó, em có thể dùng tiền tố năm và tháng để lấy các khoản chi của một người.
+* Khi API trả về dữ liệu khác dự kiến, em biết kiểm tra phương thức và đường dẫn trước, rồi xem sự kiện Lambda nhận được và phản hồi mà hàm trả về.

@@ -8,24 +8,21 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives:
 
-* **[Proposed — to confirm]** Identify the input event and Lambda handler.
-* Read the mapping between an HTTP method and a function.
-* Trace an invocation from its HTTP response to the logs.
+* Compare metrics and logs to investigate a slow application.
+* Trace an alert and distinguish the two directions of DNS queries between a VPC and an on-premises network.
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday | Read the sample image function and identify its runtime, handler and input. Sketch what happens when an object arrives in S3. | 24/08/2026 | 24/08/2026 | [Lambda](https://000078.awsfcaj.com/vi/2-resize-image-function/2-1-create-lambda-function/) · [S3 event](https://000078.awsfcaj.com/vi/2-resize-image-function/2-4-test-lambda-function/) |
-| Tuesday | Separate permission to invoke the function from its permission to read and write images. Match S3 actions to resources in the execution role. | 25/08/2026 | 25/08/2026 | [IAM policy](https://000078.awsfcaj.com/vi/2-resize-image-function/2-3-create-policy-access-s3/) · [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) |
-| Wednesday | Review the API definition in the SAM example. Map an HTTP method and path to a function and locate the parameters in the proxy event. | 26/08/2026 | 26/08/2026 | [AWS SAM](https://000066.awsfcaj.com/vi/3-deployapp/3.2-backend/3.2.1-infrastructure/) · [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Thursday | Draft a valid request and one missing a required field. Sketch the expected statusCode and body for each response. | 27/08/2026 | 27/08/2026 | [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Friday | Read the Lambda START, END and REPORT lines. Match entries by RequestId and locate the duration of the example invocation. | 28/08/2026 | 28/08/2026 | [CloudWatch Logs](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-view.html) |
+| Monday | I located EC2 CPUUtilization by InstanceId. I compared the average and maximum over the same period to spot short spikes. | 24/08/2026 | 24/08/2026 | [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Tuesday | I read a Logs Insights query. I narrowed the window around an error and sort the records to see what happened just before it. | 25/08/2026 | 25/08/2026 | [Logs Insights](https://000008.awsfcaj.com/vi/4-cloud-watch-logs/4.2-logs-insights/) |
+| Wednesday | I studied the application error count alarm. I adapted it on paper to average CPU above 80% for two consecutive periods and identify the transition point. | 26/08/2026 | 26/08/2026 | [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) · [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Thursday | I followed the SNS email subscription and confirmation steps. I distinguished the confirmation message from a notification sent on an alarm transition. | 27/08/2026 | 27/08/2026 | [SNS subscriptions](https://000077.awsfcaj.com/vi/3-simplesubpub/3.1-subscribe/) · [SNS email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) |
+| Friday | I sketched two DNS queries, one from the office network into the VPC and one in the opposite direction. For each, I identified the Route 53 Resolver endpoint involved. | 28/08/2026 | 28/08/2026 | [Inbound endpoint](https://000010.awsfcaj.com/vi/5-setuphyriddns/5.3-createie/) · [Outbound endpoint](https://000010.awsfcaj.com/vi/5-setuphyriddns/5.1-createoe/) |
 
-### Week 9 Achievements:
+### Achievements in Week 9:
 
-* **[Proposed — to confirm]** I can trace a method and path at API Gateway to the event the handler receives. With proxy integration, the function also sets the HTTP response code.
-* If the function runs but cannot read an image, I’d check the execution role’s object permissions before changing the API.
-* When invocations overlap, I can use RequestId to isolate one call and find its duration in the REPORT line.
+* When CPU usage spikes, I can match the instance and time window to its logs. A single spike may leave the alarm unchanged, depending on how many periods must breach the threshold.
+* I can tell an SNS subscription confirmation apart from an alert. To check delivery, I would review both the alarm history and the inbox.
+* I would use an inbound endpoint for queries from the office into the VPC and an outbound endpoint to forward queries back to the office.

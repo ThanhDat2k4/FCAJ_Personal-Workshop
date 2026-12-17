@@ -8,24 +8,20 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Objectives:
 
-* **[Proposed — to confirm]** Understand the choices involved in launching a Linux server.
-* Identify SSH prerequisites and check instance health.
-* Separate the lifecycle of an instance from that of its storage.
+* Choose an identity for routine work and interpret policies for individual requests.
+* Distinguish group permissions from temporary role sessions.
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday | Review the Amazon Linux example. Separate what comes from the AMI from the vCPU count and memory set by the instance type. | 13/07/2026 | 13/07/2026 | [EC2](https://000004.awsfcaj.com/vi/1-introduce/) · [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) |
-| Tuesday | Follow the subnet, key pair and security group choices. List the connection details needed to start an SSH session from a laptop. | 14/07/2026 | 14/07/2026 | [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
-| Wednesday | Compare the running state with EC2 status checks. Separate an SSH timeout from a rejected key and identify where to start troubleshooting each one. | 15/07/2026 | 15/07/2026 | [Status checks](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
-| Thursday | Compare changing the instance type with increasing EBS capacity. Check what happens to data and storage charges when an EBS-backed instance stops. | 16/07/2026 | 16/07/2026 | [Instance type](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.1-changeconfigureec2/) · [EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html) · [Stop & start](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html) |
-| Friday | Trace how a snapshot of a volume can become a new volume. List the disks and backups worth checking at the end of a lab. | 17/07/2026 | 17/07/2026 | [EBS snapshots](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.2-createec2snapshot/) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html) |
+| Monday | I compared the root user with an everyday identity. I walked through the extra verification step that MFA adds to sign-in. | 13/07/2026 | 13/07/2026 | [Root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) · [MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
+| Tuesday | I sketched how users, groups and policies fit together in the IAM example. I considered which permissions to review when someone leaves a group. | 14/07/2026 | 14/07/2026 | [IAM users & groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Wednesday | I read the Effect, Action and Resource fields. I used an S3 file to distinguish listing a bucket from reading an object. | 15/07/2026 | 15/07/2026 | [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Thursday | I followed the role-switching example. I compared the role’s trust policy with the permissions it grants once assumed. | 16/07/2026 | 16/07/2026 | [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) · [Switch role](https://000002.awsfcaj.com/vi/4-switch-roles/4.3-switchrole/) |
+| Friday | I worked through why someone might be able to read a file but not edit it, tracing the group, policies and active role involved in each request. | 17/07/2026 | 17/07/2026 | [IAM users and groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policies](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) · [IAM roles](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) |
 
-### Week 3 Achievements:
+### Achievements in Week 3:
 
-* **[Proposed — to confirm]** I can choose an AMI for the operating system and assess CPU and memory separately when sizing the instance.
-* For an SSH timeout, I’d check the network path and permitted sources on port 22. If the host responds but rejects the key, I’d check the username and private key.
-* I know EBS storage persists and remains billable while the instance is stopped. I can restore a snapshot to a separate volume before replacing the original.
+* I can identify tasks that require root and explain why MFA matters. For routine work, I choose an identity with only the necessary access.
+* When I see AccessDenied, I check the active identity, action and resource before requesting more permissions.

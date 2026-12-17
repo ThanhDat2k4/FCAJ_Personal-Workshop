@@ -8,24 +8,20 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Objectives:
 
-* **[Proposed — to confirm]** Trace a browser request to an application server.
-* Interpret application health check settings.
-* Compare manual and automatic changes in capacity.
+* Check the account and Region before working with S3.
+* Learn how to organize files, serve a static website and clean up old versions.
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday | Sketch the FCAJ Management architecture. Locate the Application Load Balancer and its EC2 instances across Availability Zones. | 03/08/2026 | 03/08/2026 | [FCAJ Management](https://000006.awsfcaj.com/vi/1-introduction/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
-| Tuesday | Review the launch template fields. Identify the settings needed for a new instance to run the same application version as the original. | 04/08/2026 | 04/08/2026 | [Launch template](https://000006.awsfcaj.com/vi/3-create-launch-template/) |
-| Wednesday | Follow a listener rule to its target group. Compare the public listener port with the port used by the application. | 05/08/2026 | 05/08/2026 | [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
-| Thursday | Review the health check path, expected response codes and thresholds. Consider a running instance whose health endpoint returns 404. | 06/08/2026 | 06/08/2026 | [Health checks](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html) · [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) |
-| Friday | Model a group with a minimum of one, a desired capacity of two and a maximum of four. Trace the scaling policy as load rises and falls, then review cleanup order. | 07/08/2026 | 07/08/2026 | [Auto Scaling group](https://000006.awsfcaj.com/vi/6-create-auto-scaling-group/) · [Dynamic scaling](https://000006.awsfcaj.com/vi/7-test-solutions/7.3-test-dynamic-scaling-solution/) · [Cleanup](https://000006.awsfcaj.com/vi/8-cleanup/) |
+| Monday | I reviewed CLI installation and profile selection, identified the account and ARN in sample aws sts get-caller-identity output and checked the configured Region separately. | 03/08/2026 | 03/08/2026 | [AWS CLI](https://000011.awsfcaj.com/vi/3-installcli/) · [Profiles](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html) · [GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) |
+| Tuesday | I inspected the sample site files. I compared the root key index.html with images/logo.png and identify the prefix shared by image files. | 04/08/2026 | 04/08/2026 | [S3 upload](https://000057.awsfcaj.com/vi/2-prerequiste/2.2-uploaddata/) · [S3 object keys](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html) |
+| Wednesday | I reviewed Block Public Access. I compared requests for the same image from an authorized identity and an anonymous visitor. | 05/08/2026 | 05/08/2026 | [Block Public Access](https://000057.awsfcaj.com/vi/4-blockpublicaccess/) |
+| Thursday | I followed the index document setup for the website endpoint. I checked file names and case if the root URL fails to return the expected page. | 06/08/2026 | 06/08/2026 | [Website hosting](https://000057.awsfcaj.com/vi/3-staticwebsite/) · [Website endpoint](https://000057.awsfcaj.com/vi/6-testwebsite/) |
+| Friday | I worked through two logo replacements followed by a deletion and checked which versions and delete markers would remain before emptying the bucket. | 07/08/2026 | 07/08/2026 | [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) · [Clean up](https://000057.awsfcaj.com/vi/11-cleanup/) |
 
-### Week 6 Achievements:
+### Achievements in Week 6:
 
-* **[Proposed — to confirm]** I can distinguish the ALB’s routing decision for each request from the Auto Scaling group’s decision about how many instances to run.
-* For a persistently unhealthy target, I’d check the path and expected HTTP response before considering extra capacity.
-* In my example the group stops at four instances even if demand stays high. I’d then revisit the upper limit and each instance’s capacity.
+* I can verify the CLI identity before a task and use a prefix to find related images in a bucket.
+* If the page loads without its logo, I check the object key and read permissions. For a versioned bucket, I also check for older versions after deletion.

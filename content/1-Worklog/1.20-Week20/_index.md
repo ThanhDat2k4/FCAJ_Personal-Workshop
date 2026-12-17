@@ -24,7 +24,7 @@ pre: " <b> 1.20. </b> "
 | Thursday | Trace the JSON path under transcripts/ and the transcript extraction step. Review how a sentence with several amounts becomes a draft. | 12/11/2026 | 12/11/2026 | [Transcribe – Data formats](https://docs.aws.amazon.com/transcribe/latest/dg/how-input.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
 | Friday | Review how the browser schedules each status check. Define the wait for a synthetic WebM sample from S3 acceptance to the API response with PREVIEW. | 13/11/2026 | 13/11/2026 | [MDN – setTimeout](https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout) · [Transcribe – Get job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_GetTranscriptionJob.html) |
 
-### Week 20 Achievements:
+### Achievements in Week 20:
 
 * I can separate transcription errors from amount extraction errors. Once a transcript exists, I’d check the wording before investigating Bedrock extraction.
 * I know a job can keep running after polling stops. Checking the original job can prevent an unnecessary second upload.

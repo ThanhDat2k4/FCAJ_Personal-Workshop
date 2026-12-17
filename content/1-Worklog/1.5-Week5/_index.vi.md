@@ -8,24 +8,21 @@ pre: " <b> 1.5. </b> "
 
 ### Mục tiêu tuần 5:
 
-* **[Đề xuất — cần xác nhận]** Đọc đường dẫn tệp theo cách S3 tổ chức object.
-* Phân biệt quyền đọc tệp riêng tư với truy cập website công khai.
-* Tính đến phiên bản cũ khi dọn dữ liệu lab.
+* Lần theo quá trình khởi tạo và kết nối đến máy chủ Linux trong VPC.
+* Tìm hiểu cách bảo vệ dữ liệu trên EBS và cấp quyền cho ứng dụng đọc S3.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Xem cấu trúc bộ tệp của trang mẫu. So sánh key của index.html ở cấp gốc với images/logo.png và tìm phần prefix dùng để nhóm các ảnh. | 27/07/2026 | 27/07/2026 | [S3 upload](https://000057.awsfcaj.com/vi/2-prerequiste/2.2-uploaddata/) |
-| Thứ Ba | Đọc cấu hình Block Public Access. Xét hai yêu cầu đọc cùng một ảnh, một từ danh tính được cấp quyền và một từ khách ẩn danh. | 28/07/2026 | 28/07/2026 | [Block Public Access](https://000057.awsfcaj.com/vi/4-blockpublicaccess/) |
-| Thứ Tư | Theo dõi cách khai báo trang mặc định trên website endpoint. Kiểm tra tên tệp, chữ hoa và chữ thường nếu đường dẫn gốc không trả về trang mong muốn. | 29/07/2026 | 29/07/2026 | [Website hosting](https://000057.awsfcaj.com/vi/3-staticwebsite/) · [Website endpoint](https://000057.awsfcaj.com/vi/6-testwebsite/) |
-| Thứ Năm | Xét tình huống tải hai bản logo lên cùng một key khi bật Versioning. So sánh cách khôi phục bản cũ với việc dùng Lifecycle để quản lý các phiên bản lâu ngày. | 30/07/2026 | 30/07/2026 | [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) · [S3 Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) |
-| Thứ Sáu | Đọc trình tự dọn bucket mẫu. Kiểm tra cả phiên bản cũ và delete marker trước khi xóa bucket, đồng thời rà những tài nguyên phụ đã chọn trong bài. | 31/07/2026 | 31/07/2026 | [S3 cleanup](https://000057.awsfcaj.com/vi/11-cleanup/) · [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) |
+| 2 | Em xem cấu hình Amazon Linux trong bài EC2. Tách thông tin thuộc AMI khỏi số vCPU và dung lượng RAM do loại instance quyết định. | 27/07/2026 | 27/07/2026 | [EC2](https://000004.awsfcaj.com/vi/1-introduce/) · [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) |
+| 3 | Em lần theo các bước chọn subnet, key pair và security group. Ghi ra những thông tin cần có để kết nối từ máy cá nhân qua SSH. | 28/07/2026 | 28/07/2026 | [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
+| 4 | Em phân biệt trạng thái running với kết quả kiểm tra sức khỏe EC2. Trước khi thay đổi cấu hình máy, em xem ổ EBS nào vẫn được giữ khi dừng instance. | 29/07/2026 | 29/07/2026 | [EC2 status checks](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) · [Stop and start](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html) · [EC2 configuration](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.1-changeconfigureec2/) |
+| 5 | Em xem cách tạo snapshot từ một volume và khôi phục thành volume mới. Rà lại các ổ đĩa và bản sao lưu cần kiểm tra khi kết thúc lab. | 30/07/2026 | 30/07/2026 | [EBS snapshots](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.2-createec2snapshot/) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html) |
+| 6 | Theo ví dụ ứng dụng trên EC2 đọc tệp từ S3, em xem cách gắn IAM role vào máy và xác định quyền cần thiết để đọc đúng object. | 31/07/2026 | 31/07/2026 | [IAM role for EC2](https://000048.awsfcaj.com/vi/3-iamroleec2/3.2-useiamrole/) |
 
-### Kết quả đạt được tuần 5:
+### Kết quả đạt được ở tuần 5:
 
-* **[Đề xuất — cần xác nhận]** Em có thể dùng prefix images/ để tìm nhóm ảnh. Toàn bộ chuỗi images/logo.png mới là key của một ảnh cụ thể.
-* Khi trang mở được nhưng thiếu logo, em sẽ đối chiếu đường dẫn trong HTML với key trên S3 và quyền đọc chính ảnh đó. Em sẽ giữ dữ liệu riêng tách khỏi phần công khai của bài lab.
-* Em biết một lần xóa thông thường có thể chỉ thêm delete marker. Các phiên bản trước đó vẫn chiếm dung lượng cho tới khi được xóa.
+* Em có thể phân biệt lỗi SSH do đường mạng với lỗi xác thực khóa. Nếu kết nối hết thời gian chờ, em sẽ xem route và nguồn được phép vào cổng 22 trước.
+* Em biết có thể tạo volume mới từ snapshot để kiểm tra dữ liệu phục hồi. Khi dừng máy, em vẫn cần theo dõi phí lưu trữ EBS.
+* Em có thể giải thích cách ứng dụng dùng thông tin xác thực tạm thời từ role thay vì lưu khóa dài hạn trên máy.

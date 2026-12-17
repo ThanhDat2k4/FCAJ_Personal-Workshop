@@ -24,7 +24,7 @@ pre: " <b> 1.14. </b> "
 | Thursday | Place Textract on the receipt path and Transcribe on the audio path. Compare file permissions and the cost of pages, audio duration and Bedrock tokens. | 01/10/2026 | 01/10/2026 | [Textract – Pricing](https://aws.amazon.com/textract/pricing/) · [Transcribe – Pricing](https://aws.amazon.com/transcribe/pricing/) · [Bedrock – Pricing](https://aws.amazon.com/bedrock/pricing/) |
 | Friday | I attended Fireside Chat with Dr. Werner Vogels at 09:00 in Ho Chi Minh City. The story behind DynamoDB made me consider which reads the application would perform most often. | 02/10/2026 | 02/10/2026 | [Event 2](../../4-eventparticipated/4.2-event2/) |
 
-### Week 14 Achievements:
+### Achievements in Week 14:
 
 * I can point out which requests finish with an API response and which leave a job to follow.
 * I separated reminders and weekly reports from the browser session so they can run after the user closes the app.

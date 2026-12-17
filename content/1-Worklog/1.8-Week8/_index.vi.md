@@ -8,24 +8,22 @@ pre: " <b> 1.8. </b> "
 
 ### Mục tiêu tuần 8:
 
-* **[Đề xuất — cần xác nhận]** Mô tả dữ liệu theo table, item và attribute.
-* Chọn khóa dựa trên câu hỏi ứng dụng cần trả lời.
-* So sánh chi phí đọc của các cách tìm dữ liệu.
+* Theo dõi yêu cầu từ trình duyệt tới một máy chủ ứng dụng.
+* Đọc cấu hình kiểm tra tình trạng ứng dụng.
+* So sánh điều chỉnh số máy thủ công và tự động.
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ Hai | Đọc ví dụ bảng Music. Xác định thông tin nào mô tả một bài hát và tổ hợp nào phân biệt hai bài của cùng nghệ sĩ. | 17/08/2026 | 17/08/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/1-introduce/1.1-corecomponentsofamazondynamodb/) · [Primary key](https://000060.awsfcaj.com/vi/1-introduce/1.2-primarykey/) |
-| Thứ Ba | Lần theo thao tác thêm một bài hát và sửa thông tin album. So sánh các trường dùng để tìm đúng item với trường cần thay đổi. | 18/08/2026 | 18/08/2026 | [PutItem](https://000060.awsfcaj.com/vi/2-prerequiste/2.1-useawsmanagementconsole/2.1.3-writedata/) · [UpdateItem](https://000060.awsfcaj.com/vi/2-prerequiste/2.1-useawsmanagementconsole/2.1.5-updatedata/) |
-| Thứ Tư | Đọc ví dụ Query theo nghệ sĩ rồi thu hẹp theo tên bài hát. So sánh với Scan có bộ lọc khi chỉ cần một phần nhỏ của bảng. | 19/08/2026 | 19/08/2026 | [Query](https://000060.awsfcaj.com/vi/2-prerequiste/2.1-useawsmanagementconsole/2.1.6-querydata/) · [Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [Query & Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-query-scan.html) |
-| Thứ Năm | Xét câu hỏi tìm theo tên album khi chưa biết nghệ sĩ. Đọc cách truy vấn qua chỉ mục phụ và cân nhắc phần dữ liệu phải lưu thêm. | 20/08/2026 | 20/08/2026 | [GSI](https://000060.awsfcaj.com/vi/2-prerequiste/2.1-useawsmanagementconsole/2.1.8-querytheglobalsecondaryindex/) · [Secondary indexes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html) |
-| Thứ Sáu | Thử trên giấy một bảng chi tiêu với mã người dùng và chuỗi ngày kèm mã giao dịch. Viết điều kiện cho một tháng, rồi so sánh hai chế độ dung lượng khi số lượt ghi thay đổi. | 21/08/2026 | 21/08/2026 | [Primary key](https://000060.awsfcaj.com/vi/1-introduce/1.2-primarykey/) · [Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [Capacity modes](https://000060.awsfcaj.com/vi/1-introduce/1.6-readwritecapacitymode/) |
+| 2 | Em phác lại sơ đồ ứng dụng FCAJ Management. Xác định vị trí của Application Load Balancer và các máy EC2 ở từng Availability Zone. | 17/08/2026 | 17/08/2026 | [FCAJ Management](https://000006.awsfcaj.com/vi/1-introduction/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
+| 3 | Em xem các trường trong Launch Template. Chọn những thông tin cần giữ nhất quán để máy mới chạy cùng phiên bản ứng dụng với máy ban đầu. | 18/08/2026 | 18/08/2026 | [Launch template](https://000006.awsfcaj.com/vi/3-create-launch-template/) |
+| 4 | Em lần theo listener tới target group. So sánh cổng nhận yêu cầu của load balancer với cổng ứng dụng đang lắng nghe. | 19/08/2026 | 19/08/2026 | [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
+| 5 | Em đọc đường dẫn, mã phản hồi và ngưỡng của health check. Xét trường hợp EC2 vẫn chạy nhưng trang kiểm tra trả về mã 404. | 20/08/2026 | 20/08/2026 | [Health checks](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html) · [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) |
+| 6 | Em đặt ví dụ nhóm có tối thiểu một máy, mong muốn hai máy và tối đa bốn máy. Theo dõi cách chính sách phản ứng khi tải tăng rồi giảm và xem thứ tự dọn tài nguyên. | 21/08/2026 | 21/08/2026 | [Auto Scaling group](https://000006.awsfcaj.com/vi/6-create-auto-scaling-group/) · [Dynamic scaling](https://000006.awsfcaj.com/vi/7-test-solutions/7.3-test-dynamic-scaling-solution/) · [Cleanup](https://000006.awsfcaj.com/vi/8-cleanup/) |
 
-### Kết quả đạt được tuần 8:
+### Kết quả đạt được ở tuần 8:
 
-* **[Đề xuất — cần xác nhận]** Em phân biệt được partition key dùng để nhóm các mục cùng giá trị khóa và sort key dùng để sắp xếp, phân biệt từng mục trong nhóm.
-* Với bài toán như FinMate AI, em có thể chọn mã người dùng làm partition key và dạng 2026-08-17#A01 làm sort key. Điều kiện begins_with trên tiền tố 2026-08 giúp lấy giao dịch tháng 8 của riêng người đó.
-* Em biết bộ lọc của Scan chỉ loại bớt kết quả sau khi đọc. Nếu một kiểu tra cứu khác xuất hiện thường xuyên, em sẽ cân nhắc thêm chỉ mục và tính cả chi phí ghi.
+* Em phân biệt được việc chọn máy để chuyển tiếp từng yêu cầu với việc điều chỉnh số máy phục vụ. ALB và Auto Scaling Group đảm nhiệm hai việc này riêng biệt.
+* Nếu một target liên tục bị đánh dấu unhealthy, em sẽ thử đối chiếu đường dẫn và mã HTTP mong đợi trước khi nghĩ tới việc tăng số máy.
+* Với giới hạn bốn máy trong ví dụ, em biết nhóm sẽ không tự tăng lên năm máy dù tải vẫn cao. Đây là lúc cần xem lại giới hạn và khả năng xử lý của từng máy.
