@@ -6,15 +6,19 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-I started my internship with First Cloud AI Journey (AWS HCM) on **3 July 2026**, with a scheduled end date of **31 December 2026**. In the 24 entries below, I focus on AWS self-study with [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) in Weeks 1–12 and on my individual workshop, **FinMate AI**, in Weeks 13–24. The workshop explores an expense tracker for students.
+On **3 July 2026**, I arrived at the AWS office in Ho Chi Minh City for my first day with First Cloud AI Journey. My internship is scheduled to end on **31 December 2026**. I’ve organized this worklog into two phases to show how my AWS studies connect to my individual project.
 
-I organized this draft by session so I can match the entries against my actual work. Items labeled **[Proposed — to confirm]** are suggestions. I’ll add session dates once I can verify them. [FCAJ Worklog requirements](https://hcm-rules.awsfcaj.com/3-project/)
+**Phase 1 (Weeks 1–12)** began with a day of orientation. From the second week onward, I set aside weekdays for self-study using [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/). I started with access permissions, servers and networking before moving on to data storage, APIs and monitoring. The last week explores how AWS services handle text, images and speech.
 
-**Week 1:** [AWS account, cost tracking, and IAM](1.1-week1/)
+**Phase 2 (Weeks 13–24, 21 September to 11 December 2026)** focuses on [FinMate AI](https://github.com/ThanhDat2k4/FinMate-AI). I started with a simple question. How could a student quickly record breakfast and parking together but still review each expense separately? That question guided the ledger design, text, receipt and voice input, deployment on AWS and preparation of the workshop. The source links document the implementation. Where I have no original daily notes, the dates assigned to tasks still need confirmation.
 
-**Week 2:** [Amazon S3 and object access](1.2-week2/)
+Following the [FCAJ worklog guidelines](https://hcm-rules.awsfcaj.com/3-project/), I organize tasks by day and outcomes by week. In this draft, **[Proposed — to confirm]** covers the group of entries that follows. The dates show the schedule for review, and the links suggest reading for each session.
 
-**Week 3:** [VPC networking and Amazon EC2](1.3-week3/)
+**Week 1:** [My first day at AWS HCM and cloud fundamentals](1.1-week1/)
+
+**Week 2:** [Identities and permissions in AWS IAM](1.2-week2/)
+
+**Week 3:** [Linux instances on EC2 and EBS storage](1.3-week3/)
 
 **Week 4:** [IAM roles, CloudWatch, and notifications](1.4-week4/)
 
@@ -34,26 +38,26 @@ I organized this draft by session so I can match the entries against my actual w
 
 **Week 12:** [Amazon Bedrock and structured results](1.12-week12/)
 
-**Week 13:** [FinMate AI scope and completion criteria](1.13-week13/)
+**Week 13:** [From student spending habits to the FinMate AI proposal](1.13-week13/)
 
-**Week 14:** [FinMate AI architecture, prerequisites, and cost assumptions](1.14-week14/)
+**Week 14:** [Designing three processing paths on AWS](1.14-week14/)
 
-**Week 15:** [FinMate AI infrastructure with AWS SAM and IAM](1.15-week15/)
+**Week 15:** [Setting up the toolchain, AWS SAM and DynamoDB](1.15-week15/)
 
-**Week 16:** [FinMate AI sign-in and REST API routing](1.16-week16/)
+**Week 16:** [Cognito sign-in and REST API access](1.16-week16/)
 
-**Week 17:** [FinMate AI transaction and budget data](1.17-week17/)
+**Week 17:** [Ledger entries, categories and monthly budgets](1.17-week17/)
 
-**Week 18:** [FinMate AI text expense entry with Bedrock](1.18-week18/)
+**Week 18:** [Extracting multiple expenses from a Vietnamese sentence](1.18-week18/)
 
-**Week 19:** [FinMate AI receipt uploads and extraction](1.19-week19/)
+**Week 19:** [From receipt image to draft with S3 and Textract](1.19-week19/)
 
-**Week 20:** [FinMate AI voice entry and asynchronous processing](1.20-week20/)
+**Week 20:** [Voice input with Transcribe and EventBridge](1.20-week20/)
 
-**Week 21:** [FinMate AI mobile interface and dashboard](1.21-week21/)
+**Week 21:** [React PWA, transaction history and weekly trends](1.21-week21/)
 
-**Week 22:** [FinMate AI budget alerts and weekly reports](1.22-week22/)
+**Week 22:** [Budget alerts, scheduled reminders and mock tests](1.22-week22/)
 
-**Week 23:** [FinMate AI end-to-end validation](1.23-week23/)
+**Week 23:** [Deploying FinMate AI in Singapore and checking the release](1.23-week23/)
 
-**Week 24:** [FinMate AI workshop review, demo, and cleanup](1.24-week24/)
+**Week 24:** [Reviewing operations and refining the workshop guide](1.24-week24/)

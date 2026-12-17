@@ -8,19 +8,25 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives:
 
-* **[Proposed — to confirm]** I wanted to read the output of Textract and Transcribe and see where each service fits in a data entry flow.
+* **[Proposed — to confirm]** Choose a metric that reflects the problem being investigated.
+* Trace an alarm from CloudWatch to an SNS subscriber.
+* Distinguish event matching, notification delivery and queueing.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Inspect the expected Textract input and output for a receipt. Mark fields for the merchant and total. | To confirm | To confirm | Suggested sources — [Receipt analysis with Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Session 2 | **[Proposed — to confirm]** Compare receipt summary fields with item lines. Pick one case where text or an amount needs to be checked against the image. | To confirm | To confirm | Suggested sources — [Receipt analysis with Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Session 3 | **[Proposed — to confirm]** Review the language and media settings for a Vietnamese transcription job. Identify what the job needs from S3. | To confirm | To confirm | Suggested sources — [Transcribe supported languages](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) · [Starting a transcription job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) |
-| Session 4 | **[Proposed — to confirm]** Trace the job from submission to completion or failure. Identify where to read the output location when the job succeeds. | To confirm | To confirm | Suggested sources — [Starting a transcription job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Transcribe events](https://docs.aws.amazon.com/transcribe/latest/dg/monitoring-events.html) |
-| Session 5 | **[Proposed — to confirm]** Compare a receipt image and an audio sample as data sources. List which extracted values require review before the application uses them. | To confirm | To confirm | Suggested sources — [Receipt analysis with Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) · [Transcribe supported languages](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
+| Monday | Locate EC2 CPUUtilization by InstanceId. Compare the average and maximum over the same period to spot short spikes. | 07/09/2026 | 07/09/2026 | [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Tuesday | Read a Logs Insights query. Narrow the window around an error and sort the records to see what happened just before it. | 08/09/2026 | 08/09/2026 | [Logs Insights](https://000008.awsfcaj.com/vi/4-cloud-watch-logs/4.2-logs-insights/) |
+| Wednesday | Study the application error count alarm. Adapt it on paper to average CPU above 80% for two consecutive periods and identify the transition point. | 09/09/2026 | 09/09/2026 | [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) · [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Thursday | Follow the SNS email subscription and confirmation steps. Distinguish the confirmation message from a notification sent on an alarm transition. | 10/09/2026 | 10/09/2026 | [SNS subscriptions](https://000077.awsfcaj.com/vi/3-simplesubpub/3.1-subscribe/) · [SNS email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) |
+| Friday | Read an EventBridge pattern using source and detail-type. Compare event selection with the example of SNS delivering one order to multiple SQS queues. | 11/09/2026 | 11/09/2026 | [EventBridge patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [SNS fan-out](https://000077.awsfcaj.com/vi/3-simplesubpub/3.2-order-fanout/) |
 
 ### Week 11 Achievements:
 
-* **[Proposed — to confirm]** I can distinguish Textract summary fields from line items and identify which extracted values I would compare with the receipt.
-* **[Proposed — to confirm]** I can explain how to check a batch transcription job’s status and locate the transcript before using it in another step.
+* **[Proposed — to confirm]** I’d use the graph to narrow down the unusual period before opening the logs, reducing the number of entries to inspect.
+* Under my two-period rule, one CPU spike would be insufficient if the next period’s average fell below the threshold.
+* I can check alarm state, SNS subscription state and actual email delivery separately. Confirming the subscription establishes that the address is subscribed.
+* I can use EventBridge to match events, SNS to distribute messages and SQS to let each consumer work at its own pace.

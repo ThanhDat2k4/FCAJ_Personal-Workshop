@@ -8,19 +8,24 @@ pre: " <b> 1.5. </b> "
 
 ### Mục tiêu tuần 5:
 
-* **[Đề xuất — cần xác nhận]** Amazon DynamoDB và cách truy vấn dữ liệu. Mình muốn chọn khóa dựa trên câu hỏi ứng dụng cần trả lời, chẳng hạn làm sao lấy các bản ghi của một người dùng theo thứ tự.
+* **[Đề xuất — cần xác nhận]** Đọc đường dẫn tệp theo cách S3 tổ chức object.
+* Phân biệt quyền đọc tệp riêng tư với truy cập website công khai.
+* Tính đến phiên bản cũ khi dọn dữ liệu lab.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Xem partition key và sort key qua bảng lab nhỏ. Kiểm tra tổ hợp khóa nào định danh một mục dữ liệu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Tạo bản ghi mẫu cho hai người dùng. Kiểm tra các khóa mẫu có tách được dữ liệu của từng người và giữ thứ tự trong mỗi phân vùng không. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Truy vấn theo một partition key và thêm điều kiện cho sort key. So sánh các mục trả về với bộ dữ liệu nhỏ đã chuẩn bị. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) · [Điều kiện khóa DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Đối chiếu bài DynamoDB với bài nhập môn RDS. Dùng một câu hỏi tra cứu cụ thể để giải thích hai cách thiết kế trả lời ra sao. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon RDS](https://000005.awsfcaj.com/) · [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Xem cách lưu khoản chi và hạn mức của một người dùng trong cùng bảng. Phác thảo khóa rồi đối chiếu với các truy vấn ứng dụng cần. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
+| Thứ Hai | Xem cấu trúc bộ tệp của trang mẫu. So sánh key của index.html ở cấp gốc với images/logo.png và tìm phần prefix dùng để nhóm các ảnh. | 27/07/2026 | 27/07/2026 | [S3 upload](https://000057.awsfcaj.com/vi/2-prerequiste/2.2-uploaddata/) |
+| Thứ Ba | Đọc cấu hình Block Public Access. Xét hai yêu cầu đọc cùng một ảnh, một từ danh tính được cấp quyền và một từ khách ẩn danh. | 28/07/2026 | 28/07/2026 | [Block Public Access](https://000057.awsfcaj.com/vi/4-blockpublicaccess/) |
+| Thứ Tư | Theo dõi cách khai báo trang mặc định trên website endpoint. Kiểm tra tên tệp, chữ hoa và chữ thường nếu đường dẫn gốc không trả về trang mong muốn. | 29/07/2026 | 29/07/2026 | [Website hosting](https://000057.awsfcaj.com/vi/3-staticwebsite/) · [Website endpoint](https://000057.awsfcaj.com/vi/6-testwebsite/) |
+| Thứ Năm | Xét tình huống tải hai bản logo lên cùng một key khi bật Versioning. So sánh cách khôi phục bản cũ với việc dùng Lifecycle để quản lý các phiên bản lâu ngày. | 30/07/2026 | 30/07/2026 | [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) · [S3 Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) |
+| Thứ Sáu | Đọc trình tự dọn bucket mẫu. Kiểm tra cả phiên bản cũ và delete marker trước khi xóa bucket, đồng thời rà những tài nguyên phụ đã chọn trong bài. | 31/07/2026 | 31/07/2026 | [S3 cleanup](https://000057.awsfcaj.com/vi/11-cleanup/) · [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) |
 
 ### Kết quả đạt được tuần 5:
 
-* **[Đề xuất — cần xác nhận]** Mình giải thích được cách partition key gom các mục dữ liệu liên quan trong DynamoDB và cách sort key sắp xếp chúng trong cùng nhóm. Với bảng dùng khóa chính ghép, hai khóa này kết hợp để xác định một mục dữ liệu.
-* **[Đề xuất — cần xác nhận]** Với FinMate AI, mình có thể phác thảo truy vấn chi tiêu theo tháng bằng partition key `USER#<id>` và tiền tố sort key `EXPENSE#YYYY-MM`. Tiền tố này giúp lấy đúng các khoản chi của người dùng trong tháng cần xem và loại các bản ghi hạn mức.
+* **[Đề xuất — cần xác nhận]** Em có thể dùng prefix images/ để tìm nhóm ảnh. Toàn bộ chuỗi images/logo.png mới là key của một ảnh cụ thể.
+* Khi trang mở được nhưng thiếu logo, em sẽ đối chiếu đường dẫn trong HTML với key trên S3 và quyền đọc chính ảnh đó. Em sẽ giữ dữ liệu riêng tách khỏi phần công khai của bài lab.
+* Em biết một lần xóa thông thường có thể chỉ thêm delete marker. Các phiên bản trước đó vẫn chiếm dung lượng cho tới khi được xóa.

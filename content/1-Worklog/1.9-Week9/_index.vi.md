@@ -8,19 +8,24 @@ pre: " <b> 1.9. </b> "
 
 ### Mục tiêu tuần 9:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn lần theo sự kiện từ dịch vụ phát sự kiện đến thành phần xử lý.
+* **[Đề xuất — cần xác nhận]** Nhận diện sự kiện đầu vào và phần xử lý của Lambda.
+* Đọc cấu hình nối một phương thức HTTP với hàm xử lý.
+* Theo dõi một lượt gọi từ phản hồi HTTP tới log.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Đọc ví dụ Cloud Journey, xác định nơi phát sự kiện, rule và đích xử lý. Phác thảo đường đi của dữ liệu giữa các thành phần. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey — kiến trúc hướng sự kiện](https://000054.awsfcaj.com/) · [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Tách sự kiện mẫu thành nguồn, loại chi tiết và các trường dữ liệu chi tiết. Chọn các trường cần để khớp một trạng thái. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Mẫu sự kiện EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** So sánh hai sự kiện cùng nguồn nhưng khác trạng thái. Dự đoán sự kiện nào được rule mẫu chuyển tiếp. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Mẫu sự kiện EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Xác định đích nhận sự kiện khớp rule. Ghi dòng log cần tìm để biết hàm Lambda đích đã nhận sự kiện. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) · [Log Lambda trên CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** So sánh rule kích hoạt theo sự kiện với lịch kích hoạt theo thời gian. Gắn mỗi loại với một ví dụ và điều kiện kích hoạt dự kiến. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Quy tắc EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) · [Các loại lịch của EventBridge Scheduler](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) |
+| Thứ Hai | Đọc hàm xử lý ảnh mẫu và tìm runtime, handler cùng dữ liệu đầu vào. Phác lại luồng khi một object được tải lên S3. | 24/08/2026 | 24/08/2026 | [Lambda](https://000078.awsfcaj.com/vi/2-resize-image-function/2-1-create-lambda-function/) · [S3 event](https://000078.awsfcaj.com/vi/2-resize-image-function/2-4-test-lambda-function/) |
+| Thứ Ba | Tách quyền gọi hàm khỏi quyền hàm dùng để đọc và ghi ảnh. Đối chiếu các thao tác S3 với tài nguyên trong execution role. | 25/08/2026 | 25/08/2026 | [IAM policy](https://000078.awsfcaj.com/vi/2-resize-image-function/2-3-create-policy-access-s3/) · [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) |
+| Thứ Tư | Đọc phần khai báo API trong ví dụ SAM. Ghép đường dẫn và phương thức HTTP với hàm tương ứng rồi tìm vị trí các tham số trong proxy event. | 26/08/2026 | 26/08/2026 | [AWS SAM](https://000066.awsfcaj.com/vi/3-deployapp/3.2-backend/3.2.1-infrastructure/) · [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
+| Thứ Năm | Soạn hai yêu cầu mẫu, một hợp lệ và một thiếu trường bắt buộc. Viết phản hồi dự kiến cho từng trường hợp với statusCode và body. | 27/08/2026 | 27/08/2026 | [Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
+| Thứ Sáu | Đọc các dòng START, END và REPORT của Lambda. Dùng RequestId trong ví dụ để ghép các dòng thuộc cùng lượt gọi và tìm thời gian xử lý. | 28/08/2026 | 28/08/2026 | [CloudWatch Logs](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-view.html) |
 
 ### Kết quả đạt được tuần 9:
 
-* **[Đề xuất — cần xác nhận]** Mình đọc được mẫu sự kiện và có thể dự đoán các ví dụ khác nhau về nguồn, loại hoặc trạng thái có khớp hay không.
-* **[Đề xuất — cần xác nhận]** Mình giải thích được khi nào dùng quy tắc phản ứng với sự kiện và khi nào dùng lịch để gọi đích vào thời điểm đã chọn.
+* **[Đề xuất — cần xác nhận]** Em có thể lần theo một yêu cầu từ phương thức và đường dẫn tại API Gateway tới event mà handler nhận được. Với proxy integration, hàm cũng quyết định mã HTTP trả về.
+* Nếu Lambda chạy được nhưng không đọc được ảnh, em sẽ xem quyền trên object của execution role trước khi sửa cấu hình API.
+* Khi nhiều lượt gọi xuất hiện sát nhau, em biết dùng RequestId để đọc đúng nhóm log và tìm thời gian xử lý trong dòng REPORT.

@@ -8,21 +8,24 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Objectives:
 
-* **[Proposed — to confirm]** Amazon S3 and object access. I wanted to understand how S3 stores files and what changes when I serve a static website from a bucket.
-* My initial draft mentions the S3 static website exercise. I included it here so I can match it to the session where I worked on it.
+* **[Proposed — to confirm]** Choose an appropriate identity for everyday tasks.
+* Trace a permission from an identity to a specific action and resource.
+* Check which identity the CLI uses and how to track lab costs.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Create a practice bucket and upload files under two prefixes. Check the object keys and Region in the console. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Try listing and downloading one object through the AWS CLI. Compare its path and content with the file shown in the console. | To confirm | To confirm | Suggested sources — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) · [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Session 3 | **[Proposed — to confirm]** Review Block Public Access on a private bucket. Compare a request from the authorized identity with an anonymous request for the same sample file. | To confirm | To confirm | Suggested sources — [Cloud Journey: S3 security](https://000069.awsfcaj.com/) |
-| Session 4 | **[Proposed — to confirm]** Use a separate demo bucket to explore static website hosting with an `index.html` file. Check which URL serves the page and which settings the lab requires. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Review the objects and settings left by the website lab. Look for a final resource check after removing the demo files and bucket. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) · [Emptying an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) |
+| Monday | Compare the root user with an everyday identity. Walk through the extra verification step that MFA adds to sign-in. | 06/07/2026 | 06/07/2026 | [Root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) · [MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
+| Tuesday | Sketch how users, groups and policies fit together in the IAM example. Consider which permissions to review when someone leaves a group. | 07/07/2026 | 07/07/2026 | [IAM users & groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Wednesday | Read the Effect, Action and Resource fields. Use an S3 file to distinguish listing a bucket from reading an object. | 08/07/2026 | 08/07/2026 | [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Thursday | Follow the role-switching example. Compare the role’s trust policy with the permissions it grants once assumed. | 09/07/2026 | 09/07/2026 | [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) · [Switch role](https://000002.awsfcaj.com/vi/4-switch-roles/4.3-switchrole/) |
+| Friday | Review CLI profiles and Regions, then interpret sample output from `aws sts get-caller-identity`. Locate the alert threshold for a lab cost budget. | 10/07/2026 | 10/07/2026 | [AWS CLI](https://000011.awsfcaj.com/vi/3-installcli/) · [GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [Cost Budget](https://000007.awsfcaj.com/vi/2-cost-budgets/) |
 
 ### Week 2 Achievements:
 
-* **[Proposed — to confirm]** I can read an S3 object key such as `images/logo.png`, identify the `images/` prefix, and use that prefix to find related files in a listing.
-* **[Proposed — to confirm]** I can explain which permissions I’d check for a private object and which settings I’d check when an S3 static website endpoint serves an `index.html` page to anonymous visitors.
-* **[Proposed — to confirm]** I know what to check when wrapping up the lab. I’d verify that the demo objects are gone, then check whether the lab bucket still appears in the bucket list.
+* **[Proposed — to confirm]** I’d reserve root access for tasks that require it and use an identity with limited permissions for routine work.
+* When I see AccessDenied, I can check the caller’s ARN, the requested action and the resource before considering any broader permissions.
+* I know a budget alert is a warning. Running resources can still incur charges after the threshold is reached.

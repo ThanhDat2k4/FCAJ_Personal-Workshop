@@ -8,19 +8,24 @@ pre: " <b> 1.3. </b> "
 
 ### Mục tiêu tuần 3:
 
-* **[Đề xuất — cần xác nhận]** Mạng VPC và Amazon EC2. Mình muốn lần theo đường kết nối đến EC2 để hiểu bảng định tuyến của subnet và security group ảnh hưởng thế nào đến việc truy cập.
+* **[Đề xuất — cần xác nhận]** Đọc các lựa chọn khi khởi tạo một máy chủ Linux.
+* Xác định điều kiện để kết nối SSH và cách kiểm tra trạng thái máy.
+* Phân biệt vòng đời của máy chủ với dữ liệu trên ổ đĩa.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Phác thảo VPC thực hành có subnet công khai và riêng tư, ghi lại các dải CIDR rồi kiểm tra xem có bị chồng lấn không. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Xem bảng định tuyến của subnet công khai và lần theo tuyến qua internet gateway. Kiểm tra subnet nào gắn với bảng định tuyến nào. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Xem lại AMI, loại instance và ổ lưu trữ trước khi tạo EC2 trong lab. Dùng status checks để xác định khi nào máy sẵn sàng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Đối chiếu tác động của security group đến việc truy cập EC2. Ghi lại nguồn được phép trong inbound rule và kết quả kết nối từ nguồn đó. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) · [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Xem thứ tự dọn instance và tài nguyên mạng. Kiểm tra còn ổ đĩa hoặc địa chỉ IP công cộng nào được cấp riêng cho lab hay không. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon EC2](https://000004.awsfcaj.com/) · [Cloud Journey: Amazon VPC](https://000003.awsfcaj.com/) |
+| Thứ Hai | Xem cấu hình Amazon Linux trong bài EC2. Tách thông tin thuộc AMI khỏi số vCPU và dung lượng RAM do loại instance quyết định. | 13/07/2026 | 13/07/2026 | [EC2](https://000004.awsfcaj.com/vi/1-introduce/) · [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) |
+| Thứ Ba | Lần theo các bước chọn subnet, key pair và security group. Ghi ra những thông tin cần có để kết nối từ máy cá nhân qua SSH. | 14/07/2026 | 14/07/2026 | [Amazon Linux](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.1-createlinuxinstance/) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
+| Thứ Tư | Đọc trạng thái running cùng các mục status check. Phân loại hai tình huống SSH chờ quá lâu và máy chủ từ chối khóa đăng nhập. | 15/07/2026 | 15/07/2026 | [Status checks](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) · [SSH](https://000004.awsfcaj.com/vi/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
+| Thứ Năm | So sánh việc đổi loại instance với tăng dung lượng EBS. Xem dữ liệu và chi phí lưu trữ thay đổi thế nào khi dừng máy dùng EBS. | 16/07/2026 | 16/07/2026 | [Instance type](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.1-changeconfigureec2/) · [EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html) · [Stop & start](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html) |
+| Thứ Sáu | Xem cách tạo snapshot từ một volume và khôi phục thành volume mới. Rà lại các ổ đĩa và bản sao lưu cần kiểm tra khi kết thúc lab. | 17/07/2026 | 17/07/2026 | [EBS snapshots](https://000004.awsfcaj.com/vi/5-amazonec2basic/5.2-createec2snapshot/) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html) |
 
 ### Kết quả đạt được tuần 3:
 
-* **[Đề xuất — cần xác nhận]** Mình giải thích được vì sao tuyến qua internet gateway làm cho một subnet trở thành subnet công khai, và vì sao EC2 trong subnet đó vẫn cần inbound rule cho phép đúng cổng và nguồn kết nối.
-* **[Đề xuất — cần xác nhận]** Nếu kết nối trực tiếp từ Internet đến EC2 không được, mình biết cách khoanh vùng nguyên nhân. Mình sẽ xem status checks rồi kiểm tra địa chỉ công khai của instance, tuyến từ subnet qua internet gateway và inbound rule.
+* **[Đề xuất — cần xác nhận]** Em có thể chọn AMI theo hệ điều hành cần dùng, sau đó cân nhắc CPU và RAM riêng khi chọn loại máy.
+* Với lỗi SSH timeout, em sẽ kiểm tra đường mạng và nguồn được phép vào cổng 22. Nếu máy đã phản hồi nhưng từ chối khóa, em ưu tiên xem lại tên đăng nhập và private key.
+* Em biết dừng máy vẫn giữ lại ổ EBS và chi phí lưu trữ. Khi cần phục hồi dữ liệu từ snapshot, em có thể tạo volume mới để kiểm tra trước khi thay ổ cũ.

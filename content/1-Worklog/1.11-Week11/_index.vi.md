@@ -8,19 +8,25 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn đọc được đầu ra của Textract và Transcribe để biết mỗi dịch vụ phù hợp với bước nào trong luồng nhập liệu.
+* **[Đề xuất — cần xác nhận]** Chọn chỉ số phù hợp với vấn đề cần quan sát.
+* Theo dõi cảnh báo từ CloudWatch tới người nhận qua SNS.
+* Phân biệt lọc sự kiện, phát thông báo và xếp hàng xử lý.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Xem đầu vào và đầu ra dự kiến của Textract với hóa đơn. Đánh dấu trường tên cửa hàng và tổng tiền. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Đối chiếu trường tóm tắt với các dòng mặt hàng. Chọn một ca cần so văn bản hoặc số tiền với ảnh gốc. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Rà thiết lập ngôn ngữ và định dạng âm thanh cho job phiên âm tiếng Việt. Xác định dữ liệu job cần đọc từ S3. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) · [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Lần theo job từ lúc gửi đến khi hoàn tất hoặc thất bại. Xác định nơi lấy đường dẫn đầu ra khi job thành công. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Sự kiện Amazon Transcribe](https://docs.aws.amazon.com/transcribe/latest/dg/monitoring-events.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** So sánh ảnh hóa đơn và âm thanh mẫu dưới góc độ nguồn dữ liệu. Liệt kê giá trị cần rà trước khi ứng dụng sử dụng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) · [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
+| Thứ Hai | Tìm CPUUtilization của một EC2 theo InstanceId. So sánh giá trị trung bình và cực đại trong cùng khoảng thời gian để nhận diện đợt tăng tải ngắn. | 07/09/2026 | 07/09/2026 | [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Thứ Ba | Đọc truy vấn mẫu trong Logs Insights. Chọn khoảng thời gian quanh một lỗi và sắp xếp các dòng log để xem diễn biến trước khi lỗi xuất hiện. | 08/09/2026 | 08/09/2026 | [Logs Insights](https://000008.awsfcaj.com/vi/4-cloud-watch-logs/4.2-logs-insights/) |
+| Thứ Tư | Xem cách bài CloudWatch đặt alarm theo số lỗi ứng dụng. Thử thay bằng ví dụ CPU trung bình vượt 80% trong hai kỳ liên tiếp và xác định khi nào alarm đổi trạng thái. | 09/09/2026 | 09/09/2026 | [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) · [Metrics](https://000008.awsfcaj.com/vi/3-cloud-watch-metric/3.1-view-metrics/) |
+| Thứ Năm | Theo dõi quy trình đăng ký email với SNS và bước xác nhận trong hộp thư. Phân biệt thư xác nhận với thông báo được gửi khi alarm chuyển trạng thái. | 10/09/2026 | 10/09/2026 | [SNS subscriptions](https://000077.awsfcaj.com/vi/3-simplesubpub/3.1-subscribe/) · [SNS email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Alarms](https://000008.awsfcaj.com/vi/5-cloud-watch-alarm/) |
+| Thứ Sáu | Đọc mẫu lọc sự kiện theo source và detail-type của EventBridge. So sánh cách chọn sự kiện với ví dụ SNS chuyển một đơn hàng tới nhiều hàng đợi SQS. | 11/09/2026 | 11/09/2026 | [EventBridge patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) · [SNS fan-out](https://000077.awsfcaj.com/vi/3-simplesubpub/3.2-order-fanout/) |
 
 ### Kết quả đạt được tuần 11:
 
-* **[Đề xuất — cần xác nhận]** Mình phân biệt được trường tóm tắt và dòng mặt hàng của Textract, đồng thời biết giá trị nào cần so lại với hóa đơn.
-* **[Đề xuất — cần xác nhận]** Mình giải thích được cách kiểm tra trạng thái job phiên âm theo lô và tìm bản phiên âm trước khi chuyển sang bước xử lý tiếp theo.
+* **[Đề xuất — cần xác nhận]** Em sẽ dùng biểu đồ để chọn khoảng thời gian bất thường rồi mới mở log. Cách này giúp em thu hẹp số dòng cần đọc khi tìm lỗi.
+* Với điều kiện hai kỳ liên tiếp trong ví dụ, em biết một lần CPU tăng vọt chưa đủ kích hoạt cảnh báo nếu mức trung bình kỳ sau đã giảm dưới ngưỡng.
+* Em có thể kiểm tra riêng trạng thái alarm, trạng thái đăng ký SNS và thư thực tế trong hộp thư. Xác nhận đăng ký chỉ hoàn tất bước đăng ký nhận tin.
+* Em có thể dùng EventBridge để chọn sự kiện theo nội dung, SNS để gửi cho nhiều bên và SQS để từng bên xử lý theo tốc độ riêng.

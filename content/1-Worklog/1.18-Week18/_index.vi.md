@@ -8,19 +8,25 @@ pre: " <b> 1.18. </b> "
 
 ### Mục tiêu tuần 18:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn một câu tiếng Việt ngắn có thể thành một hoặc nhiều khoản chi để backend kiểm tra trước khi lưu.
+* Tạo bản nháp có thể chỉnh sửa từ câu nhập tự nhiên.
+* Phát hiện đầu ra thiếu hoặc sai dữ liệu.
+* Kiểm soát việc gửi lại và xác nhận lặp.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Chuẩn bị câu mẫu có một và hai khoản chi, gồm cách viết tắt như `35k`. Ghi số tiền VND dự kiến cạnh từng câu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Gọi API Bedrock Converse](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Xác định các trường và danh mục được phép cho mỗi khoản. Viết đầu ra mong đợi của ví dụ có hai khoản chi. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [API Converse của Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Soạn bước kiểm tra số tiền bị thiếu, danh mục ngoài danh sách và đầu ra mô hình không đọc được. Ghi trường hợp backend cần từ chối lưu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [API Converse của Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · Đặc tả FinMate AI, v4 |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Phác thảo yêu cầu và phản hồi của `POST /expenses/text`. Xác định cách người gọi biết có bao nhiêu khoản chi được chấp nhận. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Tích hợp Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Viết bước kiểm tra bằng `GET /expenses` cho cùng người dùng và cùng tháng. Đối chiếu số khoản và tổng tiền dự kiến với câu nhập ban đầu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Điều kiện khóa DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · Đặc tả FinMate AI, v4 |
+| Thứ Hai | Dùng câu “ăn sáng 12 nghìn, gửi xe 8 nghìn” để xác định hai dòng mong đợi. Xem cách truyền nội dung và gợi ý ngày vào POST /expenses/text. | 26/10/2026 | 26/10/2026 | [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Thứ Ba | Tìm hiểu cách gọi Nova Lite qua Converse với inference profile APAC. Tách quy tắc hệ thống khỏi câu người dùng nhập và bổ sung mốc ngày để diễn giải “hôm nay”, “hôm qua”. | 27/10/2026 | 27/10/2026 | [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) |
+| Thứ Tư | Theo dõi bước bỏ khung mã quanh JSON và kiểm tra tiền, ngày. Đọc ca giả lập đầu ra thiếu trường để xác định khi nào phải chuyển sang rà soát. | 28/10/2026 | 28/10/2026 | [Python – JSON](https://docs.python.org/3.12/library/json.html) · [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) |
+| Thứ Năm | So sánh hai lần gửi văn bản dùng cùng Idempotency-Key khi job còn chạy và khi đã có kết quả. Kiểm tra liên kết từ khóa chống trùng tới job cũ. | 29/10/2026 | 29/10/2026 | [Lambda – Idempotency](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) |
+| Thứ Sáu | Lần theo thao tác sửa nháp rồi xác nhận. Đọc điều kiện PREVIEW trong giao dịch ghi và ca giả lập nhấn xác nhận hai lần. | 30/10/2026 | 30/10/2026 | [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) · [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) |
+| Thứ Bảy | Em tham dự FCAJ Community Day tại Bitexco. Phiên AWS Lambda Web Functions – Rethinking Serverless Web Architecture giúp em nhìn lại cách ứng dụng web tiếp nhận yêu cầu trên Lambda. | 31/10/2026 | 31/10/2026 | [Event 4](../../4-eventparticipated/4.4-event4/) |
 
 ### Kết quả đạt được tuần 18:
 
-* **[Đề xuất — cần xác nhận]** Mình biết cách dùng các câu chi tiêu tiếng Việt để đặt ca thử cho số tiền, danh mục và tin nhắn chứa nhiều khoản.
-* **[Đề xuất — cần xác nhận]** Mình có thể mô tả những gì cần kiểm tra trong phản hồi của mô hình trước khi lưu và cách đối chiếu kết quả API với bản ghi.
+* Em kiểm tra cả nội dung từng dòng sau khi đọc được JSON. Một câu tách đúng tổng tiền vẫn có thể gán sai số tiền cho từng khoản.
+* Em phân biệt hai lần nhấn gửi văn bản với hai lần xác nhận nháp. Trường hợp đầu dựa vào khóa gửi lại, trường hợp sau dựa vào trạng thái job và thao tác ghi nguyên tử.
+* Nếu kết quả vẫn sai sau số lần thử cho phép, em giữ lựa chọn nhập tay. Các ca giả lập giúp kiểm tra logic xử lý lỗi, còn độ chính xác tiếng Việt cần được đo riêng.

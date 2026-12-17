@@ -8,20 +8,24 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Objectives:
 
-* **[Proposed — to confirm]** IAM roles, CloudWatch, and notifications. I wanted to see how an application gets AWS permissions and how an EC2 metric can become a notification I can act on.
+* **[Proposed — to confirm]** Plan subnets with non-overlapping address ranges.
+* Read a route table against a destination address.
+* Locate possible connectivity issues on the path to EC2.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Review an EC2 instance profile and its IAM role. Try an allowed read operation against a lab resource and record which role performed it. | To confirm | To confirm | Suggested sources — [Cloud Journey: IAM roles](https://000048.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Open `CPUUtilization` for the practice instance and compare two chart periods. Check that the graph is scoped to the intended instance. | To confirm | To confirm | Suggested sources — [Cloud Journey: CloudWatch](https://000008.awsfcaj.com/) |
-| Session 3 | **[Proposed — to confirm]** Draft an alarm for the CPU metric. Check how the threshold, evaluation periods, and missing data settings affect its state. | To confirm | To confirm | Suggested sources — [Cloud Journey: CloudWatch](https://000008.awsfcaj.com/) |
-| Session 4 | **[Proposed — to confirm]** Set up a practice SNS email subscription for the alarm. Check subscription confirmation separately from whether a test message arrives. | To confirm | To confirm | Suggested sources — [SNS email subscriptions](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Cloud Journey: CloudWatch](https://000008.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Read the alarm history alongside the metric graph. Look for the time the state changed and the action CloudWatch recorded. | To confirm | To confirm | Suggested sources — [Cloud Journey: CloudWatch](https://000008.awsfcaj.com/) |
+| Monday | Split a sample 10.0.0.0/16 VPC into 10.0.1.0/24 and 10.0.2.0/24. Place each subnet in an Availability Zone on a sketch. | 20/07/2026 | 20/07/2026 | [Subnets](https://000003.awsfcaj.com/vi/1-introduce/1.1-subnets/) · [VPC Resource Map](https://000003.awsfcaj.com/vi/2-firewallinvpc/2.3-vpc-resource-map/) |
+| Tuesday | Compare the local route with 0.0.0.0/0. Trace packets to another instance in the VPC and to a public Internet address. | 21/07/2026 | 21/07/2026 | [Route tables](https://000003.awsfcaj.com/vi/1-introduce/1.2-routetable/) · [Internet gateway](https://000003.awsfcaj.com/vi/1-introduce/1.3-internetgateway/) |
+| Wednesday | Place an application server in a private subnet. Trace how it could download updates through a public NAT gateway without its own public IPv4 address. | 22/07/2026 | 22/07/2026 | [NAT gateway](https://000003.awsfcaj.com/vi/1-introduce/1.4-natgateway/) · [Internet gateway](https://000003.awsfcaj.com/vi/1-introduce/1.3-internetgateway/) |
+| Thursday | Compare inbound and outbound security group rules with network ACL rules. Use an HTTPS connection to trace the return traffic through both layers. | 23/07/2026 | 23/07/2026 | [Security groups](https://000003.awsfcaj.com/vi/2-firewallinvpc/2.1-securitygroup/) · [Network ACLs](https://000003.awsfcaj.com/vi/2-firewallinvpc/2.2-networkacls/) |
+| Friday | Revisit last week’s SSH timeout example. Look for a missing route on the resource map and review what Reachability Analyzer can check. | 24/07/2026 | 24/07/2026 | [VPC Resource Map](https://000003.awsfcaj.com/vi/2-firewallinvpc/2.3-vpc-resource-map/) · [Reachability Analyzer](https://000003.awsfcaj.com/vi/4-createec2server/4.4-createreachabilityanalyzer/) |
 
 ### Week 4 Achievements:
 
-* **[Proposed — to confirm]** I can explain how an application on EC2 gets temporary credentials from the IAM role associated through its instance profile. I know to check the role’s policy when the application is denied access.
-* **[Proposed — to confirm]** I can read the `CPUUtilization` graph for an EC2 instance and explain how CloudWatch uses the threshold, evaluation periods, and missing-data setting to decide whether the alarm enters the `ALARM` state.
-* **[Proposed — to confirm]** When following an alert, I know to check whether the SNS subscription was confirmed, whether CloudWatch recorded the alarm action, and whether the email arrived.
+* **[Proposed — to confirm]** I look at the associated route table to establish Internet connectivity. A subnet’s name can be misleading.
+* For direct inbound IPv4 access from the Internet, I also check the instance’s public address and whether the rules allow my source.
+* I can account for return traffic automatically allowed by a stateful security group and check both directions separately for a stateless network ACL.

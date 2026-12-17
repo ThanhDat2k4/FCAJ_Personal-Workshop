@@ -8,19 +8,24 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives:
 
-* **[Proposed — to confirm]** Amazon DynamoDB and access patterns. I wanted to pick keys based on the questions the application would ask, including how to retrieve one user’s records in order.
+* **[Proposed — to confirm]** Read a file path as an S3 object key.
+* Distinguish private object access from public website access.
+* Account for older versions during cleanup.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Review partition and sort keys with a small practice table. Check which combination identifies one item. | To confirm | To confirm | Suggested sources — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Write sample records for two users. Check that the sample keys keep their records distinguishable and ordered within each user’s partition. | To confirm | To confirm | Suggested sources — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Session 3 | **[Proposed — to confirm]** Run a query for one partition key and apply a sort-key condition. Compare the returned items with the small dataset prepared for the exercise. | To confirm | To confirm | Suggested sources — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) · [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
-| Session 4 | **[Proposed — to confirm]** Compare the DynamoDB exercise with the RDS introduction. Use a concrete lookup to explain how relational and key-based designs would answer it. | To confirm | To confirm | Suggested sources — [Cloud Journey: Amazon RDS](https://000005.awsfcaj.com/) · [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Review how a user’s transactions and budget could share a table. Sketch their keys and check which application queries the design supports. | To confirm | To confirm | Suggested sources — [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
+| Monday | Inspect the sample site files. Compare the root key index.html with images/logo.png and identify the prefix shared by image files. | 27/07/2026 | 27/07/2026 | [S3 upload](https://000057.awsfcaj.com/vi/2-prerequiste/2.2-uploaddata/) |
+| Tuesday | Review Block Public Access. Compare requests for the same image from an authorized identity and an anonymous visitor. | 28/07/2026 | 28/07/2026 | [Block Public Access](https://000057.awsfcaj.com/vi/4-blockpublicaccess/) |
+| Wednesday | Follow the index document setup for the website endpoint. Check file names and case if the root URL fails to return the expected page. | 29/07/2026 | 29/07/2026 | [Website hosting](https://000057.awsfcaj.com/vi/3-staticwebsite/) · [Website endpoint](https://000057.awsfcaj.com/vi/6-testwebsite/) |
+| Thursday | Consider two uploads to the same logo key with versioning enabled. Compare restoring a previous version with managing older versions through Lifecycle rules. | 30/07/2026 | 30/07/2026 | [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) · [S3 Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) |
+| Friday | Review the sample bucket cleanup sequence. Account for older versions, delete markers and any optional resources used in the exercise. | 31/07/2026 | 31/07/2026 | [S3 cleanup](https://000057.awsfcaj.com/vi/11-cleanup/) · [Versioning](https://000057.awsfcaj.com/vi/8-versioning/) |
 
 ### Week 5 Achievements:
 
-* **[Proposed — to confirm]** I can explain how a DynamoDB partition key groups related items and how the sort key orders them within that group. Together, the two keys identify one item in a table with a composite primary key.
-* **[Proposed — to confirm]** For FinMate AI, I can outline a monthly expense query using `USER#<id>` as the partition key and `EXPENSE#YYYY-MM` as the sort-key prefix. The prefix selects the user’s expenses for that month and skips budget records.
+* **[Proposed — to confirm]** I can list images by the images/ prefix and use the full images/logo.png key to retrieve one object.
+* If the page loads without its logo, I’d check the HTML path against the S3 key and the image’s read permissions. I’d keep private files separate from the public demo.
+* I know a normal delete can leave a delete marker while earlier versions continue to use storage.

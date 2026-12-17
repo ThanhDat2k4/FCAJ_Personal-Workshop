@@ -8,19 +8,24 @@ pre: " <b> 1.20. </b> "
 
 ### Mục tiêu tuần 20:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn đoạn ghi âm tạo được khoản chi sau khi phiên âm, đồng thời có cách nhận biết khi hệ thống vẫn đang xử lý.
+* Theo dõi một bản ghi từ trình duyệt tới bản nháp.
+* Ghép kết quả phiên âm với đúng job.
+* Xác định mốc đo thời gian chờ.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Lập bước tải đoạn ghi âm tiếng Việt ngắn. Kiểm tra key mẫu dùng tiền tố `voices/` và tệp phù hợp với loại âm thanh đã chọn. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Tải tệp lên bằng presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Soạn đầu vào cho job phiên âm tiếng Việt theo lô, gồm tên job và nơi lưu đầu ra. Ghi cách tra trạng thái. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Soạn rule EventBridge cho job Transcribe hoàn tất. Đối chiếu kết quả khớp dự kiến giữa sự kiện hoàn tất và sự kiện thất bại. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Sự kiện Amazon Transcribe](https://docs.aws.amazon.com/transcribe/latest/dg/monitoring-events.html) · [Mẫu sự kiện EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Lần theo mã job mẫu đến JSON phiên âm và log xử lý. Xác định bước dừng kiểm tra nếu job không sinh bản phiên âm. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Khởi tạo job phiên âm](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Log Lambda trên CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Chuẩn bị đoạn ghi âm có hai khoản chi. Đối chiếu bản phiên âm dự kiến, số khoản và tổng tiền với các bản ghi cuối. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [API Converse của Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · [Điều kiện khóa DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Thứ Hai | Đọc cách MediaRecorder chọn loại âm thanh trình duyệt hỗ trợ và dừng sau 60 giây. Đối chiếu giới hạn 10 MiB trước khi tải lên. | 09/11/2026 | 09/11/2026 | [MDN – MediaRecorder](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |
+| Thứ Ba | Theo dõi tệp dưới voices/ tới StartVoiceFunction. Xem cách tạo tên job có tiền tố fm__ và chọn ngôn ngữ vi-VN cho Transcribe Batch. | 10/11/2026 | 10/11/2026 | [Transcribe – Start job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Lambda – S3 events](https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html) |
+| Thứ Tư | Đọc hai rule EventBridge lọc trạng thái COMPLETED và FAILED. Ghép từng rule với đúng hàm xử lý và kiểm tra nguồn media trước khi cập nhật job. | 11/11/2026 | 11/11/2026 | [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) · [Transcribe – Get job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_GetTranscriptionJob.html) · [EventBridge – Event patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
+| Thứ Năm | Lần theo đường dẫn JSON trong transcripts/ và bước lấy văn bản. Xem cách xử lý câu có nhiều số tiền trước khi trả nháp cho người dùng. | 12/11/2026 | 12/11/2026 | [Transcribe – Data formats](https://docs.aws.amazon.com/transcribe/latest/dg/how-input.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Thứ Sáu | Xem cách trình duyệt hẹn lần kiểm tra trạng thái tiếp theo. Chọn thời điểm S3 nhận tệp và thời điểm API trả PREVIEW để đo thời gian chờ với mẫu WebM tổng hợp. | 13/11/2026 | 13/11/2026 | [MDN – setTimeout](https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout) · [Transcribe – Get job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_GetTranscriptionJob.html) |
 
 ### Kết quả đạt được tuần 20:
 
-* **[Đề xuất — cần xác nhận]** Mình biết cách lần theo tệp từ tiền tố `voices/` đến job Transcribe và nối job hoàn tất với bản phiên âm của nó.
-* **[Đề xuất — cần xác nhận]** Mình mô tả được cách so bản phiên âm với đoạn ghi âm gốc và kiểm tra số khoản chi được tạo ra có đúng không.
+* Em tách được lỗi phiên âm khỏi lỗi phân tích số tiền. Nếu đã có transcript, em sẽ đối chiếu câu chữ trước khi xem bước trích xuất bằng Bedrock.
+* Em biết hết thời gian hỏi trạng thái trên giao diện vẫn có thể còn job chạy ở nền. Kiểm tra lại job cũ giúp em tránh tải tệp thêm một lần.
+* Em sẽ ghi rõ thời gian từ S3 đến bản nháp bao gồm nhiều chặng. Mẫu WebM tổng hợp chưa cho biết micro điện thoại hoạt động thế nào khi có tiếng ồn.

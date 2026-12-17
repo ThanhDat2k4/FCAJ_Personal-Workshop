@@ -8,19 +8,24 @@ pre: " <b> 1.19. </b> "
 
 ### Mục tiêu tuần 19:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn kiểm tra hóa đơn ở từng bước, từ lúc tải ảnh lên đến khi có bản ghi chi tiêu.
+* Giới hạn quyền tải ảnh theo từng job.
+* Tìm ranh giới giữa lỗi tải tệp và lỗi nhận diện.
+* Chọn trường cần đối chiếu trước khi lưu.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Phác thảo cách route tải tệp trả URL cho người dùng đã xác thực. Kiểm tra key dự kiến bắt đầu bằng `receipts/` và gắn với đúng người dùng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Presigned URL của Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Lập bước thử tải ảnh mẫu và xác định thông báo S3 cần kích hoạt hàm xử lý hóa đơn. Đối chiếu object key với thông báo. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Tải tệp lên bằng presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html) · [Thông báo sự kiện S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventNotifications.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Chọn hóa đơn rõ chữ, đánh dấu tên cửa hàng, tổng tiền và các dòng mặt hàng trên ảnh. Dùng chúng để đối chiếu đầu ra dự kiến của `AnalyzeExpense`. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Chuẩn bị hóa đơn có số tiền như `150.000đ` và hóa đơn thứ hai thiếu tổng tiền. Ghi giá trị sau chuẩn hóa và cách xử lý dự kiến cho từng ca. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Phân tích hóa đơn bằng Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) · [API Converse của Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Viết bước kiểm tra từ hóa đơn đọc được đến bản ghi chi tiêu. So sánh số tiền, danh mục và nguồn nhập với giá trị dự kiến. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Điều kiện khóa DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · Đặc tả FinMate AI, v4 |
+| Thứ Hai | Tìm hiểu cách dùng Canvas để thu cạnh dài của ảnh về tối đa 2.000 px và xuất JPEG. Đối chiếu kiểu MIME và giới hạn 5 MiB với điều kiện tải lên của ứng dụng. | 02/11/2026 | 02/11/2026 | [MDN – Canvas toBlob](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |
+| Thứ Ba | Lần theo POST /upload-url từ lúc tạo job tới khi nhận form ký sẵn. Kiểm tra ràng buộc key, loại tệp, kích thước và thời hạn 300 giây. | 03/11/2026 | 03/11/2026 | [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |
+| Thứ Tư | Vẽ đường gửi FormData trực tiếp tới S3. Xem sự kiện tạo object dưới receipts/ kích hoạt ReceiptFunction và điều kiện đổi trạng thái job. | 04/11/2026 | 04/11/2026 | [MDN – FormData](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest_API/Using_FormData_Objects) · [Lambda – S3 events](https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html) |
+| Thứ Năm | So sánh trường tổng hợp và dòng hàng trong kết quả AnalyzeExpense. Xem dữ liệu nào được chuyển cho Bedrock khi hóa đơn có cả đơn giá và tổng cộng. | 05/11/2026 | 05/11/2026 | [Textract – AnalyzeExpense](https://docs.aws.amazon.com/textract/latest/APIReference/API_AnalyzeExpense.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Thứ Sáu | Đối chiếu màn hình sửa nháp với thao tác hủy. Kiểm tra quy tắc lưu ảnh 180 ngày trong S3 và cách xử lý khi mất phản hồi tải lên. | 06/11/2026 | 06/11/2026 | [S3 – Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |
 
 ### Kết quả đạt được tuần 19:
 
-* **[Đề xuất — cần xác nhận]** Mình giải thích được cách URL tải tệp, object key và thông báo S3 nối ảnh hóa đơn với hàm xử lý.
-* **[Đề xuất — cần xác nhận]** Mình biết chọn trường để so lại với ảnh hóa đơn và xác định cách xử lý khi thiếu trường quan trọng.
+* Em có thể giải thích vì sao ảnh đi thẳng tới bucket riêng tư. API chỉ cấp biểu mẫu POST giới hạn cho đúng tệp cần tải.
+* Với phản hồi 204 từ S3, em mới biết tệp đã được nhận. Em cần xem tiếp trạng thái job để xác định bước đọc hóa đơn có thành công hay không.
+* Em sẽ so số tiền trên nháp với dòng tổng cộng trước khi lưu. Khi hủy nháp, em cũng cần phân biệt trạng thái giao dịch với vòng đời ảnh trong S3.

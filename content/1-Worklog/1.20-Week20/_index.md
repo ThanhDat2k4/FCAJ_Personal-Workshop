@@ -8,19 +8,24 @@ pre: " <b> 1.20. </b> "
 
 ### Week 20 Objectives:
 
-* **[Proposed — to confirm]** I wanted a voice recording to produce expenses after transcription, with a way to tell whether processing is still pending.
+* Trace a recording from the browser to a draft.
+* Match transcription results to the correct job.
+* Choose precise timing boundaries.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Plan an upload for a short Vietnamese recording. Check that the example key uses the `voices/` prefix and preserves the selected media type. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Uploading with a presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html) |
-| Session 2 | **[Proposed — to confirm]** Draft the inputs for a Vietnamese batch transcription job, including its job name and output location. Note how to look up its state. | To confirm | To confirm | Suggested sources — [Starting a transcription job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Transcribe supported languages](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
-| Session 3 | **[Proposed — to confirm]** Draft an EventBridge rule for a completed Transcribe job. Compare the expected match for a completed event with a failed event. | To confirm | To confirm | Suggested sources — [Transcribe events](https://docs.aws.amazon.com/transcribe/latest/dg/monitoring-events.html) · [EventBridge event patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
-| Session 4 | **[Proposed — to confirm]** Trace a sample job ID to the transcript JSON and the processing log. Identify where the check stops if no transcript is produced. | To confirm | To confirm | Suggested sources — [Starting a transcription job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Lambda logs in CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html) |
-| Session 5 | **[Proposed — to confirm]** Prepare a recording that contains two expenses. Compare the expected transcript, item count, and combined amount with the final records. | To confirm | To confirm | Suggested sources — [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Monday | Review how MediaRecorder selects a supported format and stops after 60 seconds. Check the 10 MiB upload limit. | 09/11/2026 | 09/11/2026 | [MDN – MediaRecorder](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |
+| Tuesday | Follow a file under voices/ to StartVoiceFunction. Check how the fm__ job name is formed and vi-VN selected for batch transcription. | 10/11/2026 | 10/11/2026 | [Transcribe – Start job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [Lambda – S3 events](https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html) |
+| Wednesday | Review the two EventBridge rules for COMPLETED and FAILED. Match each to its handler and trace source validation before updating the job. | 11/11/2026 | 11/11/2026 | [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) · [Transcribe – Get job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_GetTranscriptionJob.html) · [EventBridge – Event patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html) |
+| Thursday | Trace the JSON path under transcripts/ and the transcript extraction step. Review how a sentence with several amounts becomes a draft. | 12/11/2026 | 12/11/2026 | [Transcribe – Data formats](https://docs.aws.amazon.com/transcribe/latest/dg/how-input.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Friday | Review how the browser schedules each status check. Define the wait for a synthetic WebM sample from S3 acceptance to the API response with PREVIEW. | 13/11/2026 | 13/11/2026 | [MDN – setTimeout](https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout) · [Transcribe – Get job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_GetTranscriptionJob.html) |
 
 ### Week 20 Achievements:
 
-* **[Proposed — to confirm]** I can trace a recording from the `voices/` prefix to a Transcribe job and connect the completed job to its transcript.
-* **[Proposed — to confirm]** I can describe how to compare a transcript with the original recording and check whether it produces the right number of expense records.
+* I can separate transcription errors from amount extraction errors. Once a transcript exists, I’d check the wording before investigating Bedrock extraction.
+* I know a job can keep running after polling stops. Checking the original job can prevent an unnecessary second upload.
+* I’d describe the S3-to-draft interval as a combination of several stages. A synthetic WebM sample leaves phone microphone performance in noisy settings open.

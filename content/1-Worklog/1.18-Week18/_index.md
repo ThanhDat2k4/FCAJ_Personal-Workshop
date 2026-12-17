@@ -8,19 +8,25 @@ pre: " <b> 1.18. </b> "
 
 ### Week 18 Objectives:
 
-* **[Proposed — to confirm]** I wanted a short Vietnamese sentence to become one or more expenses that the backend can validate before saving.
+* Turn a natural-language entry into an editable draft.
+* Detect missing or invalid output.
+* Handle request retries and repeated confirmations.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** Event dates are confirmed. Project tasks are provisionally assigned to the other dates.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Collect sample text for one and two expenses, including shorthand such as `35k`. Write the expected VND amounts beside each input. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Calling the Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html) |
-| Session 2 | **[Proposed — to confirm]** Define the fields and allowed categories for each item. Write an expected output for the two-expense example. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
-| Session 3 | **[Proposed — to confirm]** Draft checks for missing amounts, unsupported categories, and model output that cannot be parsed. State when the backend should decline to save a record. | To confirm | To confirm | Suggested sources — [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · FinMate AI specification, v4 |
-| Session 4 | **[Proposed — to confirm]** Outline the request and response for `POST /expenses/text`. Check how the caller would know how many expenses were accepted. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Lambda proxy integrations](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Session 5 | **[Proposed — to confirm]** Write a follow-up check with `GET /expenses` for the same user and month. Compare the expected item count and total with the original sentence. | To confirm | To confirm | Suggested sources — [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · FinMate AI specification, v4 |
+| Monday | Use “ăn sáng 12 nghìn, gửi xe 8 nghìn” to define two expected entries. Review how POST /expenses/text receives the sentence and date hint. | 26/10/2026 | 26/10/2026 | [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Tuesday | Explore calling Nova Lite through Converse with an APAC inference profile. Separate system instructions from user input and supply dates to interpret “today” and “yesterday”. | 27/10/2026 | 27/10/2026 | [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) · [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) |
+| Wednesday | Trace JSON code fence removal and date and amount validation. Inspect a mock case with missing fields to identify when review is required. | 28/10/2026 | 28/10/2026 | [Python – JSON](https://docs.python.org/3.12/library/json.html) · [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) |
+| Thursday | Compare retries using the same Idempotency-Key during processing and after completion. Trace the deduplication record back to the original job. | 29/10/2026 | 29/10/2026 | [Lambda – Idempotency](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) |
+| Friday | Follow draft editing and confirmation. Inspect the PREVIEW condition in the write transaction and the mock replay test. | 30/10/2026 | 30/10/2026 | [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) · [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) |
+| Saturday | I attended FCAJ Community Day at Bitexco. The session AWS Lambda Web Functions – Rethinking Serverless Web Architecture prompted me to revisit how web requests reach Lambda. | 31/10/2026 | 31/10/2026 | [Event 4](../../4-eventparticipated/4.4-event4/) |
 
 ### Week 18 Achievements:
 
-* **[Proposed — to confirm]** I can turn Vietnamese expense examples into test cases for amounts, categories, and multiple transactions in one message.
-* **[Proposed — to confirm]** I can describe what to validate in the model response before storing an expense and how to compare the API result with the saved items.
+* I check each row after parsing the JSON. A correct total can still hide amounts assigned to the wrong purchases.
+* I distinguish resubmitting text from confirming a draft twice. The first relies on a request key, the second on job state and an atomic write.
+* I keep manual entry available when retries fail. Mock cases exercise error handling, while Vietnamese extraction accuracy requires a separate evaluation.

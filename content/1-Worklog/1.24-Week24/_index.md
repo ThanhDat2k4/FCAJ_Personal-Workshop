@@ -8,19 +8,24 @@ pre: " <b> 1.24. </b> "
 
 ### Week 24 Objectives:
 
-* **[Proposed — to confirm]** I wanted readers to be able to follow the workshop from setup through verification and finish with an account free of lab resources.
+* Match the diagram to invocation paths in SAM.
+* Write checks readers can use to evaluate their own results.
+* Prepare troubleshooting and lab cleanup instructions.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** This proposed schedule ends on 11 December. The scheduled checks describe how to verify a run.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Read through prerequisites, stack creation, and workshop steps in order. Check that every command identifies its directory and required inputs. | To confirm | To confirm | Suggested sources — [SAM CLI setup](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html) · [Deploying with SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) |
-| Session 2 | **[Proposed — to confirm]** Plan a demo using one text, receipt, and voice example. Choose where to show each input, resulting record, and dashboard change. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [FCAJ workshop rules](https://hcm-rules.awsfcaj.com/3-project/) |
-| Session 3 | **[Proposed — to confirm]** Review whether the final cost assumptions reflect the planned request volume, media size, and model usage. Keep any observed AWS charges separate. | To confirm | To confirm | Suggested sources — [AWS Pricing Calculator](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html) · FinMate AI specification, v4 |
-| Session 4 | **[Proposed — to confirm]** Write the cleanup order for the lab bucket and SAM stack. Include checks for any schedules, subscriptions, or logs created outside the stack. | To confirm | To confirm | Suggested sources — [Emptying an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) · [Deleting with SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) |
-| Session 5 | **[Proposed — to confirm]** Compare the Vietnamese and English workshop instructions, then review the validation and demo checkpoints for items that still need evidence. | To confirm | To confirm | Suggested sources — [FCAJ workshop rules](https://hcm-rules.awsfcaj.com/3-project/) · FinMate AI specification, v4 |
+| Monday | Compare the architecture diagram with SAM function and event definitions. Group functions by REST, file processing and schedules, then explain how one function can serve multiple routes. | 07/12/2026 | 07/12/2026 | [SAM – Function](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-resource-function.html) · [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) · [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) |
+| Tuesday | Draft checks for reminders and weekly reports. Select the correct FunctionName, time zone and observation window for Invocations and Errors, with a separate email check. | 08/12/2026 | 08/12/2026 | [Lambda – Metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html) · [SNS – Email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Scheduler – Cron](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) |
+| Wednesday | Review isolated lab setup, SAM checks and frontend values from stack outputs. Match the lab origin to port 5175 before sign-in. | 09/12/2026 | 09/12/2026 | [SAM validate](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) · [SAM build](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-build.html) · [CloudFormation – Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html) |
+| Thursday | Prepare a bilingual demo covering two expenses, draft review, budget thresholds and weekly trends. Specify the starting ledger state so readers can predict the result. | 10/12/2026 | 10/12/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Friday | Review troubleshooting and cleanup instructions. Identify the account, test bucket and lab stack before any deletion step. List resources outside the stack, including Amplify Hosting, separately. | 11/12/2026 | 11/12/2026 | [S3 – Empty bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) · [CloudFormation – Delete stack](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html) · [SAM delete](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) |
 
 ### Week 24 Achievements:
 
-* **[Proposed — to confirm]** I can identify the steps that depend on earlier stack outputs and choose evidence that shows each demo result clearly.
-* **[Proposed — to confirm]** I know how to turn the cost estimate and resource list into a final review and cleanup checklist.
+* I can explain the diagram through three starting points, an API call, an uploaded file and a schedule. That helps me locate the right handler for a feature.
+* I distinguish a Lambda invocation from delivery to a user. For email, I’d also check eligibility, the SNS subscription and the inbox.
+* I use specific amounts and states as checkpoints in the guide. I also explain the limits of sample data, particularly when using synthetic audio in place of a real microphone.

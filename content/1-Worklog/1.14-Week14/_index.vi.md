@@ -8,19 +8,24 @@ pre: " <b> 1.14. </b> "
 
 ### Mục tiêu tuần 14:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn giải thích cách các dịch vụ kết nối với nhau và những gì người đọc cần chuẩn bị trước khi bắt đầu lab.
+* Tách yêu cầu từ trình duyệt, sự kiện tệp và tác vụ theo lịch.
+* Xác định nơi kiểm tra danh tính và lưu giao dịch.
+* Xem xét quyền truy cập và chi phí theo từng luồng.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Vẽ sơ đồ AWS và đánh dấu đường đi của yêu cầu, tệp và sự kiện chạy nền. Rà xem mỗi mũi tên có biểu diễn một thao tác cụ thể không. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Khung AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Soạn điều kiện về tài khoản AWS, CLI profile và SAM CLI. Thêm bước kiểm tra danh tính đang dùng mà không ghi thông tin xác thực. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Chuẩn bị SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html) · [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** So sánh các Region dự kiến cho mô hình Bedrock và phiên âm tiếng Việt. Ghi lựa chọn còn cần chạy thử trong lab. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Mô hình Bedrock theo Region](https://docs.aws.amazon.com/bedrock/latest/userguide/models-regions.html) · [Ngôn ngữ Amazon Transcribe hỗ trợ](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Liệt kê số lượt gọi API, dung lượng tệp, số phút phiên âm và mức dùng mô hình mỗi tháng để làm đầu vào dự toán. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [AWS Pricing Calculator](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html) · Đặc tả FinMate AI, v4 |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Kiểm tra dự toán có ghi rõ giả định và ngưỡng cảnh báo chi phí dự kiến cho tài khoản lab. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [AWS Pricing Calculator](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html) · [Cloud Journey: AWS Budgets](https://000007.awsfcaj.com/) |
+| Thứ Hai | Vẽ đường đi của một lần nhập tay từ React qua API Gateway tới Lambda và DynamoDB. Đặt Cognito tại bước đăng nhập và đánh dấu nơi API kiểm tra token. | 28/09/2026 | 28/09/2026 | [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
+| Thứ Ba | Em tham dự AWS Cloud and AI Day Hanoi qua Watch Party tại Bitexco, TP.HCM. Em theo dõi chương trình phát trực tiếp từ Hà Nội và ghi lại chủ đề Builders x AI trong bài thu hoạch. | 29/09/2026 | 29/09/2026 | [Event 1](../../4-eventparticipated/4.1-event1/) |
+| Thứ Tư | Trên sơ đồ draw.io, tách đường gửi JWT tới API khỏi đường tải tệp tới S3. Ghi rõ lúc nào trình duyệt cần hỏi lại trạng thái xử lý. | 30/09/2026 | 30/09/2026 | [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
+| Thứ Năm | Đặt Textract ở nhánh hóa đơn và Transcribe ở nhánh ghi âm. So sánh quyền đọc tệp của từng hàm và các đơn vị tính phí theo trang, thời lượng và token Bedrock. | 01/10/2026 | 01/10/2026 | [Textract – Pricing](https://aws.amazon.com/textract/pricing/) · [Transcribe – Pricing](https://aws.amazon.com/transcribe/pricing/) · [Bedrock – Pricing](https://aws.amazon.com/bedrock/pricing/) |
+| Thứ Sáu | Em tham dự Fireside Chat with Dr. Werner Vogels lúc 09:00 tại TP.HCM. Câu chuyện về nguồn gốc DynamoDB gợi cho em câu hỏi ứng dụng cần đọc dữ liệu theo cách nào thường xuyên nhất. | 02/10/2026 | 02/10/2026 | [Event 2](../../4-eventparticipated/4.2-event2/) |
 
 ### Kết quả đạt được tuần 14:
 
-* **[Đề xuất — cần xác nhận]** Mình có thể giải thích kiến trúc bằng cách lần theo luồng gọi API, luồng tải tệp và luồng sự kiện chạy nền.
-* **[Đề xuất — cần xác nhận]** Mình biết cách chuyển thông tin về Region, công cụ và mức sử dụng dự kiến thành danh sách điều kiện thực hành và giả định chi phí.
+* Khi trình bày sơ đồ, em có thể chỉ ra yêu cầu nào kết thúc ngay với phản hồi API và yêu cầu nào để lại một job cần theo dõi.
+* Em tách lịch nhắc và báo cáo tuần khỏi phiên trình duyệt để chúng vẫn được kích hoạt khi người dùng đóng ứng dụng.
+* Em biết cách giải thích vì sao chi phí đọc hóa đơn phụ thuộc số trang, trong khi phần xử lý ngôn ngữ còn phụ thuộc lượng token.

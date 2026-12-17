@@ -8,19 +8,24 @@ pre: " <b> 1.16. </b> "
 
 ### Mục tiêu tuần 16:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn yêu cầu vào API được bảo vệ mang theo danh tính người gọi để backend đọc và ghi đúng dữ liệu của người đó.
+* Theo dõi phiên đăng nhập từ React đến API.
+* Xác định nguồn danh tính mà backend tin cậy.
+* Phân biệt lỗi xác thực với lỗi truy cập dữ liệu.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Lập luồng đăng ký, xác nhận email và đăng nhập. Xác định trạng thái cần thấy sau mỗi bước. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Cloud Journey: Cognito](https://000081.awsfcaj.com/) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Xác định token nằm ở đâu trong yêu cầu được bảo vệ và ánh xạ claim `sub` đã xác thực thành mã người dùng ứng dụng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cognito authorizer cho REST API](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [Token của Cognito user pool](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Đối chiếu route nhập chi tiêu, cấp URL tải tệp, liệt kê khoản chi và đặt hạn mức với đầu vào và hàm xử lý dự kiến. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Tích hợp Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Chuẩn bị ca có token hợp lệ, thiếu token và token đã hết hạn. Ghi phản hồi nào sẽ xuất hiện trước khi Lambda được gọi. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cognito authorizer cho REST API](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [Tích hợp Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Soạn bước lần theo một yêu cầu được chấp nhận đến log Lambda mà không lưu token vào ảnh hoặc ghi chú. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Log Lambda trên CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html) · [Cognito authorizer cho REST API](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
+| Thứ Hai | Đối chiếu biểu mẫu đăng ký và màn hình nhập mã xác nhận với các lời gọi Amplify Auth. Tách bước xác nhận email khỏi đăng nhập bằng mật khẩu. | 12/10/2026 | 12/10/2026 | [Amplify – Sign up](https://docs.amplify.aws/react/frontend/auth/sign-up/) · [Amplify – Sign in](https://docs.amplify.aws/react/frontend/auth/sign-in/) |
+| Thứ Ba | Xem cách User Pool và App Client được khai báo trong SAM. Tìm các giá trị đầu ra cần chuyển sang cấu hình frontend. | 13/10/2026 | 13/10/2026 | [Cognito – App clients](https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html) · [CloudFormation – Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html) |
+| Thứ Tư | Lần theo cách ứng dụng lấy ID token từ phiên và gửi qua Authorization. So sánh GET /health với GET /me khi thiếu token. | 14/10/2026 | 14/10/2026 | [Cognito – ID token](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-id-token.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
+| Thứ Năm | Tìm hiểu cách Lambda lấy sub từ claims của Cognito để tạo khóa người dùng. Xem cách phân trang khi truy vấn sổ giao dịch. | 15/10/2026 | 15/10/2026 | [Cognito – ID token](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-id-token.html) · [DynamoDB – Pagination](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.Pagination.html) |
+| Thứ Sáu | Soạn tình huống hai tài khoản cùng mở lịch sử. Tách kiểm tra đăng nhập thành công khỏi kiểm tra mỗi tài khoản chỉ thấy các khoản của mình. | 16/10/2026 | 16/10/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
 
 ### Kết quả đạt được tuần 16:
 
-* **[Đề xuất — cần xác nhận]** Mình giải thích được luồng từ đăng nhập Cognito đến gọi API được bảo vệ và nơi backend đọc mã người dùng đã xác thực.
-* **[Đề xuất — cần xác nhận]** Mình biết cách phân biệt yêu cầu bị authorizer từ chối với yêu cầu đã qua API nhưng bị hàm Lambda từ chối.
+* Em biết một yêu cầu thiếu token có thể dừng ở API Gateway với mã 401. Khi đó em sẽ kiểm tra header trước khi tìm log trong Lambda.
+* Em dùng sub đã được xác thực để xác định chủ sổ ở backend. Việc ẩn giao dịch trên giao diện không đủ để bảo vệ dữ liệu.
+* Em tách kết quả đăng nhập SRP bằng tài khoản thử khỏi bước nhận OTP qua email. Bước nhận mã thực tế vẫn cần bằng chứng riêng.

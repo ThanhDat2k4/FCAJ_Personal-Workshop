@@ -8,19 +8,24 @@ pre: " <b> 1.15. </b> "
 
 ### Mục tiêu tuần 15:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn chuyển bản kiến trúc thành template hạ tầng mà người thực hành có thể đọc và kiểm tra.
+* Tách cấu hình lab khỏi môi trường đang phục vụ người dùng.
+* Đọc cách SAM khai báo tài nguyên và quyền của hàm.
+* Thiết kế khóa cho truy vấn theo người dùng và tháng.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Đối chiếu Lambda, API Gateway, bucket lưu tệp và DynamoDB với các khai báo trong template. Rà cách các tài nguyên tham chiếu nhau. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Cấu trúc template CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Liệt kê dịch vụ từng hàm xử lý cần gọi. Lập bảng quyền, ghi thao tác và tài nguyên đích của mỗi role. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Thực hành bảo mật IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · Đặc tả FinMate AI, v4 |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Soạn bước kiểm tra template SAM, ghi tệp và thông báo người thực hành cần xem. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Kiểm tra template SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Phác thảo quy trình triển khai stack có hướng dẫn. Xác định nơi xem sự kiện khi tạo stack lỗi và đầu ra cần ghi nếu thành công. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Triển khai bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) · [Cấu trúc template CloudFormation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Đối chiếu API endpoint, các mã định danh Cognito và tên bucket với những bước workshop sử dụng chúng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Triển khai bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) · Đặc tả FinMate AI, v4 |
+| Thứ Hai | Rà phiên bản Python, Node.js và các thư viện cần cài. Tách môi trường Python của backend khỏi bước cài frontend bằng npm ci. | 05/10/2026 | 05/10/2026 | [AWS SAM – Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html) · [Python – venv](https://docs.python.org/3.12/library/venv.html) · [npm ci](https://docs.npmjs.com/cli/v10/commands/npm-ci/) |
+| Thứ Ba | Tìm cách chọn profile trên AWS CLI và đặt Region trong cấu hình SAM. Trước khi duyệt change set, kiểm tra danh tính, Region Singapore và tên stack. | 06/10/2026 | 06/10/2026 | [SAM CLI – Configuration](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-config.html) · [AWS CLI – Caller identity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [CloudFormation – Change sets](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-changesets.html) |
+| Thứ Tư | Phác các dòng PROFILE, EXPENSE và INCOME của cùng một người. Thử trên giấy khoảng sort key cần đọc để lấy riêng khoản chi trong tháng. | 07/10/2026 | 07/10/2026 | [DynamoDB – Sort keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-sort-keys.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Thứ Năm | Em tham dự AWS for Software & Financial Services Companies Day tại Sheraton Saigon Grand Opera và tham gia Workshop B về xây dựng, triển khai AI agent trên Amazon Bedrock AgentCore bằng Kiro. | 08/10/2026 | 08/10/2026 | [Event 3](../../4-eventparticipated/4.3-event3/) |
+| Thứ Sáu | Đọc cấu hình TTL của bảng và các điều kiện ghi. Đối chiếu quyền truy vấn của hàm báo cáo với quyền cập nhật của hàm quản lý giao dịch. | 09/10/2026 | 09/10/2026 | [DynamoDB – TTL](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) · [Lambda – Execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html) |
 
 ### Kết quả đạt được tuần 15:
 
-* **[Đề xuất — cần xác nhận]** Mình biết cách đối chiếu tài nguyên trong thiết kế với khai báo SAM hoặc CloudFormation và chọn đầu ra cần cho các bước sau.
-* **[Đề xuất — cần xác nhận]** Mình có thể rà role của Lambda theo thao tác, tài nguyên hàm cần dùng và chỉ ra nơi kiểm tra trạng thái stack khi triển khai.
+* Trong mô hình một bảng, em dùng `USER#<sub>` để gom dữ liệu theo chủ sở hữu. Tiền tố EXPENSE và ngày ISO giúp em giới hạn truy vấn vào đúng kỳ.
+* Em phân biệt được TTL dùng để dọn dữ liệu bất đồng bộ với điều kiện ghi dùng để kiểm tra trạng thái ngay khi cập nhật.
+* Workshop B giúp em phân biệt việc triển khai một agent trên AgentCore với cách FinMate AI gọi mô hình qua Bedrock Converse.

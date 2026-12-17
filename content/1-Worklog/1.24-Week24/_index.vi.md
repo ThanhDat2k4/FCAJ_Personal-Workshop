@@ -8,19 +8,24 @@ pre: " <b> 1.24. </b> "
 
 ### Mục tiêu tuần 24:
 
-* **[Đề xuất — cần xác nhận]** Mình muốn người đọc làm theo được workshop từ bước chuẩn bị đến kiểm chứng, rồi dọn tài nguyên đã tạo trong tài khoản lab.
+* Đối chiếu sơ đồ với các đường gọi trong SAM.
+* Viết các bước kiểm chứng để người đọc tự đánh giá kết quả.
+* Chuẩn bị phần xử lý lỗi và dọn tài nguyên lab.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Đây là lịch đề xuất để rà lại công việc đến hết 11/12. Các bước kiểm tra lịch chạy được trình bày dưới dạng hướng dẫn.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Đọc theo thứ tự từ phần chuẩn bị, tạo stack đến các bước workshop. Kiểm tra từng lệnh có ghi rõ thư mục và dữ liệu cần điền. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Chuẩn bị SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html) · [Triển khai bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Lập kịch bản demo với một ví dụ văn bản, một hóa đơn và một đoạn ghi âm. Chọn nơi hiển thị đầu vào, bản ghi và thay đổi trên dashboard. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — Đặc tả FinMate AI, v4 · [Quy định workshop FCAJ](https://hcm-rules.awsfcaj.com/3-project/) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Rà giả định chi phí cuối theo lượt gọi, kích thước tệp và mức dùng mô hình dự kiến. Ghi riêng chi phí AWS quan sát được nếu có. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [AWS Pricing Calculator](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html) · Đặc tả FinMate AI, v4 |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Viết thứ tự dọn bucket lab và stack SAM. Thêm mục kiểm tra lịch chạy, đăng ký nhận thông báo hoặc log được tạo ngoài stack. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Làm rỗng bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) · [Xóa stack bằng SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Đối chiếu hướng dẫn workshop Việt–Anh rồi rà các điểm kiểm chứng và demo để nhận ra mục vẫn cần minh chứng. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Quy định workshop FCAJ](https://hcm-rules.awsfcaj.com/3-project/) · Đặc tả FinMate AI, v4 |
+| Thứ Hai | Đối chiếu sơ đồ với cách SAM khai báo hàm và nguồn sự kiện. Nhóm các hàm theo REST, xử lý tệp và lịch chạy, rồi giải thích vì sao một hàm có thể phục vụ nhiều đường dẫn. | 07/12/2026 | 07/12/2026 | [SAM – Function](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-resource-function.html) · [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) · [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) |
+| Thứ Ba | Soạn cách kiểm tra lịch nhắc ngày và báo cáo tuần. Chọn đúng FunctionName, múi giờ và khoảng quan sát cho Invocations và Errors, rồi tách bước kiểm tra thư. | 08/12/2026 | 08/12/2026 | [Lambda – Metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html) · [SNS – Email](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) · [Scheduler – Cron](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) |
+| Thứ Tư | Rà hướng dẫn tạo môi trường lab riêng, chạy kiểm tra SAM và lấy Outputs cho frontend. Đối chiếu origin của lab với cổng 5175 trước khi thử đăng nhập. | 09/12/2026 | 09/12/2026 | [SAM validate](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) · [SAM build](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-build.html) · [CloudFormation – Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html) |
+| Thứ Năm | Chuẩn bị kịch bản demo song ngữ từ hai khoản chi đến bản nháp, hạn mức và biểu đồ tuần. Ghi rõ trạng thái sổ cần có trước mỗi bước để người đọc tự tính kết quả. | 10/12/2026 | 10/12/2026 | [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Thứ Sáu | Rà hướng dẫn xử lý lỗi và dọn lab. Kiểm tra đúng tài khoản, bucket thử và stack trước khi đề cập thao tác xóa. Liệt kê riêng tài nguyên ngoài stack như Amplify Hosting. | 11/12/2026 | 11/12/2026 | [S3 – Empty bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) · [CloudFormation – Delete stack](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html) · [SAM delete](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-delete.html) |
 
 ### Kết quả đạt được tuần 24:
 
-* **[Đề xuất — cần xác nhận]** Mình có thể chỉ ra bước nào phụ thuộc vào đầu ra của stack và chọn minh chứng thể hiện rõ kết quả từng phần demo.
-* **[Đề xuất — cần xác nhận]** Mình biết cách dùng dự toán và danh sách tài nguyên để lập bước rà soát cuối và hướng dẫn dọn dẹp.
+* Em có thể giải thích sơ đồ theo ba điểm bắt đầu là yêu cầu API, tệp được tải lên và lịch chạy. Cách đọc này giúp em tìm đúng handler khi cần kiểm tra một chức năng.
+* Em tách bằng chứng Lambda được gọi khỏi bằng chứng người dùng nhận thư. Để kết luận về email, em còn phải kiểm tra điều kiện nhận, đăng ký SNS và hộp thư.
+* Trong hướng dẫn, em dùng số tiền và trạng thái cụ thể làm điểm kiểm tra. Em cũng nêu rõ giới hạn của dữ liệu thử, nhất là khi dùng âm thanh tổng hợp thay cho micro thật.

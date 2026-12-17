@@ -6,28 +6,28 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-
-# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint
-
+# FinMate AI
 #### Tổng quan
 
-**AWS PrivateLink** cung cấp kết nối riêng tư đến các dịch vụ aws từ VPCs hoặc trung tâm dữ liệu (on-premise) mà không làm lộ lưu lượng truy cập ra ngoài public internet.
+Cuối ngày, em thường nhớ mình đã ăn sáng và gửi xe nhưng lại quên ghi từng khoản. Với FinMate AI, em có thể nhập cả hai trong một câu, kiểm tra số tiền rồi mới lưu. Đó cũng là cách em kiểm tra ứng dụng trong workshop này.
 
-Trong bài lab này, chúng ta sẽ học cách tạo, cấu hình, và kiểm tra VPC endpoints để cho phép workload của bạn tiếp cận các dịch vụ AWS mà không cần đi qua Internet công cộng.
+Thử nhập **“Ăn sáng 12 nghìn, gửi xe 8 nghìn”**. Nếu hai dòng nháp đúng, sau khi xác nhận, tổng chi phải tăng đúng 20.000 đồng. Nếu bỏ nháp, tổng chi phải giữ nguyên. Bạn sẽ theo dõi cả hai trường hợp từ trình duyệt đến DynamoDB.
 
-Chúng ta sẽ tạo hai loại endpoints để truy cập đến Amazon S3: gateway vpc endpoint và interface vpc endpoint. Hai loại vpc endpoints này mang đến nhiều lợi ích tùy thuộc vào việc bạn truy cập đến S3 từ môi trường cloud hay từ trung tâm dữ liệu (on-premise).
-+ **Gateway** - Tạo gateway endpoint để gửi lưu lượng đến Amazon S3 hoặc DynamoDB using private IP addresses. Bạn điều hướng lưu lượng từ VPC của bạn đến gateway endpoint bằng các bảng định tuyến (route tables)
-+ **Interface** - Tạo interface endpoint để gửi lưu lượng đến các dịch vụ điểm cuối (endpoints) sử dụng Network Load Balancer để phân phối lưu lượng. Lưu lượng dành cho dịch vụ điểm cuối được resolved bằng DNS.
+#### Lộ trình thực hành
 
-#### Nội dung
+Dự kiến 90 phút cho 11 bài, chưa tính thời gian cài công cụ, chờ AWS cấp tài nguyên hay chờ lịch chạy. Bạn có thể dùng localhost và bỏ qua phần đưa giao diện lên Amplify. Đọc dự toán trước khi tạo stack.
 
-1. [Tổng quan về workshop](5.1-workshop-overview/)
-2. [Chuẩn bị](5.2-prerequiste/)
-3. [Truy cập đến S3 từ VPC](5.3-s3-vpc/)
-4. [Truy cập đến S3 từ TTDL On-premises](5.4-s3-onprem/)
-5. [VPC Endpoint Policies (làm thêm)](5.5-policy/)
-6. [Dọn dẹp tài nguyên](5.6-cleanup/)
+1. [Kiến trúc và luồng dữ liệu](./5.1-architecture/)
+2. [Điều kiện tiên quyết](./5.2-prerequisites/)
+3. [Chuẩn bị mã nguồn](./5.3-backend-deployment/) · [Lab 3 · Triển khai SAM](./5.3-backend-deployment/5.3.1-sam-deployment/) · [Lab 4 · Kiểm kê tài nguyên](./5.3-backend-deployment/5.3.2-resource-verification/)
+4. [Giao diện và bản demo](./5.4-frontend-and-features/) · [Lab 7 · Thu chi thủ công](./5.4-frontend-and-features/5.4.1-manual-transactions/) · [Lab 8 · Nhập bằng văn bản](./5.4-frontend-and-features/5.4.2-ai-text-input/) · [Lab 9–10 · Hóa đơn và giọng nói](./5.4-frontend-and-features/5.4.3-receipt-and-voice/) · [Lab 11 · Báo cáo và cảnh báo](./5.4-frontend-and-features/5.4.4-reports-and-alerts/)
+5. [Kiểm thử và giám sát](./5.5-testing-and-monitoring/) · [Xử lý sự cố](./5.5-testing-and-monitoring/5.5.1-troubleshooting/) · [Chi phí và đánh giá kiến trúc](./5.5-testing-and-monitoring/5.5.2-cost-and-well-architected/)
+6. [Dọn dẹp tài nguyên](./5.6-resource-cleanup/)
+
+#### Xem thử sản phẩm
+
+[Mở FinMate AI](https://production.d2bw882qh0vi8h.amplifyapp.com/) · [Mã nguồn dùng trong bài](https://github.com/ThanhDat2k4/FinMate-AI/tree/898c4992dcc9c229317dab3170e601c0ff484d0f)
+
+Để trình diễn, dùng tài khoản thử và dữ liệu giả. Mở tổng quan, nhập câu mẫu, cho thấy tổng chi trước và sau xác nhận, rồi mở báo cáo tháng. Chỉ thử lỗi và dọn tài nguyên trên stack riêng.
+
+<!-- VIDEO: FinMate AI walkthrough, demo account, hide email and tokens -->

@@ -8,21 +8,24 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2:
 
-* **[Đề xuất — cần xác nhận]** Amazon S3 và quyền truy cập đối tượng. Mình muốn hiểu S3 lưu tệp như thế nào và cần cấu hình gì khi dùng bucket để phục vụ website tĩnh.
-* Bản ghi nháp ban đầu có nhắc đến bài lưu trữ website tĩnh bằng S3. Mình đưa bài này vào để đối chiếu với buổi thực hành thực tế.
+* **[Đề xuất — cần xác nhận]** Chọn cách đăng nhập phù hợp cho công việc hằng ngày.
+* Đọc một policy để biết ai có thể làm gì trên tài nguyên nào.
+* Kiểm tra danh tính dùng cho AWS CLI và cách theo dõi chi phí thực hành.
 
 ### Các công việc cần triển khai trong tuần này:
 
+**[Đề xuất — cần xác nhận]** Các đầu việc và nguồn dưới đây là gợi ý để em đối chiếu với lịch thực tế.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Buổi 1 | **[Đề xuất — cần xác nhận]** Tạo bucket lab và tải tệp lên dưới hai tiền tố. Kiểm tra object key và Region trên console. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Buổi 2 | **[Đề xuất — cần xác nhận]** Thử liệt kê và tải một đối tượng bằng AWS CLI. Đối chiếu đường dẫn và nội dung với tệp hiển thị trên console. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) · [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Buổi 3 | **[Đề xuất — cần xác nhận]** Xem Block Public Access trên bucket riêng tư. So sánh yêu cầu dùng danh tính được cấp quyền với yêu cầu ẩn danh cho cùng một tệp mẫu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Bảo mật S3](https://000069.awsfcaj.com/) |
-| Buổi 4 | **[Đề xuất — cần xác nhận]** Dùng bucket demo riêng để tìm hiểu static website hosting với tệp `index.html`. Kiểm tra đường dẫn mở trang và các thiết lập bài lab yêu cầu. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) |
-| Buổi 5 | **[Đề xuất — cần xác nhận]** Rà lại các đối tượng và cấu hình còn lại sau lab website. Đối chiếu danh sách tài nguyên sau khi dọn tệp và bucket demo. | Cần xác nhận | Cần xác nhận | Nguồn gợi ý — [Cloud Journey: Amazon S3](https://000057.awsfcaj.com/) · [Làm rỗng bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html) |
+| Thứ Hai | So sánh quyền của người dùng root với danh tính dùng thường ngày. Xem MFA bổ sung bước xác minh nào khi đăng nhập. | 06/07/2026 | 06/07/2026 | [Root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) · [MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
+| Thứ Ba | Vẽ lại quan hệ giữa user, group và policy trong ví dụ IAM. Xét trường hợp một thành viên rời nhóm và xác định quyền nào cần kiểm tra lại. | 07/07/2026 | 07/07/2026 | [IAM users & groups](https://000002.awsfcaj.com/vi/1-introduction/1.1-group-user/) · [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Thứ Tư | Đọc các trường Effect, Action và Resource. Dùng ví dụ đọc một tệp S3 để phân biệt quyền liệt kê bucket với quyền lấy nội dung tệp. | 08/07/2026 | 08/07/2026 | [IAM policy](https://000002.awsfcaj.com/vi/1-introduction/1.2-iam-policy/) |
+| Thứ Năm | Theo dõi các bước chuyển role trong bài lab. So sánh chính sách tin cậy của role với chính sách quy định những thao tác role được phép thực hiện. | 09/07/2026 | 09/07/2026 | [IAM role](https://000002.awsfcaj.com/vi/1-introduction/1.3-iam-role/) · [Switch role](https://000002.awsfcaj.com/vi/4-switch-roles/4.3-switchrole/) |
+| Thứ Sáu | Xem cách chọn profile và Region trên CLI, rồi đọc kết quả mẫu của `aws sts get-caller-identity`. Tìm vị trí đặt ngưỡng cảnh báo chi phí cho tài khoản thực hành. | 10/07/2026 | 10/07/2026 | [AWS CLI](https://000011.awsfcaj.com/vi/3-installcli/) · [GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [Cost Budget](https://000007.awsfcaj.com/vi/2-cost-budgets/) |
 
 ### Kết quả đạt được tuần 2:
 
-* **[Đề xuất — cần xác nhận]** Nhìn vào object key như `images/logo.png`, mình nhận ra `images/` là prefix và có thể dùng prefix đó để tìm các tệp cùng nhóm.
-* **[Đề xuất — cần xác nhận]** Mình biết cần xem quyền nào khi đọc đối tượng riêng tư và cần kiểm tra thiết lập nào khi dùng endpoint website tĩnh của S3 để phục vụ trang `index.html` cho khách truy cập ẩn danh.
-* **[Đề xuất — cần xác nhận]** Khi kết thúc lab, mình biết cần kiểm tra các đối tượng demo đã được dọn hết chưa, rồi xem bucket thực hành còn xuất hiện trong danh sách hay không.
+* **[Đề xuất — cần xác nhận]** Em sẽ dành tài khoản root cho các thao tác bắt buộc phải dùng đến nó. Với công việc thường ngày, em chọn danh tính chỉ có các quyền cần thiết.
+* Khi gặp lỗi AccessDenied, em có thể đối chiếu ARN của danh tính đang dùng với thao tác và tài nguyên trong policy. Việc này giúp em tránh cấp thêm quyền quá rộng chỉ để xử lý một lỗi.
+* Em phân biệt được cảnh báo ngân sách với giới hạn chi tiêu. Sau khi chi phí chạm ngưỡng, tài nguyên vẫn có thể tiếp tục phát sinh phí.

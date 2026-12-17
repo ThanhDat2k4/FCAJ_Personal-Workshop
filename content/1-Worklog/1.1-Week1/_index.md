@@ -8,21 +8,20 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Objectives:
 
-* **[Proposed — to confirm]** AWS account, cost tracking, and IAM. I wanted a practice environment where I could identify the account in use, keep an eye on spending, and explain who had access to what.
-* My initial draft mentions AWS Free Tier, AWS Budgets, and IAM. I kept these topics so I can check when I practiced them and which settings I used.
+* **[Proposed — to confirm]** Get oriented at the AWS office in Ho Chi Minh City.
+* Find a starting point for learning AWS on Cloud Journey.
+* Understand where AWS resources run and how far a service extends.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** I was at the office on 3 July. The study activities and suggested reading still need confirmation.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Review account setup and the difference between the root user and a day-to-day identity. Look for the account setup checklist. | To confirm | To confirm | Suggested sources — [Cloud Journey: AWS account](https://000001.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Set a small practice budget and review the email alert threshold. Check the saved threshold and recipient in AWS Budgets. | To confirm | To confirm | Suggested sources — [Cloud Journey: AWS Budgets](https://000007.awsfcaj.com/) |
-| Session 3 | **[Proposed — to confirm]** Trace how a policy reaches an IAM user through a group. Use one allowed action and one denied action to check the difference. | To confirm | To confirm | Suggested sources — [Cloud Journey: IAM](https://000002.awsfcaj.com/) |
-| Session 4 | **[Proposed — to confirm]** Compare a role assumed by an application with permissions attached to a user. Check the role’s trusted principal and allowed actions. | To confirm | To confirm | Suggested sources — [Cloud Journey: IAM roles](https://000048.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Review the AWS CLI profile and default Region. Look for a redacted `aws sts get-caller-identity` result to identify the profile in use. | To confirm | To confirm | Suggested sources — [Cloud Journey: AWS CLI](https://000011.awsfcaj.com/) |
+| Friday | I spent my first day at the office getting to know the internship environment. My proposed study notes cover the Cloud Journey roadmap, finding EC2 and S3 in the console, and exploring how AWS groups Availability Zones into Regions. | 03/07/2026 | 03/07/2026 | [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) · [Regions & AZs](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html) |
 
 ### Week 1 Achievements:
 
-* **[Proposed — to confirm]** I can distinguish the AWS account root user from the identity I use day to day. I know how to use `aws sts get-caller-identity` to check which identity the CLI is using.
-* **[Proposed — to confirm]** I can trace a permission from an IAM policy attached to a group down to a user in that group, then check whether the policy applies to the action and resource in question.
-* **[Proposed — to confirm]** I can explain how an AWS Budgets threshold triggers a cost alert and why the alert is a signal to check spending. Spending can continue after the alert.
+* **[Proposed — to confirm]** I can now find the virtual server lesson when I want to run an application and the S3 lesson when I need file storage.
+* I can explain how two servers in the same Region can run in different Availability Zones.
+* If a server seems to be missing from the console, I’d check the selected Region first.

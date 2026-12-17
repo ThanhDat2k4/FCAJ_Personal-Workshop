@@ -1,5 +1,5 @@
 ---
-title: "CÁC EVENTS ĐÃ THAM GIA"
+title: "Các Events đã tham gia"
 date: 2024-01-01
 weight: 4
 chapter: false

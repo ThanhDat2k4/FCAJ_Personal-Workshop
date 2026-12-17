@@ -8,20 +8,24 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Objectives:
 
-* **[Proposed — to confirm]** Serverless APIs with Lambda and API Gateway. I wanted to trace a request through a small serverless backend and learn where to look when the response is different from what I expected.
+* **[Proposed — to confirm]** Trace a browser request to an application server.
+* Interpret application health check settings.
+* Compare manual and automatic changes in capacity.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** These tasks and sources are suggestions for checking against my schedule.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Follow the Serverless Bookstore exercise to identify what Lambda, S3, and DynamoDB each do. Sketch where an input is handled and where data is stored. | To confirm | To confirm | Suggested sources — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Use a sample event to invoke a lab function. Check its response and look for the matching invocation in CloudWatch Logs. | To confirm | To confirm | Suggested sources — [Cloud Journey: Serverless Bookstore](https://000078.awsfcaj.com/) |
-| Session 3 | **[Proposed — to confirm]** Review how API Gateway routes a request to Lambda. Use a sample request to check the response body and HTTP status. | To confirm | To confirm | Suggested sources — [Cloud Journey: Lambda, API Gateway, and SAM](https://000066.awsfcaj.com/) |
-| Session 4 | **[Proposed — to confirm]** Read the Cognito lab and trace how a user signs in before calling a protected API. Identify where the token enters the request. | To confirm | To confirm | Suggested sources — [Cloud Journey: Cognito](https://000081.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Review the AWS SAM template structure and the lab cleanup section. Identify resources to verify after cleanup and collect the API example for the workshop draft. | To confirm | To confirm | Suggested sources — [Cloud Journey: Lambda, API Gateway, and SAM](https://000066.awsfcaj.com/) · [SAM template validation](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) |
+| Monday | Sketch the FCAJ Management architecture. Locate the Application Load Balancer and its EC2 instances across Availability Zones. | 03/08/2026 | 03/08/2026 | [FCAJ Management](https://000006.awsfcaj.com/vi/1-introduction/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
+| Tuesday | Review the launch template fields. Identify the settings needed for a new instance to run the same application version as the original. | 04/08/2026 | 04/08/2026 | [Launch template](https://000006.awsfcaj.com/vi/3-create-launch-template/) |
+| Wednesday | Follow a listener rule to its target group. Compare the public listener port with the port used by the application. | 05/08/2026 | 05/08/2026 | [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) · [ALB](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.2-create-load-balancer/) |
+| Thursday | Review the health check path, expected response codes and thresholds. Consider a running instance whose health endpoint returns 404. | 06/08/2026 | 06/08/2026 | [Health checks](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html) · [Target group](https://000006.awsfcaj.com/vi/4-setup-load-balancer/4.1-create-target-group/) |
+| Friday | Model a group with a minimum of one, a desired capacity of two and a maximum of four. Trace the scaling policy as load rises and falls, then review cleanup order. | 07/08/2026 | 07/08/2026 | [Auto Scaling group](https://000006.awsfcaj.com/vi/6-create-auto-scaling-group/) · [Dynamic scaling](https://000006.awsfcaj.com/vi/7-test-solutions/7.3-test-dynamic-scaling-solution/) · [Cleanup](https://000006.awsfcaj.com/vi/8-cleanup/) |
 
 ### Week 6 Achievements:
 
-* **[Proposed — to confirm]** I can trace a request from an API Gateway route to its Lambda handler and explain how the handler’s output becomes an HTTP status and response body in a Lambda proxy integration.
-* **[Proposed — to confirm]** I can explain how a caller signs in through Cognito and sends a token in the `Authorization` header. API Gateway’s Cognito authorizer checks it before the request reaches a protected Lambda integration.
-* **[Proposed — to confirm]** If an API response looks wrong, I know how to narrow down the relevant Lambda invocation in CloudWatch Logs using the function’s log group, the invocation time, and the Lambda request ID if I have it.
+* **[Proposed — to confirm]** I can distinguish the ALB’s routing decision for each request from the Auto Scaling group’s decision about how many instances to run.
+* For a persistently unhealthy target, I’d check the path and expected HTTP response before considering extra capacity.
+* In my example the group stops at four instances even if demand stays high. I’d then revisit the upper limit and each instance’s capacity.

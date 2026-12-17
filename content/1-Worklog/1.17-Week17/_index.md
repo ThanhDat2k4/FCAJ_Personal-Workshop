@@ -8,19 +8,24 @@ pre: " <b> 1.17. </b> "
 
 ### Week 17 Objectives:
 
-* **[Proposed — to confirm]** I wanted the data model to answer common dashboard queries for one user and one month.
+* Define the transaction date and currency unit.
+* Handle edits to an entry open in two sessions.
+* Distinguish cash flow from budget usage.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Map `USER#` partition keys to the application user and choose separate `EXPENSE#` and `BUDGET#` sort-key prefixes. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Session 2 | **[Proposed — to confirm]** Create example keys for two users in two months. Include one transaction near a month boundary to clarify how the app assigns its month. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
-| Session 3 | **[Proposed — to confirm]** Outline a query for one user’s monthly expenses. Compare expected results with the sample keys and confirm budget records stay outside that result. | To confirm | To confirm | Suggested sources — [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
-| Session 4 | **[Proposed — to confirm]** Outline how a monthly budget is read and updated. Check that the operation addresses a single user and budget month. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Cloud Journey: DynamoDB](https://000060.awsfcaj.com/) |
-| Session 5 | **[Proposed — to confirm]** Work out expected monthly totals and totals per category by hand. Use those values as the reference for the expense list response. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) |
+| Monday | List operations for each transaction type. Compare adding and deleting income with creating, editing and deleting expenses. | 19/10/2026 | 19/10/2026 | [DynamoDB – CRUD](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html) · [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |
+| Tuesday | Trace whole-VND validation and Decimal handling. Consider a purchase at 00:30 on the first day of a month in Vietnam while UTC is still in the previous month. | 20/10/2026 | 20/10/2026 | [Python – Decimal](https://docs.python.org/3.12/library/decimal.html) · [Python – zoneinfo](https://docs.python.org/3.12/library/zoneinfo.html) |
+| Wednesday | Sketch moving a purchase to another month. Review the key change, version check and budget recalculation for the affected periods. | 21/10/2026 | 21/10/2026 | [DynamoDB – Optimistic locking](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBMapper.OptimisticLocking.html) · [DynamoDB – Transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) |
+| Thursday | Review deletion of a custom category that still has expenses. Trace the moveTo destination and how default categories are protected. | 22/10/2026 | 22/10/2026 | [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) · [DynamoDB – TransactWriteItems](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html) |
+| Friday | Work through a sample 25,000 VND limit. Calculate usage after expenses of 12,000 and 8,000 VND, then add 5,000 VND and consider a new income entry. | 23/10/2026 | 23/10/2026 | [Python – Decimal](https://docs.python.org/3.12/library/decimal.html) · [DynamoDB – Update expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.UpdateExpressions.html) |
 
 ### Week 17 Achievements:
 
-* **[Proposed — to confirm]** I can explain how transaction and budget records share a DynamoDB table and sketch the queries that distinguish them.
-* **[Proposed — to confirm]** I can define test data that makes incorrect user grouping, month boundaries, or spending totals easier to spot.
+* I use spentDate to assign a transaction to a period and createdAt to tell when it was entered. This explains where a backdated purchase appears.
+* I use the version to detect stale edits across sessions. A 409 tells me to reload the current record before continuing.
+* In the example, spending reaches 80% and then 100%. I include income in the net cash flow calculation, so receiving money leaves the spending percentage unchanged.

@@ -8,19 +8,24 @@ pre: " <b> 1.19. </b> "
 
 ### Week 19 Objectives:
 
-* **[Proposed — to confirm]** I wanted to check a receipt at each step from upload to the final expense record.
+* Scope an upload to a single job.
+* Separate upload failures from recognition errors.
+* Identify fields to review before saving.
 
 ### Tasks to be carried out this week:
 
+**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Session 1 | **[Proposed — to confirm]** Outline how the upload route returns a URL for an authenticated user. Verify that the proposed object key starts with `receipts/` and identifies that user. | To confirm | To confirm | Suggested sources — FinMate AI specification, v4 · [Amazon S3 presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html) |
-| Session 2 | **[Proposed — to confirm]** Plan a sample image upload and identify which S3 notification should invoke the receipt handler. Check the uploaded object key against the notification. | To confirm | To confirm | Suggested sources — [Uploading with a presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html) · [S3 event notifications](https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventNotifications.html) |
-| Session 3 | **[Proposed — to confirm]** Pick a readable receipt and mark the merchant, total, and line items on the image. Use them to check the expected `AnalyzeExpense` output. | To confirm | To confirm | Suggested sources — [Receipt analysis with Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) |
-| Session 4 | **[Proposed — to confirm]** Prepare a receipt with a formatted amount such as `150.000đ` and a second one missing the total. Define the normalized amount and the expected handling for each. | To confirm | To confirm | Suggested sources — [Receipt analysis with Textract](https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html) · [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
-| Session 5 | **[Proposed — to confirm]** Write a check that follows a readable receipt to a stored expense. Compare its amount, category, and source with the expected values. | To confirm | To confirm | Suggested sources — [DynamoDB key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · FinMate AI specification, v4 |
+| Monday | Explore using Canvas to limit the longer edge to 2,000 pixels and export a JPEG. Check the MIME type and 5 MiB cap against the application’s upload conditions. | 02/11/2026 | 02/11/2026 | [MDN – Canvas toBlob](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |
+| Tuesday | Trace POST /upload-url from job creation to the signed form. Check restrictions on key, type, size and the 300-second expiry. | 03/11/2026 | 03/11/2026 | [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |
+| Wednesday | Trace the FormData POST directly to S3. Review how an object under receipts/ triggers ReceiptFunction and which job state permits processing. | 04/11/2026 | 04/11/2026 | [MDN – FormData](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest_API/Using_FormData_Objects) · [Lambda – S3 events](https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html) |
+| Thursday | Compare summary fields with line items from AnalyzeExpense. Trace what goes to Bedrock when a receipt contains both unit prices and a total. | 05/11/2026 | 05/11/2026 | [Textract – AnalyzeExpense](https://docs.aws.amazon.com/textract/latest/APIReference/API_AnalyzeExpense.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |
+| Friday | Compare editing and discarding a draft. Inspect the 180-day S3 image lifecycle and decide what to check after a lost upload response. | 06/11/2026 | 06/11/2026 | [S3 – Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |
 
 ### Week 19 Achievements:
 
-* **[Proposed — to confirm]** I can explain how the upload URL, object key, and S3 notification connect the image to the receipt handler.
-* **[Proposed — to confirm]** I can choose receipt fields to compare with the image and define what should happen when an essential field is missing.
+* I can explain why the image travels directly to a private bucket. The API issues a POST form scoped to the intended upload.
+* A 204 from S3 tells me the upload was accepted. I still need the job status to know whether receipt processing succeeded.
+* I’d compare the draft amount with the receipt total before saving. I also distinguish discarding a draft from deleting the underlying S3 object.
