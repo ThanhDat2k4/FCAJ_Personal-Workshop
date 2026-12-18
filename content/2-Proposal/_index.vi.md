@@ -30,6 +30,8 @@ Mục tiêu của phiên bản đầu là giúp một sinh viên trả lời ba 
 
 **Giới hạn phạm vi.** Người dùng tự ghi khoản thu và tự đặt ngân sách. Đồng bộ tài khoản ngân hàng, chuyển tiền, đầu tư và tư vấn tài chính chuyên sâu nằm ngoài phạm vi workshop. Em đánh giá tính đúng của sổ và khả năng kiểm tra lại dữ liệu. Muốn đo mức tiết kiệm thời gian cần có thêm thử nghiệm với sinh viên.
 
+[Kiểm thử và CloudWatch](../5-workshop/5.5-testing-and-monitoring/) ghi lại kết quả kiểm chứng. Bạn có thể chạy lại các luồng nhập trên [bản demo](https://production.d2bw882qh0vi8h.amplifyapp.com/).
+
 ### 3. Vấn đề cần giải quyết
 
 | Tình huống | Hệ quả | Cách FinMate AI xử lý |
@@ -168,28 +170,7 @@ Em đánh giá định tính theo tình huống sử dụng trong workshop. Em �
 | Chi phí | Giới hạn tác vụ AI và lưu log 14 ngày. | So số trang OCR và token dùng thực tế với dự toán từng tháng. |
 | Bền vững | Thu cạnh dài ảnh về tối đa 2.000 px, giới hạn ghi âm 60 giây. S3 đặt vòng đời 180 ngày cho ảnh và âm thanh, 7 ngày cho bản phiên âm. | Đo dung lượng truyền và số lượt tải lại, rà thời gian lưu theo nhu cầu sử dụng. |
 
-### 10. Kết quả mong đợi và minh chứng
-
-Người học có thể dựng backend từ mã nguồn, kết nối giao diện, kiểm tra một khoản chi từ lúc nhập đến khi lên báo cáo và dọn môi trường thử. Em dùng các kết quả sau làm mốc đối chiếu khi chạy lại.
-
-| Phạm vi kiểm tra | Kết quả trong hồ sơ dự án |
-|---|---|
-| Cục bộ và giả lập | 76 ca pytest đạt trên Python 3.12. Ca SNS giả lập kiểm tra mốc 80%, 100% và bộ lọc người nhận. Việc thư đến hộp thư cần kiểm tra riêng. |
-| API trên AWS | Thiếu token trả 401. Xác nhận lại cùng job trả 409. Trong lượt kiểm tra riêng, thu 120.000 đồng và chi 30.000 đồng cho chênh lệch 90.000 đồng. |
-| Tệp mẫu | Từ lúc S3 phản hồi đến khi API trả nháp, ảnh JPEG mất 6,2 giây và WebM tổng hợp mất 16,6 giây. Đây là hai lần đo riêng lẻ. |
-| Trình duyệt | Trên Chrome và Amplify, lượt thử gồm đăng nhập, thêm thu chi, mở xu hướng, xem rồi hủy bản nháp hóa đơn 40.000 đồng. |
-
-[Chuẩn bị](../5-workshop/5.2-prerequisites/) · [Triển khai SAM](../5-workshop/5.3-backend-deployment/5.3.1-sam-deployment/) · [Giao diện và demo](../5-workshop/5.4-frontend-and-features/) · [Kiểm thử và CloudWatch](../5-workshop/5.5-testing-and-monitoring/) · [Dọn tài nguyên](../5-workshop/5.6-resource-cleanup/)
-
-### 11. Hướng phát triển
-
-Em muốn thử các câu có cách nói tắt như “hai lăm nghìn”, hóa đơn bị gấp và bản ghi ở căn tin. Với mỗi nhóm, em sẽ đếm số bản nháp cần sửa số tiền, danh mục hoặc ngày. Nếu phần lớn lỗi nằm ở ảnh mờ, em sẽ ưu tiên hướng dẫn chụp lại trước khi cân nhắc đổi mô hình. Về vận hành, em đề xuất cảnh báo khi tác vụ chờ quá lâu và cơ chế gửi lại thông báo có kiểm soát.
-
-### 12. Kết luận
-
-Với ví dụ đầu bài, em muốn người dùng tìm lại được cả bữa sáng lẫn tiền gửi xe và hiểu vì sao ứng dụng báo đã dùng 80% ngân sách. Đó cũng là cách em đánh giá tính khả thi của FinMate AI trong workshop. Từ một câu nhập ngắn, người học có thể lần theo yêu cầu qua API, kiểm tra dữ liệu đã lưu và giải thích chi phí của từng cách nhập.
-
-### 13. Tài liệu tham khảo
+### 10. Tài liệu tham khảo
 
 - [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 - [API Gateway + Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [DynamoDB Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [Bedrock inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html)

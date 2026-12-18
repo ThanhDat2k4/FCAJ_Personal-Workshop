@@ -30,6 +30,8 @@ The first release should help a student answer three questions. How much came in
 
 **Scope boundary.** Students enter their own income and set their own budgets. Bank synchronization, payments, investing and personalized financial advice are outside this workshop. The evaluation focuses on ledger accuracy and traceability. Measuring time saved would require a separate study with students.
 
+See [testing and monitoring](../5-workshop/5.5-testing-and-monitoring/) for verification results and try the input flows in the [live demo](https://production.d2bw882qh0vi8h.amplifyapp.com/).
+
 ### 3. Problem statement
 
 | Situation | Consequence | Design response |
@@ -168,28 +170,7 @@ These qualitative ratings reflect the workshop scenario. My first priorities are
 | Cost optimization | Daily AI quotas and 14-day logs. | Compare actual OCR pages and token counts with monthly assumptions. |
 | Sustainability | Resize images to a maximum long edge of 2,000 px and cap recordings at 60 seconds. S3 lifecycle rules cover media at 180 days and transcripts at seven days. | Measure transferred bytes and repeat uploads, then review retention against actual needs. |
 
-### 10. Expected outcomes and evidence
-
-Participants should be able to deploy the backend from source, connect the frontend, trace an expense into a report and retire the lab environment. I use the observations below as reference points for a repeat deployment.
-
-| Test scope | Recorded result |
-|---|---|
-| Local and mocked | 76 pytest cases passed on Python 3.12. Mock SNS tests covered the 80% and 100% thresholds and recipient filtering. Inbox delivery requires a separate check. |
-| Live AWS API | Missing credentials returned 401. A repeated confirmation returned 409. A separate run with 120,000 VND of income and 30,000 VND of expenses yielded 90,000 VND net. |
-| Sample files | From the S3 response to the API returning a draft, a JPEG took 6.2 seconds and synthetic WebM audio took 16.6 seconds. These are individual observations. |
-| Browser | A Chrome session on Amplify covered sign-in, manual entries, trends and discarding a 40,000 VND receipt draft. |
-
-[Prerequisites](../5-workshop/5.2-prerequisites/) · [SAM deployment](../5-workshop/5.3-backend-deployment/5.3.1-sam-deployment/) · [Frontend and demo](../5-workshop/5.4-frontend-and-features/) · [Testing and CloudWatch](../5-workshop/5.5-testing-and-monitoring/) · [Cleanup](../5-workshop/5.6-resource-cleanup/)
-
-### 11. Future improvements
-
-I would test colloquial Vietnamese amounts, folded receipts and recordings from a busy cafeteria. For each group, I would count how many drafts need amount, category or date corrections. If blurry images account for most errors, I would improve retake guidance before considering a different model. For operations, I propose alerts for stalled jobs and controlled notification retries.
-
-### 12. Conclusion
-
-For the opening example, a student should be able to find both breakfast and parking and explain why the app reports 80% of the budget used. That gives the workshop a concrete test of feasibility. Starting with a single sentence, participants can trace the API request, inspect the saved records and explain what each input method costs.
-
-### 13. References
+### 10. References
 
 - [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 - [API Gateway + Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [DynamoDB Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [Bedrock inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html)
