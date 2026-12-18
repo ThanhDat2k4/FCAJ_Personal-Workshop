@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 03/07/2026 đến ngày 31/12/2026
 
-![Ảnh đại diện của bạn](../images/student-profile.png)
+<img src="../images/student-profile.png" alt="Ảnh đại diện của bạn" width="240" style="max-width: 100%; height: auto;">
 
 
 
