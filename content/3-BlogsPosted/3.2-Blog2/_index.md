@@ -5,27 +5,47 @@ weight: 1
 chapter: false
 pre: " <b> 3.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# SESSION POLICIES IN AMAZON EKS POD IDENTITY
+# Deploying multi-Region serverless applications with AWS Lambda Web Functions
 
-Amazon EKS Pod Identity has recently added the session policies feature, allowing you to narrow IAM permissions flexibly and precisely for each pod without needing to create many separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+[Read the original Facebook post](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370528420378783)
 
-Key points to know:
+On one product page, “View size guide” and “Buy now” make very different demands on a backend. I would move the size guide closer to shoppers first. A Japan-based shopper can benefit from an app in Tokyo if the data needed for the response is available there.
 
-* A session policy is an inline IAM policy specified when creating or updating a Pod Identity association.
-* Effective permissions = intersection between the IAM role permissions and the session policy → the session policy can only narrow permissions, not expand them.
-* Helps avoid over-permissioning when reusing a single IAM role for multiple workloads with different needs.
-* Supports both same-account and cross-account (via IAM role chaining).
-* Significantly reduces the number of IAM roles that need to be managed, helping avoid hitting IAM quota limits in large clusters.
-* Easily configured through the AWS Management Console, AWS CLI, or AWS SDK when creating an association between a Kubernetes ServiceAccount and an IAM role.
+## Functions, revisions and endpoints
 
-This feature is especially useful when you have many applications running on the same IAM role but need different permission restrictions (for example: one pod only reads a specific S3 bucket, another pod only calls certain APIs).
+AWS announced Lambda Web Functions on 12 October 2026. A Web Function runs an HTTP application, a revision fixes its code and configuration, and an endpoint serves requests to one or more revisions. Lambda replicates the relevant runtime artifacts from the home Region. The application’s database needs its own replication design.
 
-...Image...
+![Figure 1. Routing and replication for Lambda Web Functions](../../images/3-BlogsPosted/blog-2/01-Multi-Region.png)
 
-...Link...
+*Routing and replication for Lambda Web Functions. [Amazon Web Services](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-endpoint-replication.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 
-...Guide...
+HomeRegion serves in the home Region. MultiRegion has a shared hostname with latency-based routing. PerRegion gives callers separate Regional hostnames. MultiRegion routing does not use Regional health to select the destination.
+
+![Figure 2. Production splits traffic 90/10 while staging uses one revision](../../images/3-BlogsPosted/blog-2/02-Revision.png)
+
+*Production splits traffic 90/10 while staging uses one revision. [Amazon Web Services](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-how-it-works.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
+
+Revision weights select an application version. I would verify the version in each Region after deployment before rolling out a frontend that requires a new response field.
+
+## Reads and writes
+
+Web Functions egress network connectors are supported with HomeRegion. I would keep order writes behind an authenticated business API that can reach the private database. That API should check and reserve stock in one safe operation when two people try to buy the last item.
+
+![Figure 3. Aurora Global Database with a primary writer and a secondary read cluster](../../images/3-BlogsPosted/blog-2/03-Aurora-Global.png)
+
+*Aurora Global Database with a primary writer and a secondary read cluster. [Amazon Web Services](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
+
+A nearby read replica can help with catalog queries. Aurora Global Database handles writes in the primary Region even when write forwarding is used. For a latency test I would compare the full request path, including cross-Region calls, and keep illustrative timings separate from real measurements. A shorter trip to the HTTP endpoint achieves little if every request still waits for the database across the Pacific.
+
+## References
+
+- [AWS Lambda announces Lambda Web Functions - AWS](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-lambda-web-functions/)
+- [Core concepts - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-how-it-works.html)
+- [Multi-Region deployment - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-endpoint-replication.html)
+- [Scaling behavior for Lambda Web Functions - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-scaling.html)
+- [How DynamoDB global tables work - Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/V2globaltables_HowItWorks.html)
+- [Using Amazon Aurora Global Database - Amazon Aurora](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html)
+- [Configuring networking for AWS Lambda Web Functions - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/web-functions-networking.html)
+- [AWS Lambda Pricing](https://aws.amazon.com/lambda/pricing/)
+- [Exploring AWS Lambda Web Functions for building web applications | AWS Compute Blog](https://aws.amazon.com/blogs/compute/exploring-aws-lambda-web-functions-for-building-web-applications/)

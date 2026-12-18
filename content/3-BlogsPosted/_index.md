@@ -6,17 +6,16 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+I shared these three articles with AWS Study Group VN. Each starts with a practical question about the cost, latency or isolation of an AWS workload.
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
+### [Blog 1 – How much does each AI agent cost? Tracking spend with Amazon Bedrock AgentCore and Agent Tokenomics](3.1-blog1/)
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+Starting with a question about delivery and cancellation, I trace model and tool costs and compare optimizations by cost per correctly resolved request.
 
-###  [Blog 2 - ...](3.2-blog2/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+### [Blog 2 – Deploying multi-Region serverless applications with AWS Lambda Web Functions](3.2-blog2/)
 
-###  [Blog 3 - ...](3.3-blog3/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+I use a size guide and a Buy Now button to examine routing, revision rollout and the consistency required when placing an order.
+
+### [Blog 3 – Database branching on Amazon Aurora PostgreSQL](3.3-blog3/)
+
+A renamed column in a shared test database motivates a look at copy-on-write and isolated migration testing in CI/CD.

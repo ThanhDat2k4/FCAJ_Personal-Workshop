@@ -6,17 +6,16 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Mình đã chia sẻ ba bài dưới đây trên AWS Study Group VN. Mỗi bài bắt đầu từ một câu hỏi thực tế về chi phí, độ trễ hoặc cách tách môi trường thử nghiệm trên AWS.
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+### [Blog 1 – Mỗi AI Agent tiêu tốn bao nhiêu tiền? Kiểm soát chi phí với Amazon Bedrock AgentCore và Agent Tokenomics Framework](3.1-blog1/)
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Từ một câu hỏi về giao hàng và hủy đơn, mình lần theo chi phí của mỗi lượt suy luận và gọi công cụ. Bài viết dùng chi phí trên mỗi yêu cầu được giải quyết đúng để so sánh các phương án tối ưu.
 
-###  [Blog 2 - ...](3.2-blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 2 – Triển khai ứng dụng Serverless đa vùng với AWS Lambda Web Functions – Kiến trúc Multi-Region hoạt động như thế nào?](3.2-blog2/)
 
-###  [Blog 3 - ...](3.3-blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Mình dùng hai nút “Xem bảng kích cỡ” và “Mua ngay” để phân tích việc đưa HTTP đến gần khách, chia lưu lượng theo revision và giữ tính nhất quán khi ghi đơn.
+
+### [Blog 3 – Database Branching trên Amazon Aurora PostgreSQL – Khi cơ sở dữ liệu cũng có thể phân nhánh như Git](3.3-blog3/)
+
+Từ lỗi đổi tên cột trên cơ sở dữ liệu kiểm thử dùng chung, mình tìm hiểu copy-on-write và cách dùng nhánh riêng trong CI/CD để kiểm tra migration trước khi hợp nhất.
