@@ -6,42 +6,38 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+On my first day at the office, I read the workplace rules to understand what was expected of me when working and communicating there. Cloud Journey gave me a starting point for independent study. When I began FinMate AI, I returned to the IAM and Lambda lessons to explain what each function could access and investigate errors. That two-stage approach suited how I learn.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+When I get stuck, I sometimes spend a long time trying things on my own before I know what to ask. A short, regular Q&A would help. Interns could send the lab name, the step they are stuck on, the expected result and what they have tried. It would also give me practice framing a clearer question.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+My coursework in web development and databases helped me plan the ledger. Deploying FinMate AI on AWS meant thinking about account-level data access and what happens to a receipt after it is uploaded. I now have a better sense of what to verify in the deployed environment after getting a feature working locally.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+During Build Time, it took me a while to get comfortable with Kiro Crew. The 90-minute webshop challenge gave me practice reading requirements carefully and prioritizing the features I needed to submit. Writing three posts for AWS Study Group VN gave me practice choosing short examples that help readers follow a technical point.
 
 **5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+FinMate AI was an individual project. Attending six events let me hear perspectives from speakers and other community members. I would like a session where interns try each other’s workshops. A fresh reader can spot a gap in a step the author thought was clear.
 
 **6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+The Worklog, Proposal and Workshop requirements helped me decide what evidence to save as I worked. I would welcome a short checklist for labs that can incur charges, covering the Region, required permissions and resources to clean up. I could use it before provisioning and again after cleanup.
 
 ---
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+
+- **What I found most satisfying.** I could open FinMate AI in my browser, follow an expense from the original sentence to its draft and check the total after confirming it. That was when the individual lessons came together to solve a concrete problem.
+- **What the program could improve.** I often use a translation tool when new AWS documentation describes prerequisites or limits. A short bilingual glossary at the start of a lab would help me retain the original terms so I can find them again in the documentation and AWS Console.
+- **Would I recommend it?** Yes. I would recommend it to a friend who wants to learn AWS through an individual project and is willing to spend time reading, practicing and recording what they verified.
 
 ---
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+
+- **My suggestion.** Add one question after each lab that learners can answer with something they observe. After the Lambda lab, for instance, they could find an invocation in CloudWatch Logs and explain why it succeeded or failed.
+- **Looking ahead.** If I have the opportunity, I would like to keep attending community sessions and try workshops from interns working on different topics.
+- **Other comments.** I appreciate the work the FCAJ team put into the learning path and the events I was able to attend.
