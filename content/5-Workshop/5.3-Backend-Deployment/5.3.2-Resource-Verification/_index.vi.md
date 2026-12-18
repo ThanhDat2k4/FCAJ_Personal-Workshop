@@ -71,7 +71,3 @@ aws cloudformation list-stack-resources --stack-name $stack --query "length(Stac
 #### Tài liệu tham khảo
 
 [CloudFormation – Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [S3 – Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)
-
----
-
-[Workshop](../../) · Tiếp theo → [Giao diện và bản demo](../../5.4-frontend-and-features/)

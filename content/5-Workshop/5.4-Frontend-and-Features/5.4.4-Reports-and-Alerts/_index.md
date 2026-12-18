@@ -31,7 +31,3 @@ You can finish before the scheduled run. Record only the configuration until it 
 #### References
 
 [Scheduler – Cron](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) · [SNS – Filter policies](https://docs.aws.amazon.com/sns/latest/dg/sns-subscription-filter-policies.html)
-
----
-
-[Workshop](../../) · Next → [Testing and monitoring](../../5.5-testing-and-monitoring/)

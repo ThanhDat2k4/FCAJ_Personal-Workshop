@@ -18,7 +18,3 @@ pre : " <b> 5.4.2 </b> "
 #### Tài liệu tham khảo
 
 [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html)
-
----
-
-[Workshop](../../) · Tiếp theo → [Lab 9–10 · Hóa đơn và giọng nói](../../5.4-frontend-and-features/5.4.3-receipt-and-voice/)

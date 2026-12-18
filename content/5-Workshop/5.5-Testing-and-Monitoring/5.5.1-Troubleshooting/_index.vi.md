@@ -27,7 +27,3 @@ pre : " <b> 5.5.1 </b> "
 #### Tài liệu tham khảo
 
 [API Gateway – CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-cors.html) · [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) · [SNS – Message filtering](https://docs.aws.amazon.com/sns/latest/dg/sns-message-filtering.html)
-
----
-
-[Workshop](../../) · Tiếp theo → [Chi phí và đánh giá kiến trúc](../../5.5-testing-and-monitoring/5.5.2-cost-and-well-architected/)

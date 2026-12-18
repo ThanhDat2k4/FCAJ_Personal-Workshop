@@ -69,7 +69,3 @@ Compress-Archive -Path frontend/dist/* -DestinationPath finmate-lab.zip
 #### References
 
 [Amplify – Manual deploys](https://docs.aws.amazon.com/amplify/latest/userguide/manual-deploys.html) · [API Gateway – CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-cors.html)
-
----
-
-[Workshop](../) · Next → [Lab 7 · Manual entries](../5.4-frontend-and-features/5.4.1-manual-transactions/)

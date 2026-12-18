@@ -18,7 +18,3 @@ pre : " <b> 5.4.2 </b> "
 #### References
 
 [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html)
-
----
-
-[Workshop](../../) · Next → [Labs 9–10 · Receipts and voice](../../5.4-frontend-and-features/5.4.3-receipt-and-voice/)

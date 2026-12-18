@@ -31,7 +31,3 @@ Không cần chờ đến cuối tuần. Nếu chưa đến lịch, chỉ ghi nh
 #### Tài liệu tham khảo
 
 [Scheduler – Cron](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) · [SNS – Filter policies](https://docs.aws.amazon.com/sns/latest/dg/sns-subscription-filter-policies.html)
-
----
-
-[Workshop](../../) · Tiếp theo → [Kiểm thử và giám sát](../../5.5-testing-and-monitoring/)

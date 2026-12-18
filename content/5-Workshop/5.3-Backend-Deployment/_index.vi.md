@@ -63,7 +63,3 @@ Test-Path .aws-sam/build/template.yaml
 #### Tài liệu tham khảo
 
 [AWS CLI – Caller identity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [SAM validate](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) · [SAM build](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-build.html)
-
----
-
-[Workshop](../) · Tiếp theo → [Lab 3 · Triển khai SAM](../5.3-backend-deployment/5.3.1-sam-deployment/)

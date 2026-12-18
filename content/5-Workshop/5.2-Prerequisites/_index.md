@@ -21,7 +21,3 @@ Compare each function’s `Policies` in the [SAM template](https://github.com/Th
 #### References
 
 [Lambda – Execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html) · [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) · [SAM CLI – Configuration](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-config.html)
-
----
-
-[Workshop](../) · Next → [Local setup](../5.3-backend-deployment/)

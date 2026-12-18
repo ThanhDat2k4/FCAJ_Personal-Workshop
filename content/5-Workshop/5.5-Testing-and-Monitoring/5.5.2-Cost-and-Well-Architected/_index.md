@@ -42,7 +42,3 @@ The first five rows contribute about USD 11.08, additional services USD 1.67 and
 #### References
 
 [AWS Serverless Lens](https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html) · [Textract – Pricing](https://aws.amazon.com/textract/pricing/) · [Bedrock – Pricing](https://aws.amazon.com/bedrock/pricing/)
-
----
-
-[Workshop](../../) · Next → [Clean up resources](../../5.6-resource-cleanup/)

@@ -30,7 +30,3 @@ sam deploy --guided --stack-name finmate-lab --region ap-southeast-1
 #### References
 
 [SAM deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html) · [CloudFormation – Change sets](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-changesets.html)
-
----
-
-[Workshop](../../) · Next → [Lab 4 · Inspect resources](../../5.3-backend-deployment/5.3.2-resource-verification/)

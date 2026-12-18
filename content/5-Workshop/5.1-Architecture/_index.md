@@ -56,7 +56,3 @@ The functions use Python 3.12 and 256 MiB. CloudWatch collects logs and metrics.
 #### References
 
 [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html) · [DynamoDB – Transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) · [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html)
-
----
-
-[Workshop](../) · Next → [Prerequisites](../5.2-prerequisites/)

@@ -49,7 +49,3 @@ pre : " <b> 5.4.3 </b> "
 #### References
 
 [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) · [Textract – AnalyzeExpense](https://docs.aws.amazon.com/textract/latest/APIReference/API_AnalyzeExpense.html) · [Transcribe – Start job](https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html) · [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html)
-
----
-
-[Workshop](../../) · Next → [Lab 11 · Reports and alerts](../../5.4-frontend-and-features/5.4.4-reports-and-alerts/)

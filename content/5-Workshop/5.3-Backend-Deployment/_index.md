@@ -63,7 +63,3 @@ Test-Path .aws-sam/build/template.yaml
 #### References
 
 [AWS CLI – Caller identity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [SAM validate](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-validate.html) · [SAM build](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-build.html)
-
----
-
-[Workshop](../) · Next → [Lab 3 · Deploy with SAM](../5.3-backend-deployment/5.3.1-sam-deployment/)

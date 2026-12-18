@@ -28,7 +28,3 @@ pre : " <b> 5.4.1 </b> "
 #### Tài liệu tham khảo
 
 [Amplify – Sign up](https://docs.amplify.aws/react/frontend/auth/sign-up/) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) · [DynamoDB – Key conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.KeyConditionExpressions.html)
-
----
-
-[Workshop](../../) · Tiếp theo → [Lab 8 · Nhập bằng văn bản](../../5.4-frontend-and-features/5.4.2-ai-text-input/)

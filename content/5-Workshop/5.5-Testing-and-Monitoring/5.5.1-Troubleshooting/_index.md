@@ -27,7 +27,3 @@ Use these scenarios to diagnose a new run. Check the current state before retryi
 #### References
 
 [API Gateway – CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-cors.html) · [EventBridge – Transcribe](https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-transcribe.html) · [SNS – Message filtering](https://docs.aws.amazon.com/sns/latest/dg/sns-message-filtering.html)
-
----
-
-[Workshop](../../) · Next → [Cost and architecture review](../../5.5-testing-and-monitoring/5.5.2-cost-and-well-architected/)

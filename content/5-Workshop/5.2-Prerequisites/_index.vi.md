@@ -21,7 +21,3 @@ Người triển khai cần tạo và xem change set CloudFormation, tải gói 
 #### Tài liệu tham khảo
 
 [Lambda – Execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html) · [Bedrock – Inference profiles](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles.html) · [SAM CLI – Configuration](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-config.html)
-
----
-
-[Workshop](../) · Tiếp theo → [Chuẩn bị mã nguồn](../5.3-backend-deployment/)

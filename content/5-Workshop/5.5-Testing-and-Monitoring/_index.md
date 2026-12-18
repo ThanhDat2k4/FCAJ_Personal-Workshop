@@ -66,7 +66,3 @@ Further device checks cover OTP, password recovery, camera, HEIC, noisy micropho
 #### References
 
 [Lambda – Testing](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) · [Lambda – Metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html) · [CloudWatch – SetAlarmState](https://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_SetAlarmState.html)
-
----
-
-[Workshop](../) · Next → [Troubleshooting](../5.5-testing-and-monitoring/5.5.1-troubleshooting/)

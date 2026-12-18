@@ -42,7 +42,3 @@ Năm dòng đầu khoảng 11,08 USD, dịch vụ bổ sung khoảng 1,67 USD v�
 #### Tài liệu tham khảo
 
 [AWS Serverless Lens](https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html) · [Textract – Pricing](https://aws.amazon.com/textract/pricing/) · [Bedrock – Pricing](https://aws.amazon.com/bedrock/pricing/)
-
----
-
-[Workshop](../../) · Tiếp theo → [Dọn dẹp tài nguyên](../../5.6-resource-cleanup/)
