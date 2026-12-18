@@ -14,8 +14,6 @@ pre: " <b> 1.16. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Đối chiếu biểu mẫu đăng ký và màn hình nhập mã xác nhận với các lời gọi Amplify Auth. Tách bước xác nhận email khỏi đăng nhập bằng mật khẩu. | 12/10/2026 | 12/10/2026 | [Amplify – Sign up](https://docs.amplify.aws/react/frontend/auth/sign-up/) · [Amplify – Sign in](https://docs.amplify.aws/react/frontend/auth/sign-in/) |

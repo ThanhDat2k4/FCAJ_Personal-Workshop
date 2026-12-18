@@ -14,8 +14,6 @@ pre: " <b> 1.17. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Liệt kê thao tác cho từng loại giao dịch. Đối chiếu thêm và xóa khoản thu với luồng thêm, sửa và xóa khoản chi. | 19/10/2026 | 19/10/2026 | [DynamoDB – CRUD](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html) · [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |

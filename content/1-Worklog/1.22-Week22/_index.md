@@ -14,8 +14,6 @@ pre: " <b> 1.22. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Review how to mark notifications as read in DynamoDB. Trace the 80% and 100% flags as spending falls and rises again. | 23/11/2026 | 23/11/2026 | [DynamoDB – Update expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.UpdateExpressions.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) |

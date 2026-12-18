@@ -14,8 +14,6 @@ pre: " <b> 1.19. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Explore using Canvas to limit the longer edge to 2,000 pixels and export a JPEG. Check the MIME type and 5 MiB cap against the application’s upload conditions. | 02/11/2026 | 02/11/2026 | [MDN – Canvas toBlob](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |

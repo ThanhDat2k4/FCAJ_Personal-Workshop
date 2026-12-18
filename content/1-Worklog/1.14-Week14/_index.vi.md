@@ -14,12 +14,10 @@ pre: " <b> 1.14. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Vẽ đường đi của một lần nhập tay từ React qua API Gateway tới Lambda và DynamoDB. Đặt Cognito tại bước đăng nhập và đánh dấu nơi API kiểm tra token. | 28/09/2026 | 28/09/2026 | [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
-| 3 | Em tham dự AWS Cloud and AI Day Hanoi qua Watch Party tại Bitexco, TP.HCM. Em theo dõi chương trình phát trực tiếp từ Hà Nội và ghi lại chủ đề Builders x AI trong bài thu hoạch. | 29/09/2026 | 29/09/2026 | [Event 1](../../4-eventparticipated/4.1-event1/) |
+| 3 | Em tham dự AWS Cloud and AI Day Hanoi qua Watch Party tại Bitexco, TP.HCM. Em theo dõi chương trình phát trực tiếp từ Hà Nội và ghi lại chủ đề Builders x AI. | 29/09/2026 | 29/09/2026 | [Event 1](../../4-eventparticipated/4.1-event1/) |
 | 4 | Trên sơ đồ draw.io, tách đường gửi JWT tới API khỏi đường tải tệp tới S3. Ghi rõ lúc nào trình duyệt cần hỏi lại trạng thái xử lý. | 30/09/2026 | 30/09/2026 | [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) · [API Gateway – Cognito](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html) |
 | 5 | Đặt Textract ở nhánh hóa đơn và Transcribe ở nhánh ghi âm. So sánh quyền đọc tệp của từng hàm và các đơn vị tính phí theo trang, thời lượng và token Bedrock. | 01/10/2026 | 01/10/2026 | [Textract – Pricing](https://aws.amazon.com/textract/pricing/) · [Transcribe – Pricing](https://aws.amazon.com/transcribe/pricing/) · [Bedrock – Pricing](https://aws.amazon.com/bedrock/pricing/) |
 | 6 | Em tham dự Fireside Chat with Dr. Werner Vogels lúc 09:00 tại TP.HCM. Câu chuyện về nguồn gốc DynamoDB gợi cho em câu hỏi ứng dụng cần đọc dữ liệu theo cách nào thường xuyên nhất. | 02/10/2026 | 02/10/2026 | [Event 2](../../4-eventparticipated/4.2-event2/) |

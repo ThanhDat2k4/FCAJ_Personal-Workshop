@@ -14,8 +14,6 @@ pre: " <b> 1.21. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Tìm hiểu cách tích hợp Tailwind CSS với Vite. Theo dõi cách React chia sẻ trạng thái phiên, chuyển màn hình và làm mới sổ sau khi lưu. | 16/11/2026 | 16/11/2026 | [Vite – Build](https://vite.dev/guide/build.html) · [Tailwind CSS – Vite](https://tailwindcss.com/docs/installation/using-vite) · [React – Shared state](https://react.dev/learn/sharing-state-between-components) |

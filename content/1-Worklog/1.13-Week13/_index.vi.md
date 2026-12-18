@@ -14,8 +14,6 @@ pre: " <b> 1.13. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Phác tình huống một sinh viên vừa trả 12.000 đồng tiền ăn sáng vừa gửi xe hết 8.000 đồng. Xem vì sao việc mở hai biểu mẫu dễ khiến bạn ấy bỏ sót khoản nhỏ. | 21/09/2026 | 21/09/2026 | [AWS – Customer needs](https://docs.aws.amazon.com/wellarchitected/2025-02-25/framework/ops_priorities_ext_cust_needs.html) |

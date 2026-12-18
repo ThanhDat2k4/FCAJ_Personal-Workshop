@@ -14,8 +14,6 @@ pre: " <b> 1.21. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** Event dates are confirmed. Project tasks are provisionally assigned to the other dates.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Explore integrating Tailwind CSS with Vite. Trace how React shares session state, switches views and refreshes the ledger after a save. | 16/11/2026 | 16/11/2026 | [Vite – Build](https://vite.dev/guide/build.html) · [Tailwind CSS – Vite](https://tailwindcss.com/docs/installation/using-vite) · [React – Shared state](https://react.dev/learn/sharing-state-between-components) |

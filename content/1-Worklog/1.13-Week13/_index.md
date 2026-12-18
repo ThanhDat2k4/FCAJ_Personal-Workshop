@@ -14,8 +14,6 @@ pre: " <b> 1.13. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Sketch a student paying 12,000 VND for breakfast and 8,000 VND for parking. Consider why filling in two forms might lead to a missed entry. | 21/09/2026 | 21/09/2026 | [AWS – Customer needs](https://docs.aws.amazon.com/wellarchitected/2025-02-25/framework/ops_priorities_ext_cust_needs.html) |

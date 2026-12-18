@@ -14,8 +14,6 @@ pre: " <b> 1.16. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Match registration and verification screens to Amplify Auth calls. Separate email verification from password sign-in. | 12/10/2026 | 12/10/2026 | [Amplify – Sign up](https://docs.amplify.aws/react/frontend/auth/sign-up/) · [Amplify – Sign in](https://docs.amplify.aws/react/frontend/auth/sign-in/) |

@@ -10,9 +10,9 @@ Ngày **03/07/2026**, em đến văn phòng AWS tại TP.HCM để bắt đầu 
 
 **Giai đoạn 1 (Tuần 1–12)** bắt đầu với ngày làm quen tại văn phòng AWS. Từ tuần thứ hai, em tự học theo [Cloud Journey](https://cloudjourney.awsfcaj.com/vi/). Em bắt đầu với cách tạo tài khoản AWS, kiểm tra credit Free Tier, đặt cảnh báo chi phí bằng AWS Budgets và gửi yêu cầu hỗ trợ. Sau đó, em học cách cấp quyền, thiết lập mạng và chạy máy chủ trước khi chuyển sang lưu trữ, cơ sở dữ liệu và API. Cuối giai đoạn này, em xem xét cách xử lý một khoản chi khi người dùng nhập bằng chữ, ảnh hóa đơn hoặc giọng nói. Các bài học trong bảng đi kèm tài liệu chính thức của AWS để em tra cứu từng thao tác.
 
-**Giai đoạn 2 (Tuần 13–24, từ 21/09 đến 11/12/2026)** là thời gian em tập trung vào [FinMate AI](https://github.com/ThanhDat2k4/FinMate-AI). Em bắt đầu từ một câu hỏi nhỏ. Làm sao để sinh viên ghi nhanh cả tiền ăn sáng lẫn tiền gửi xe mà vẫn xem lại được từng khoản? Từ đó, em thiết kế sổ thu chi, tìm cách xử lý văn bản, hóa đơn và giọng nói, rồi triển khai ứng dụng trên AWS và chuẩn bị workshop. Các liên kết mã nguồn giúp đối chiếu chức năng. Với những việc chưa có nhật ký gốc, lịch theo ngày là phần em cần xác nhận lại.
+**Giai đoạn 2 (Tuần 13–24, từ 21/09 đến 11/12/2026)** là thời gian em tập trung vào [FinMate AI](https://github.com/ThanhDat2k4/FinMate-AI). Em bắt đầu từ một câu hỏi nhỏ. Làm sao để sinh viên ghi nhanh cả tiền ăn sáng lẫn tiền gửi xe mà vẫn xem lại được từng khoản? Từ đó, em thiết kế sổ thu chi, tìm cách xử lý văn bản, hóa đơn và giọng nói, rồi triển khai ứng dụng trên AWS và chuẩn bị workshop. Các liên kết mã nguồn giúp đối chiếu chức năng.
 
-Theo [quy định Worklog của FCAJ](https://hcm-rules.awsfcaj.com/3-project/), em ghi công việc theo ngày và tổng hợp kết quả theo tuần. Riêng ở giai đoạn 2 (tuần 13–24), nhãn **[Đề xuất — cần xác nhận]** đánh dấu những nội dung em cần đối chiếu thêm.
+Theo [quy định Worklog của FCAJ](https://hcm-rules.awsfcaj.com/3-project/), em ghi công việc theo ngày và tổng hợp kết quả theo tuần.
 
 **Tuần 1:** [Ngày đầu tại AWS TP.HCM và nội quy thực tập](1.1-week1/)
 

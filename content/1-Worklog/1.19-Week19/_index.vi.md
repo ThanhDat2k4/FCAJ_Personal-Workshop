@@ -14,8 +14,6 @@ pre: " <b> 1.19. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Tìm hiểu cách dùng Canvas để thu cạnh dài của ảnh về tối đa 2.000 px và xuất JPEG. Đối chiếu kiểu MIME và giới hạn 5 MiB với điều kiện tải lên của ứng dụng. | 02/11/2026 | 02/11/2026 | [MDN – Canvas toBlob](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) · [S3 – Presigned POST](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/generate_presigned_post.html) |

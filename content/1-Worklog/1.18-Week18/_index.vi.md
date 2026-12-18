@@ -14,8 +14,6 @@ pre: " <b> 1.18. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Dùng câu “ăn sáng 12 nghìn, gửi xe 8 nghìn” để xác định hai dòng mong đợi. Xem cách truyền nội dung và gợi ý ngày vào POST /expenses/text. | 26/10/2026 | 26/10/2026 | [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |

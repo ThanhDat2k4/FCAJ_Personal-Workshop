@@ -14,8 +14,6 @@ pre: " <b> 1.20. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Đọc cách MediaRecorder chọn loại âm thanh trình duyệt hỗ trợ và dừng sau 60 giây. Đối chiếu giới hạn 10 MiB trước khi tải lên. | 09/11/2026 | 09/11/2026 | [MDN – MediaRecorder](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |

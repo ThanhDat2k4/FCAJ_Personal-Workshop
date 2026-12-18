@@ -14,8 +14,6 @@ pre: " <b> 1.22. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Lịch phân bổ công việc theo ngày cần đối chiếu lại.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Xem cách cập nhật trạng thái đã đọc của thông báo trong DynamoDB. Theo dõi hai cờ ngưỡng 80% và 100% khi chi tiêu giảm rồi tăng trở lại. | 23/11/2026 | 23/11/2026 | [DynamoDB – Update expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.UpdateExpressions.html) · [DynamoDB – Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html) |

@@ -14,8 +14,6 @@ pre: " <b> 1.15. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Ngày tham dự sự kiện đã xác nhận. Các ngày làm dự án là lịch dự kiến để đối chiếu.
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Rà phiên bản Python, Node.js và các thư viện cần cài. Tách môi trường Python của backend khỏi bước cài frontend bằng npm ci. | 05/10/2026 | 05/10/2026 | [AWS SAM – Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html) · [Python – venv](https://docs.python.org/3.12/library/venv.html) · [npm ci](https://docs.npmjs.com/cli/v10/commands/npm-ci/) |

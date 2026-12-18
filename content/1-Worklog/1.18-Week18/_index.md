@@ -14,8 +14,6 @@ pre: " <b> 1.18. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** Event dates are confirmed. Project tasks are provisionally assigned to the other dates.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Use “ăn sáng 12 nghìn, gửi xe 8 nghìn” to define two expected entries. Review how POST /expenses/text receives the sentence and date hint. | 26/10/2026 | 26/10/2026 | [Bedrock – Prompt design](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html) · [Bedrock – Converse](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html) |

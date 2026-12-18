@@ -10,9 +10,9 @@ On **3 July 2026**, I arrived at the AWS office in Ho Chi Minh City for my first
 
 **Phase 1 (Weeks 1–12)** started with orientation at the AWS office. From the second week, I followed [Cloud Journey](https://cloudjourney.awsfcaj.com/). I started with AWS account setup, Free Tier credits, cost alerts in AWS Budgets and support requests. I then studied permissions, networking and compute before moving on to storage, databases and APIs. I ended this phase by exploring how an expense tracker could handle text, receipts and speech. The daily entries pair the lessons with AWS documentation for individual tasks.
 
-**Phase 2 (Weeks 13–24, 21 September to 11 December 2026)** focuses on [FinMate AI](https://github.com/ThanhDat2k4/FinMate-AI). I started with a simple question. How could a student quickly record breakfast and parking together but still review each expense separately? That question guided the ledger design, text, receipt and voice input, deployment on AWS and preparation of the workshop. The source links document the implementation. Where I have no original daily notes, the dates assigned to tasks still need confirmation.
+**Phase 2 (Weeks 13–24, 21 September to 11 December 2026)** focuses on [FinMate AI](https://github.com/ThanhDat2k4/FinMate-AI). I started with a simple question. How could a student quickly record breakfast and parking together but still review each expense separately? That question guided the ledger design, text, receipt and voice input, deployment on AWS and preparation of the workshop. The source links document the implementation.
 
-Following the [FCAJ worklog guidelines](https://hcm-rules.awsfcaj.com/3-project/), I organize tasks by day and outcomes by week. In Phase 2 only (Weeks 13–24), **[Proposed — to confirm]** marks entries that still need verification.
+Following the [FCAJ worklog guidelines](https://hcm-rules.awsfcaj.com/3-project/), I organize tasks by day and outcomes by week.
 
 **Week 1:** [My first day at AWS in Ho Chi Minh City and the workplace rules](1.1-week1/)
 

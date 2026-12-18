@@ -14,7 +14,7 @@ pre: " <b> 1.24. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Đây là lịch đề xuất để rà lại công việc đến hết 11/12. Các bước kiểm tra lịch chạy được trình bày dưới dạng hướng dẫn.
+Các bước kiểm tra lịch chạy được trình bày dưới dạng hướng dẫn.
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |

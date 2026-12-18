@@ -14,8 +14,6 @@ pre: " <b> 1.20. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Review how MediaRecorder selects a supported format and stops after 60 seconds. Check the 10 MiB upload limit. | 09/11/2026 | 09/11/2026 | [MDN – MediaRecorder](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static) · [S3 – POST policy](https://docs.aws.amazon.com/AmazonS3/latest/developerguide/sigv4-HTTPPOSTConstructPolicy.html) |

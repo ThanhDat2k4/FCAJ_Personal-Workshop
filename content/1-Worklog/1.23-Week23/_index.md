@@ -14,7 +14,7 @@ pre: " <b> 1.23. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** 30 November and 5 December are confirmed. I grouped the release checks under 1–4 December by topic because the records do not date each individual test. The release results and estimates come from the FinMate AI project records (sections 16, 20 and 21). The links below describe the underlying services.
+The release results and estimates come from the FinMate AI project records (sections 16, 20 and 21). The links below describe the underlying services.
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |

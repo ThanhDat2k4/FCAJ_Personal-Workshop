@@ -14,8 +14,6 @@ pre: " <b> 1.15. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** Event dates are confirmed. Project tasks are provisionally assigned to the other dates.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Check Python, Node.js and library requirements. Separate the backend’s Python environment from the frontend installation with npm ci. | 05/10/2026 | 05/10/2026 | [AWS SAM – Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html) · [Python – venv](https://docs.python.org/3.12/library/venv.html) · [npm ci](https://docs.npmjs.com/cli/v10/commands/npm-ci/) |

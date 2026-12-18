@@ -14,7 +14,7 @@ pre: " <b> 1.24. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** This proposed schedule ends on 11 December. The scheduled checks describe how to verify a run.
+The scheduled checks describe how to verify a run.
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |

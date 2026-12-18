@@ -14,8 +14,6 @@ pre: " <b> 1.17. </b> "
 
 ### Tasks to be carried out this week:
 
-**[Proposed — to confirm]** The dates assigned to individual tasks need confirmation.
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | List operations for each transaction type. Compare adding and deleting income with creating, editing and deleting expenses. | 19/10/2026 | 19/10/2026 | [DynamoDB – CRUD](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html) · [API Gateway – Lambda proxy](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html) |

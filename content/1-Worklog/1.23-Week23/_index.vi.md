@@ -14,7 +14,7 @@ pre: " <b> 1.23. </b> "
 
 ### Các công việc cần triển khai trong tuần này:
 
-**[Đề xuất — cần xác nhận]** Mốc 30/11 và 05/12 đã xác nhận. Từ 01/12 đến 04/12, em tạm sắp xếp các kết quả sau phát hành theo chủ đề vì hồ sơ chưa ghi ngày của từng phép thử. Kết quả kiểm thử và dự toán lấy từ hồ sơ FinMate AI (chương 16, 20 và 21). Các liên kết trong bảng giải thích cách dùng dịch vụ.
+Kết quả kiểm thử và dự toán lấy từ hồ sơ FinMate AI (chương 16, 20 và 21). Các liên kết trong bảng giải thích cách dùng dịch vụ.
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
