@@ -54,7 +54,7 @@ aws cloudformation list-stack-resources --stack-name $stack --query "length(Stac
 </figure>
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png"><img src="../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png" alt="Filtering the FinMate AI stack by resource type lists all 15 Lambda functions." width="1000" loading="lazy"></a>
+  <a href="../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png"><img src="../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png" alt="CloudFormation counts 15 Lambda functions after filtering the v5 stack by resource type." width="1000" loading="lazy"></a>
   <figcaption><em>Filtering the FinMate AI stack by resource type lists all 15 Lambda functions.</em></figcaption>
 </figure>
 

@@ -21,8 +21,8 @@ pre : " <b> 5.4.1 </b> "
 </figure>
 
 <figure align="center">
-  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="Ba chỉ số dùng để đối chiếu thu chi trong kỳ. Em đã che số tiền trên tài khoản." width="1000" loading="lazy"></a>
-  <figcaption><em>Ba chỉ số dùng để đối chiếu thu chi trong kỳ. Em đã che số tiền trên tài khoản.</em></figcaption>
+  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="Màn hình tổng quan tháng 11/2026 hiển thị tổng thu, tổng chi, số dư thu–chi và phân bổ theo danh mục." width="1000" loading="lazy"></a>
+  <figcaption><em>Màn hình tổng quan tháng 11/2026 hiển thị tổng thu, tổng chi, số dư thu–chi và phân bổ theo danh mục.</em></figcaption>
 </figure>
 
 #### Tài liệu tham khảo

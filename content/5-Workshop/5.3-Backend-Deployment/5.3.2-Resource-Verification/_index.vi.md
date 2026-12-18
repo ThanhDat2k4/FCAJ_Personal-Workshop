@@ -54,8 +54,8 @@ aws cloudformation list-stack-resources --stack-name $stack --query "length(Stac
 </figure>
 
 <figure align="center">
-  <a href="../../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png"><img src="../../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png" alt="CloudFormation liệt kê đủ 15 hàm Lambda của FinMate AI sau khi lọc theo loại tài nguyên." width="1000" loading="lazy"></a>
-  <figcaption><em>CloudFormation liệt kê đủ 15 hàm Lambda của FinMate AI sau khi lọc theo loại tài nguyên.</em></figcaption>
+  <a href="../../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png"><img src="../../../../images/5-Workshop/5.3.2-Resource-Verification/lambda-functions.png" alt="CloudFormation đếm được 15 hàm Lambda sau khi lọc stack v5 theo loại tài nguyên." width="1000" loading="lazy"></a>
+  <figcaption><em>CloudFormation đếm được 15 hàm Lambda sau khi lọc stack v5 theo loại tài nguyên.</em></figcaption>
 </figure>
 
 <figure align="center">

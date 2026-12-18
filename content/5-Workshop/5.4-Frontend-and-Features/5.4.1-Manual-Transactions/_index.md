@@ -21,8 +21,8 @@ pre : " <b> 5.4.1 </b> "
 </figure>
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="The three dashboard totals used to reconcile the period. Account amounts are masked." width="1000" loading="lazy"></a>
-  <figcaption><em>The three dashboard totals used to reconcile the period. Account amounts are masked.</em></figcaption>
+  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="The November 2026 dashboard shows income, expenses, the net balance and spending by category." width="1000" loading="lazy"></a>
+  <figcaption><em>The November 2026 dashboard shows income, expenses, the net balance and spending by category.</em></figcaption>
 </figure>
 
 #### References
