@@ -49,8 +49,8 @@ aws cloudformation list-stack-resources --stack-name $stack --query "length(Stac
 </figure>
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.3.2-Resource-Verification/stack-outputs.png"><img src="../../../images/5-Workshop/5.3.2-Resource-Verification/stack-outputs.png" alt="The five stack outputs. I masked their values before sharing this screenshot." width="1000" loading="lazy"></a>
-  <figcaption><em>The five stack outputs. I masked their values before sharing this screenshot.</em></figcaption>
+  <a href="../../../images/5-Workshop/5.3.2-Resource-Verification/stack-outputs-v5.png"><img src="../../../images/5-Workshop/5.3.2-Resource-Verification/stack-outputs-v5.png" alt="The five outputs of finmate-ai-v5-stack in CloudFormation." width="1000" loading="lazy"></a>
+  <figcaption><em>The five outputs of finmate-ai-v5-stack in CloudFormation.</em></figcaption>
 </figure>
 
 <figure align="center">

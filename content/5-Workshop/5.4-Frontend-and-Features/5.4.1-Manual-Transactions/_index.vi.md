@@ -16,12 +16,12 @@ pre : " <b> 5.4.1 </b> "
 <!-- S11 baseline account A -->
 
 <figure align="center">
-  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry.png" alt="Biểu mẫu thêm khoản chi trước khi nhập dữ liệu và lưu." width="1000" loading="lazy"></a>
+  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry-v5.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry-v5.png" alt="Biểu mẫu thêm khoản chi trước khi nhập dữ liệu và lưu." width="1000" loading="lazy"></a>
   <figcaption><em>Biểu mẫu thêm khoản chi trước khi nhập dữ liệu và lưu.</em></figcaption>
 </figure>
 
 <figure align="center">
-  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="Màn hình tổng quan tháng 11/2026 hiển thị tổng thu, tổng chi, số dư thu–chi và phân bổ theo danh mục." width="1000" loading="lazy"></a>
+  <a href="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals-v5.png"><img src="../../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals-v5.png" alt="Màn hình tổng quan tháng 11/2026 hiển thị tổng thu, tổng chi, số dư thu–chi và phân bổ theo danh mục." width="1000" loading="lazy"></a>
   <figcaption><em>Màn hình tổng quan tháng 11/2026 hiển thị tổng thu, tổng chi, số dư thu–chi và phân bổ theo danh mục.</em></figcaption>
 </figure>
 

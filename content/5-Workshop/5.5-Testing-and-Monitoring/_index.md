@@ -25,7 +25,7 @@ fields @timestamp, @logStream, @requestId, @duration, @maxMemoryUsed
 <!-- S22 Lambda REPORT | S23 CloudWatch metrics -->
 
 <figure align="center">
-  <a href="../../images/5-Workshop/5.5-Testing-and-Monitoring/daily-reminder-metrics.png"><img src="../../images/5-Workshop/5.5-Testing-and-Monitoring/daily-reminder-metrics.png" alt="The Monitor tab for DailyReminderFunction shows invocations, duration and errors over one week." width="1000" loading="lazy"></a>
+  <a href="../../images/5-Workshop/5.5-Testing-and-Monitoring/daily-reminder-metrics-v5.png"><img src="../../images/5-Workshop/5.5-Testing-and-Monitoring/daily-reminder-metrics-v5.png" alt="The Monitor tab for DailyReminderFunction shows invocations, duration and errors over one week." width="1000" loading="lazy"></a>
   <figcaption><em>The Monitor tab for DailyReminderFunction shows invocations, duration and errors over one week.</em></figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ Use CloudFormation to find the physical name of `TextErrorsAlarm` under Alarms. 
 <!-- S24 alarm history -->
 
 <figure align="center">
-  <a href="../../images/5-Workshop/5.5-Testing-and-Monitoring/cloudwatch-alarm.png"><img src="../../images/5-Workshop/5.5-Testing-and-Monitoring/cloudwatch-alarm.png" alt="CloudWatch shows TextErrorsAlarm in the OK state at the time of capture." width="1000" loading="lazy"></a>
+  <a href="../../images/5-Workshop/5.5-Testing-and-Monitoring/cloudwatch-alarm-v5.png"><img src="../../images/5-Workshop/5.5-Testing-and-Monitoring/cloudwatch-alarm-v5.png" alt="CloudWatch shows TextErrorsAlarm in the OK state at the time of capture." width="1000" loading="lazy"></a>
   <figcaption><em>CloudWatch shows TextErrorsAlarm in the OK state at the time of capture.</em></figcaption>
 </figure>
 

@@ -16,12 +16,12 @@ pre : " <b> 5.4.1 </b> "
 <!-- S11 baseline account A -->
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry.png" alt="The manual expense form before entering or saving any data." width="1000" loading="lazy"></a>
+  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry-v5.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/manual-entry-v5.png" alt="The manual expense form before entering or saving any data." width="1000" loading="lazy"></a>
   <figcaption><em>The manual expense form before entering or saving any data.</em></figcaption>
 </figure>
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals.png" alt="The November 2026 dashboard shows income, expenses, the net balance and spending by category." width="1000" loading="lazy"></a>
+  <a href="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals-v5.png"><img src="../../../images/5-Workshop/5.4.1-Manual-Transactions/dashboard-totals-v5.png" alt="The November 2026 dashboard shows income, expenses, the net balance and spending by category." width="1000" loading="lazy"></a>
   <figcaption><em>The November 2026 dashboard shows income, expenses, the net balance and spending by category.</em></figcaption>
 </figure>
 

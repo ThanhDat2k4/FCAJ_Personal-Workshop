@@ -37,7 +37,7 @@ npm.cmd run dev --prefix frontend
 <!-- S09 health and unauthorized me -->
 
 <figure align="center">
-  <a href="../../images/5-Workshop/5.4-Frontend-and-Features/api-gateway.png"><img src="../../images/5-Workshop/5.4-Frontend-and-Features/api-gateway.png" alt="API Gateway shows the FinMate AI REST API as Available in Singapore." width="1000" loading="lazy"></a>
+  <a href="../../images/5-Workshop/5.4-Frontend-and-Features/api-gateway-v5.png"><img src="../../images/5-Workshop/5.4-Frontend-and-Features/api-gateway-v5.png" alt="API Gateway shows the FinMate AI REST API as Available in Singapore." width="1000" loading="lazy"></a>
   <figcaption><em>API Gateway shows the FinMate AI REST API as Available in Singapore.</em></figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ Compress-Archive -Path frontend/dist/* -DestinationPath finmate-lab.zip
 <!-- S10 Amplify deployment -->
 
 <figure align="center">
-  <a href="../../images/5-Workshop/5.4-Frontend-and-Features/amplify-production.png"><img src="../../images/5-Workshop/5.4-Frontend-and-Features/amplify-production.png" alt="Amplify Hosting shows the FinMate AI production branch as Deployed." width="1000" loading="lazy"></a>
+  <a href="../../images/5-Workshop/5.4-Frontend-and-Features/amplify-production-v5.png"><img src="../../images/5-Workshop/5.4-Frontend-and-Features/amplify-production-v5.png" alt="Amplify Hosting shows the FinMate AI production branch as Deployed." width="1000" loading="lazy"></a>
   <figcaption><em>Amplify Hosting shows the FinMate AI production branch as Deployed.</em></figcaption>
 </figure>
 

@@ -37,7 +37,7 @@ pre : " <b> 5.4.3 </b> "
 </figure>
 
 <figure align="center">
-  <a href="../../../images/5-Workshop/5.4.3-Receipt-and-Voice/transcribe-jobs.png"><img src="../../../images/5-Workshop/5.4.3-Receipt-and-Voice/transcribe-jobs.png" alt="Amazon Transcribe shows completed Vietnamese transcription jobs." width="1000" loading="lazy"></a>
+  <a href="../../../images/5-Workshop/5.4.3-Receipt-and-Voice/transcribe-jobs-v5.png"><img src="../../../images/5-Workshop/5.4.3-Receipt-and-Voice/transcribe-jobs-v5.png" alt="Amazon Transcribe shows completed Vietnamese transcription jobs." width="1000" loading="lazy"></a>
   <figcaption><em>Amazon Transcribe shows completed Vietnamese transcription jobs.</em></figcaption>
 </figure>
 
