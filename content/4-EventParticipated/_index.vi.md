@@ -19,7 +19,7 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Tham dự Watch Party của AWS Cloud & AI Day Vietnam 2026 tại TP.HCM, theo dõi keynote và các nội dung kỹ thuật được truyền trực tiếp từ sự kiện chính tại Hà Nội, tập trung vào Cloud, Agentic AI, dữ liệu, hiện đại hóa ứng dụng và các xu hướng công nghệ mới trên AWS.
 
-&emsp;**Kết quả / giá trị đạt được:** Cập nhật kiến thức về Cloud và AI, hiểu thêm cách AWS đưa Agentic AI vào các bài toán thực tế, đồng thời rèn luyện khả năng ghi chú, chọn lọc thông tin kỹ thuật và kết nối với cộng đồng công nghệ.
+&emsp;**Kết quả đạt được:** Cập nhật kiến thức về Cloud và AI, hiểu thêm cách AWS đưa Agentic AI vào các bài toán thực tế, đồng thời rèn luyện khả năng ghi chú, chọn lọc thông tin kỹ thuật và kết nối với cộng đồng công nghệ.
 
 ---
 
@@ -34,7 +34,7 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Phiên trò chuyện cộng đồng với Dr. Werner Vogels, CTO của Amazon, xoay quanh đổi mới công nghệ, Cloud Computing, AI, xây dựng hệ thống ở quy mô lớn, tư duy kỹ thuật và những xu hướng có thể định hình tương lai ngành công nghệ.
 
-&emsp;**Kết quả / giá trị đạt được:** Mở rộng góc nhìn về cách các hệ thống lớn được thiết kế và vận hành, học thêm tư duy về khả năng mở rộng, độ tin cậy, đổi mới và vai trò của kỹ sư trong bối cảnh AI phát triển nhanh.
+&emsp;**Kết quả đạt được:** Mở rộng góc nhìn về cách các hệ thống lớn được thiết kế và vận hành, học thêm tư duy về khả năng mở rộng, độ tin cậy, đổi mới và vai trò của kỹ sư trong bối cảnh AI phát triển nhanh.
 
 ---
 
@@ -49,7 +49,7 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Sự kiện dành cho các đội ngũ phát triển phần mềm và dịch vụ tài chính, tập trung vào AI trong toàn bộ vòng đời kỹ thuật, AI Agent hướng đến production, data product cho AI, migration với AWS Transform, Kiro và Amazon Bedrock AgentCore.
 
-&emsp;**Kết quả / giá trị đạt được:** Hiểu rõ hơn cách AI được tích hợp vào SDLC, vai trò của dữ liệu và governance đối với AI Agent, cũng như cách AWS hỗ trợ hiện đại hóa và migration ở quy mô doanh nghiệp.
+&emsp;**Kết quả đạt được:** Hiểu rõ hơn cách AI được tích hợp vào SDLC, vai trò của dữ liệu và governance đối với AI Agent, cũng như cách AWS hỗ trợ hiện đại hóa và migration ở quy mô doanh nghiệp.
 
 ---
 
@@ -64,7 +64,7 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Ngày hội cộng đồng của First Cloud AI Journey với nhiều phiên chia sẻ về lộ trình học AWS, AI trong quy trình phát triển phần mềm, serverless, AWS Lambda Web Adapter, xử lý bất đồng bộ bằng Amazon SQS và kinh nghiệm đóng góp mã nguồn mở.
 
-&emsp;**Kết quả / giá trị đạt được:** Củng cố kiến thức serverless và asynchronous processing, học thêm về quản lý chi phí, least privilege, kiểm chứng đầu ra của AI và cách xây dựng thói quen học tập, đóng góp kỹ thuật bền vững.
+&emsp;**Kết quả đạt được:** Củng cố kiến thức serverless và asynchronous processing, học thêm về quản lý chi phí, least privilege, kiểm chứng đầu ra của AI và cách xây dựng thói quen học tập, đóng góp kỹ thuật bền vững.
 
 ---
 
@@ -79,7 +79,7 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Ngày hội công nghệ dành cho sinh viên yêu thích Cloud Computing và AI, được đồng tổ chức bởi các AWS Student Builder Group tại HUFLIT, HCMUTE, PTIT và SGU, với các phiên chia sẻ, Q&A, hoạt động cộng đồng, networking và minigame.
 
-&emsp;**Kết quả / giá trị đạt được:** Học hỏi kinh nghiệm từ các bạn sinh viên và diễn giả trong cộng đồng, mở rộng mạng lưới kết nối, nâng cao kỹ năng giao tiếp và có thêm định hướng học tập, nghề nghiệp trong Cloud & AI.
+&emsp;**Kết quả đạt được:** Học hỏi kinh nghiệm từ các bạn sinh viên và diễn giả trong cộng đồng, mở rộng mạng lưới kết nối, nâng cao kỹ năng giao tiếp và có thêm định hướng học tập, nghề nghiệp trong Cloud & AI.
 
 ---
 
@@ -94,4 +94,4 @@ Trong quá trình thực tập và tham gia chương trình First Cloud AI Journ
 
 &emsp;**Mô tả ngắn:** Sự kiện giới thiệu những điểm nổi bật về Kiro tại AWS re:Invent 2026 và quy trình phát triển phần mềm với AI-SDLC. Trong phần thi Build Time, em trực tiếp sử dụng Kiro Crew kết hợp với quy trình Agent Works để xây dựng webshop full-stack cho Take Ownership, một cửa hàng kinh doanh laptop, điện thoại và máy tính bảng tân trang.
 
-&emsp;**Kết quả / giá trị đạt được:** Em đã hoàn thành đầy đủ các chức năng theo yêu cầu và nộp bài thành công trong 90 phút. Qua phần thi, em tích lũy thêm kinh nghiệm sử dụng Kiro Crew, rèn luyện kỹ năng quản lý thời gian, phân tích yêu cầu, kiểm chứng mã nguồn do AI tạo ra và chủ động giải quyết vấn đề trong quá trình phát triển ứng dụng.
+&emsp;**Kết quả đạt được:** Em đã hoàn thành đầy đủ các chức năng theo yêu cầu và nộp bài thành công trong 90 phút. Qua phần thi, em tích lũy thêm kinh nghiệm sử dụng Kiro Crew, rèn luyện kỹ năng quản lý thời gian, phân tích yêu cầu, kiểm chứng mã nguồn do AI tạo ra và chủ động giải quyết vấn đề trong quá trình phát triển ứng dụng.
